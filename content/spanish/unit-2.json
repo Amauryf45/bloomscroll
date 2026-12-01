@@ -1,0 +1,584 @@
+[
+  {
+    "id": "es-0051",
+    "target": "Soy Pierre",
+    "fr": "Je suis Pierre",
+    "en": "I'm Pierre",
+    "noteFr": "Pour se présenter, aussi courant que « me llamo ».",
+    "noteEn": "Just as common as 'me llamo' for introducing yourself.",
+    "tags": [
+      "verb",
+      "ser"
+    ]
+  },
+  {
+    "id": "es-0052",
+    "target": "yo",
+    "fr": "je / moi",
+    "en": "I",
+    "noteFr": "Souvent omis : le verbe suffit. On l'ajoute pour insister (« moi, je… »).",
+    "noteEn": "Usually dropped: the verb is enough. Add it for emphasis or contrast.",
+    "tags": [
+      "pronoun"
+    ]
+  },
+  {
+    "id": "es-0053",
+    "target": "tú",
+    "fr": "tu / toi",
+    "en": "you (informal, one person)",
+    "noteFr": "Avec accent = « tu / toi ». Sans accent, « tu » = « ton / ta ».",
+    "noteEn": "With an accent = 'you'. Without it, 'tu' = 'your'.",
+    "tags": [
+      "pronoun"
+    ]
+  },
+  {
+    "id": "es-0054",
+    "target": "¿Eres español?",
+    "fr": "Tu es espagnol ? (tu)",
+    "en": "Are you Spanish? (informal)",
+    "noteFr": "À une femme : « ¿Eres española? ».",
+    "noteEn": "To a woman: '¿Eres española?'.",
+    "cloze": "¿{{Eres}} español?",
+    "tags": [
+      "verb",
+      "ser"
+    ]
+  },
+  {
+    "id": "es-0055",
+    "target": "No soy de aquí",
+    "fr": "Je ne suis pas d'ici",
+    "en": "I'm not from here",
+    "noteFr": "Négation : « no » juste devant le verbe, rien d'autre (pas de « pas »).",
+    "noteEn": "Negation: just put 'no' right before the verb.",
+    "tags": [
+      "verb",
+      "negation"
+    ]
+  },
+  {
+    "id": "es-0056",
+    "target": "él",
+    "fr": "il / lui",
+    "en": "he / him",
+    "noteFr": "Avec accent = « il / lui ». Sans accent, « el » = l'article « le ».",
+    "noteEn": "With an accent = 'he'. Without it, 'el' = 'the'.",
+    "tags": [
+      "pronoun"
+    ]
+  },
+  {
+    "id": "es-0057",
+    "target": "ella",
+    "fr": "elle",
+    "en": "she / her",
+    "noteFr": "ll se prononce comme un « y » : « eya ».",
+    "noteEn": "ll sounds like 'y': 'eya'.",
+    "tags": [
+      "pronoun"
+    ]
+  },
+  {
+    "id": "es-0058",
+    "target": "Es mi amigo",
+    "fr": "C'est mon ami",
+    "en": "He's my friend",
+    "noteFr": "« Es » couvre « il est », « elle est » et « c'est ».",
+    "noteEn": "'Es' covers 'he is', 'she is' and 'it is'.",
+    "cloze": "{{Es}} mi amigo",
+    "tags": [
+      "verb",
+      "ser"
+    ]
+  },
+  {
+    "id": "es-0059",
+    "target": "Ella es muy simpática",
+    "fr": "Elle est très sympa",
+    "en": "She's very nice",
+    "noteFr": "Caractère → ser. Accord au féminin : simpático → simpática.",
+    "noteEn": "Personality → ser. Feminine agreement: simpático → simpática.",
+    "cloze": "Ella {{es}} muy simpática",
+    "tags": [
+      "verb",
+      "ser"
+    ]
+  },
+  {
+    "id": "es-0060",
+    "target": "nosotros",
+    "fr": "nous",
+    "en": "we",
+    "noteFr": "Groupe entièrement féminin : « nosotras ». Souvent omis, comme « yo ».",
+    "noteEn": "All-female group: 'nosotras'. Often dropped, like 'yo'.",
+    "tags": [
+      "pronoun"
+    ]
+  },
+  {
+    "id": "es-0061",
+    "target": "Somos amigos",
+    "fr": "On est amis / Nous sommes amis",
+    "en": "We're friends",
+    "tags": [
+      "verb",
+      "ser"
+    ]
+  },
+  {
+    "id": "es-0062",
+    "target": "¿Estás bien?",
+    "fr": "Ça va ? / Tu vas bien ? (tu)",
+    "en": "Are you OK? (informal)",
+    "tags": [
+      "verb",
+      "estar"
+    ]
+  },
+  {
+    "id": "es-0063",
+    "target": "Estoy cansado",
+    "fr": "Je suis fatigué",
+    "en": "I'm tired",
+    "noteFr": "État passager → estar. Une femme dit « cansada ».",
+    "noteEn": "Temporary state → estar. A woman says 'cansada'.",
+    "cloze": "{{Estoy}} cansado",
+    "tags": [
+      "verb",
+      "estar"
+    ]
+  },
+  {
+    "id": "es-0064",
+    "target": "Estoy en casa",
+    "fr": "Je suis à la maison / chez moi",
+    "en": "I'm at home",
+    "noteFr": "Lieu où l'on se trouve → toujours estar. « En casa » sans article = chez soi.",
+    "noteEn": "Location → always estar. 'En casa' with no article = at home.",
+    "tags": [
+      "verb",
+      "estar"
+    ]
+  },
+  {
+    "id": "es-0065",
+    "target": "¿Dónde estás?",
+    "fr": "Tu es où ? (tu)",
+    "en": "Where are you? (informal)",
+    "tags": [
+      "verb",
+      "estar"
+    ]
+  },
+  {
+    "id": "es-0066",
+    "target": "Soy de Francia y estoy en España",
+    "fr": "Je viens de France et je suis en Espagne",
+    "en": "I'm from France and I'm in Spain",
+    "noteFr": "Origine → ser ; lieu où l'on est en ce moment → estar.",
+    "noteEn": "Origin → ser; where you are right now → estar.",
+    "cloze": "Soy de Francia y {{estoy}} en España",
+    "tags": [
+      "ser",
+      "estar"
+    ]
+  },
+  {
+    "id": "es-0067",
+    "target": "Tengo una pregunta",
+    "fr": "J'ai une question",
+    "en": "I have a question",
+    "noteFr": "« Pregunta » = question qu'on pose. « Cuestión » veut plutôt dire sujet, affaire.",
+    "noteEn": "'Pregunta' = a question you ask. 'Cuestión' means more a matter or issue.",
+    "tags": [
+      "verb",
+      "tener"
+    ]
+  },
+  {
+    "id": "es-0068",
+    "target": "¿Tienes tiempo?",
+    "fr": "Tu as le temps ? (tu)",
+    "en": "Do you have time? (informal)",
+    "noteFr": "Comme en français, « tiempo » = le temps qui passe et la météo.",
+    "noteEn": "'Tiempo' means both time and weather.",
+    "cloze": "¿{{Tienes}} tiempo?",
+    "tags": [
+      "verb",
+      "tener"
+    ]
+  },
+  {
+    "id": "es-0069",
+    "target": "No tengo tiempo",
+    "fr": "Je n'ai pas le temps",
+    "en": "I don't have time",
+    "tags": [
+      "verb",
+      "negation"
+    ]
+  },
+  {
+    "id": "es-0070",
+    "target": "Tengo hambre",
+    "fr": "J'ai faim",
+    "en": "I'm hungry",
+    "noteFr": "Comme en français : « avoir » faim (tener), pas « être ». Le h est muet.",
+    "noteEn": "Literally 'I have hunger': tener, not ser/estar. The h is silent.",
+    "tags": [
+      "verb",
+      "tener"
+    ]
+  },
+  {
+    "id": "es-0071",
+    "target": "Tengo 30 años",
+    "fr": "J'ai 30 ans",
+    "en": "I'm 30 years old",
+    "noteFr": "Âge avec tener, comme en français. Attention au ñ : « ano » veut dire anus.",
+    "noteEn": "Age uses tener ('I have 30 years'). Mind the ñ: 'ano' means anus.",
+    "cloze": "{{Tengo}} 30 años",
+    "tags": [
+      "verb",
+      "tener"
+    ]
+  },
+  {
+    "id": "es-0072",
+    "target": "Tengo que trabajar",
+    "fr": "Je dois travailler",
+    "en": "I have to work",
+    "noteFr": "tener que + infinitif = devoir. Le j est un son raclé au fond de la gorge.",
+    "noteEn": "tener que + infinitive = to have to. j is a throaty sound, like Scottish 'loch'.",
+    "tags": [
+      "verb",
+      "tener"
+    ]
+  },
+  {
+    "id": "es-0073",
+    "target": "Quiero un café",
+    "fr": "Je veux un café",
+    "en": "I want a coffee",
+    "noteFr": "« Quiero » est assez direct : ajoute « por favor ». Le u de « qui » est muet.",
+    "noteEn": "'Quiero' is quite direct: add 'por favor'. The u in 'qui' is silent.",
+    "tags": [
+      "verb",
+      "querer"
+    ]
+  },
+  {
+    "id": "es-0074",
+    "target": "¿Quieres algo?",
+    "fr": "Tu veux quelque chose ? (tu)",
+    "en": "Do you want something? (informal)",
+    "tags": [
+      "verb",
+      "querer"
+    ]
+  },
+  {
+    "id": "es-0075",
+    "target": "Quiero aprender español",
+    "fr": "Je veux apprendre l'espagnol",
+    "en": "I want to learn Spanish",
+    "tags": [
+      "verb",
+      "querer"
+    ]
+  },
+  {
+    "id": "es-0076",
+    "target": "No quiero, gracias",
+    "fr": "Je n'en veux pas, merci",
+    "en": "I don't want any, thanks",
+    "tags": [
+      "verb",
+      "negation"
+    ]
+  },
+  {
+    "id": "es-0077",
+    "target": "¿Puedo?",
+    "fr": "Je peux ?",
+    "en": "May I?",
+    "noteFr": "Tout seul, pour demander la permission : s'asseoir, passer, prendre…",
+    "noteEn": "On its own, to ask permission: to sit, get past, take something…",
+    "tags": [
+      "verb",
+      "poder"
+    ]
+  },
+  {
+    "id": "es-0078",
+    "target": "No puedo",
+    "fr": "Je ne peux pas",
+    "en": "I can't",
+    "tags": [
+      "verb",
+      "negation"
+    ]
+  },
+  {
+    "id": "es-0079",
+    "target": "¿Puedes ayudarme?",
+    "fr": "Tu peux m'aider ? (tu)",
+    "en": "Can you help me? (informal)",
+    "noteFr": "Le pronom se colle à l'infinitif : ayudar + me.",
+    "noteEn": "The pronoun attaches to the infinitive: ayudar + me.",
+    "tags": [
+      "verb",
+      "poder"
+    ]
+  },
+  {
+    "id": "es-0080",
+    "target": "Voy a casa",
+    "fr": "Je rentre à la maison / chez moi",
+    "en": "I'm going home",
+    "noteFr": "ir est irrégulier : voy, vas, va… « A casa » sans article, avec mouvement.",
+    "noteEn": "ir is irregular: voy, vas, va… 'A casa' takes no article.",
+    "cloze": "{{Voy}} a casa",
+    "tags": [
+      "verb",
+      "ir"
+    ]
+  },
+  {
+    "id": "es-0081",
+    "target": "¿Adónde vas?",
+    "fr": "Tu vas où ? (tu)",
+    "en": "Where are you going? (informal)",
+    "noteFr": "« Adónde » (vers où) avec un verbe de mouvement ; « dónde » pour un lieu fixe.",
+    "noteEn": "'Adónde' (where to) with movement; 'dónde' for a fixed place.",
+    "tags": [
+      "verb",
+      "ir"
+    ]
+  },
+  {
+    "id": "es-0082",
+    "target": "Voy al trabajo",
+    "fr": "Je vais au travail",
+    "en": "I'm going to work",
+    "noteFr": "a + el = al, comme « à + le = au ».",
+    "noteEn": "a + el = al (to the).",
+    "tags": [
+      "verb",
+      "ir"
+    ]
+  },
+  {
+    "id": "es-0083",
+    "target": "Vamos",
+    "fr": "On y va / Allons-y",
+    "en": "Let's go",
+    "noteFr": "Sert aussi d'encouragement : « ¡Vamos! » = « Allez ! ».",
+    "noteEn": "Also used to cheer someone on: '¡Vamos!' = 'Come on!'.",
+    "tags": [
+      "verb",
+      "ir"
+    ]
+  },
+  {
+    "id": "es-0084",
+    "target": "Me voy",
+    "fr": "Je m'en vais / J'y vais",
+    "en": "I'm leaving / I'm off",
+    "noteFr": "« Voy » = je vais (quelque part) ; « me voy » = je pars.",
+    "noteEn": "'Voy' = I'm going (somewhere); 'me voy' = I'm leaving.",
+    "tags": [
+      "verb",
+      "ir"
+    ]
+  },
+  {
+    "id": "es-0085",
+    "target": "¿Qué haces?",
+    "fr": "Qu'est-ce que tu fais ? (tu)",
+    "en": "What are you doing? (informal)",
+    "noteFr": "h muet ; c devant e se prononce comme le « th » anglais.",
+    "noteEn": "Silent h; c before e sounds like English 'th'.",
+    "tags": [
+      "verb",
+      "hacer"
+    ]
+  },
+  {
+    "id": "es-0086",
+    "target": "No hago nada",
+    "fr": "Je ne fais rien",
+    "en": "I'm not doing anything",
+    "noteFr": "Double négation obligatoire, comme « ne… rien ». « Hago » : forme irrégulière.",
+    "noteEn": "Double negative is required: 'no… nada'. 'Hago' is an irregular yo form.",
+    "cloze": "No {{hago}} nada",
+    "tags": [
+      "verb",
+      "hacer"
+    ]
+  },
+  {
+    "id": "es-0087",
+    "target": "Hace calor",
+    "fr": "Il fait chaud",
+    "en": "It's hot (weather)",
+    "noteFr": "Comme « il fait chaud ». Mais « el calor » est masculin (≠ la chaleur).",
+    "noteEn": "Literally 'it makes heat', like French. 'El calor' is masculine.",
+    "tags": [
+      "verb",
+      "hacer"
+    ]
+  },
+  {
+    "id": "es-0088",
+    "target": "Hablo francés e inglés",
+    "fr": "Je parle français et anglais",
+    "en": "I speak French and English",
+    "noteFr": "« y » devient « e » devant un mot qui commence par le son i.",
+    "noteEn": "'y' becomes 'e' before a word starting with an i sound.",
+    "tags": [
+      "verb",
+      "hablar"
+    ]
+  },
+  {
+    "id": "es-0089",
+    "target": "Hablas muy bien",
+    "fr": "Tu parles très bien (tu)",
+    "en": "You speak very well (informal)",
+    "tags": [
+      "verb",
+      "hablar"
+    ],
+    "produce": false
+  },
+  {
+    "id": "es-0090",
+    "target": "¿Dónde vives?",
+    "fr": "Tu habites où ? (tu)",
+    "en": "Where do you live? (informal)",
+    "tags": [
+      "verb",
+      "vivir"
+    ]
+  },
+  {
+    "id": "es-0091",
+    "target": "Vivimos en Francia",
+    "fr": "On habite en France / Nous vivons en France",
+    "en": "We live in France",
+    "noteFr": "Terminaison -imos = nous. « Nosotros » est rarement nécessaire.",
+    "noteEn": "The -imos ending = we. 'Nosotros' is rarely needed.",
+    "tags": [
+      "verb",
+      "vivir"
+    ]
+  },
+  {
+    "id": "es-0092",
+    "target": "Sí, lo sé",
+    "fr": "Oui, je sais",
+    "en": "Yes, I know",
+    "noteFr": "« Sé » (je sais) porte un accent pour le distinguer du pronom « se ».",
+    "noteEn": "'Sé' (I know) has an accent to tell it apart from the pronoun 'se'.",
+    "tags": [
+      "verb",
+      "saber"
+    ]
+  },
+  {
+    "id": "es-0093",
+    "target": "No sé cocinar",
+    "fr": "Je ne sais pas cuisiner",
+    "en": "I can't cook / I don't know how to cook",
+    "noteFr": "saber + infinitif = savoir faire quelque chose.",
+    "noteEn": "saber + infinitive = to know how to do something (no word for 'how').",
+    "tags": [
+      "verb",
+      "saber"
+    ]
+  },
+  {
+    "id": "es-0094",
+    "target": "Necesito ayuda",
+    "fr": "J'ai besoin d'aide",
+    "en": "I need help",
+    "noteFr": "Sans « de », contrairement à « avoir besoin de ».",
+    "noteEn": "Takes a direct object, just like English 'need'.",
+    "tags": [
+      "verb",
+      "necesitar"
+    ]
+  },
+  {
+    "id": "es-0095",
+    "target": "¿Necesitas algo?",
+    "fr": "Tu as besoin de quelque chose ? (tu)",
+    "en": "Do you need anything? (informal)",
+    "tags": [
+      "verb",
+      "necesitar"
+    ]
+  },
+  {
+    "id": "es-0096",
+    "target": "Necesito ir al baño",
+    "fr": "J'ai besoin d'aller aux toilettes",
+    "en": "I need to go to the toilet",
+    "noteFr": "« El baño » = les toilettes ou la salle de bain. On dit aussi « el servicio ».",
+    "noteEn": "'El baño' = toilet or bathroom. In Spain you'll also hear 'el servicio'.",
+    "tags": [
+      "verb",
+      "necesitar"
+    ]
+  },
+  {
+    "id": "es-0097",
+    "target": "Hay un problema",
+    "fr": "Il y a un problème",
+    "en": "There's a problem",
+    "noteFr": "« Hay » = il y a, invariable. « Problema » est masculin malgré le -a.",
+    "noteEn": "'Hay' = there is / there are, never changes. 'Problema' is masculine.",
+    "tags": [
+      "verb",
+      "hay"
+    ]
+  },
+  {
+    "id": "es-0098",
+    "target": "No hay problema",
+    "fr": "Pas de problème",
+    "en": "No problem",
+    "tags": [
+      "verb",
+      "hay"
+    ]
+  },
+  {
+    "id": "es-0099",
+    "target": "¿Hay wifi?",
+    "fr": "Il y a du wifi ?",
+    "en": "Is there wifi?",
+    "noteFr": "Prononcé « ouifi » en Espagne. Pas d'article après « hay » ici.",
+    "noteEn": "Pronounced 'wee-fee' in Spain. No article needed after 'hay' here.",
+    "tags": [
+      "verb",
+      "hay"
+    ]
+  },
+  {
+    "id": "es-0100",
+    "target": "Hay mucha gente",
+    "fr": "Il y a beaucoup de monde",
+    "en": "There are a lot of people",
+    "noteFr": "« La gente » est un singulier féminin : mucha gente (≠ « les gens »).",
+    "noteEn": "'La gente' is feminine singular: mucha gente, la gente es…",
+    "cloze": "{{Hay}} mucha gente",
+    "tags": [
+      "verb",
+      "hay"
+    ]
+  }
+]

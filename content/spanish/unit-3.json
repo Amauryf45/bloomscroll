@@ -1,0 +1,537 @@
+[
+ {
+  "id": "es-0101",
+  "target": "tú y yo",
+  "fr": "toi et moi",
+  "en": "you and me",
+  "noteFr": "« y » se prononce « i ». Devant un mot en i-/hi-, il devient « e » : « padre e hijo ».",
+  "noteEn": "\"y\" sounds like \"ee\". Before a word starting with i-/hi- it becomes \"e\": \"padre e hijo\".",
+  "tags": [
+   "connector"
+  ]
+ },
+ {
+  "id": "es-0102",
+  "target": "Yo también",
+  "fr": "Moi aussi",
+  "en": "Me too",
+  "tags": [
+   "connector"
+  ]
+ },
+ {
+  "id": "es-0103",
+  "target": "Yo tampoco",
+  "fr": "Moi non plus",
+  "en": "Me neither",
+  "noteFr": "« también » répond à une phrase affirmative, « tampoco » à une phrase négative.",
+  "noteEn": "\"también\" agrees with a positive statement, \"tampoco\" with a negative one.",
+  "tags": [
+   "connector"
+  ]
+ },
+ {
+  "id": "es-0104",
+  "target": "Quiero, pero no puedo",
+  "fr": "Je veux, mais je ne peux pas",
+  "en": "I want to, but I can't",
+  "tags": [
+   "connector"
+  ]
+ },
+ {
+  "id": "es-0105",
+  "target": "¿Qué quieres?",
+  "fr": "Tu veux quoi ?",
+  "en": "What do you want?",
+  "tags": [
+   "question"
+  ]
+ },
+ {
+  "id": "es-0106",
+  "target": "¿Dónde trabajas?",
+  "fr": "Tu travailles où ?",
+  "en": "Where do you work?",
+  "noteFr": "Le j se prononce comme un r raclé au fond de la gorge : « tra-ba-RHas ».",
+  "noteEn": "The j is a rough h from the back of the throat: \"tra-BA-khas\".",
+  "tags": [
+   "question"
+  ]
+ },
+ {
+  "id": "es-0107",
+  "target": "¿Quién es?",
+  "fr": "C'est qui ?",
+  "en": "Who is it?",
+  "noteFr": "« qui » se prononce « ki » : le u ne s'entend pas. « Quién » = « kyèn ».",
+  "noteEn": "\"qui\" is pronounced \"kee\": the u is silent. \"Quién\" = \"kyen\".",
+  "tags": [
+   "question"
+  ]
+ },
+ {
+  "id": "es-0108",
+  "target": "¿Cómo es?",
+  "fr": "C'est comment ? / Il (elle) est comment ?",
+  "en": "What is it like? / What is he (she) like?",
+  "tags": [
+   "question"
+  ]
+ },
+ {
+  "id": "es-0109",
+  "target": "¿Por qué no?",
+  "fr": "Pourquoi pas ?",
+  "en": "Why not?",
+  "noteFr": "« ¿por qué? » (deux mots, accent) = pourquoi ; « porque » (un mot) = parce que.",
+  "noteEn": "\"¿por qué?\" (two words, accent) = why; \"porque\" (one word) = because.",
+  "tags": [
+   "question"
+  ]
+ },
+ {
+  "id": "es-0110",
+  "target": "Porque no quiero",
+  "fr": "Parce que je ne veux pas",
+  "en": "Because I don't want to",
+  "tags": [
+   "connector"
+  ]
+ },
+ {
+  "id": "es-0111",
+  "target": "¿Cuándo vas a Madrid?",
+  "fr": "Tu vas à Madrid quand ?",
+  "en": "When are you going to Madrid?",
+  "tags": [
+   "question"
+  ]
+ },
+ {
+  "id": "es-0112",
+  "target": "¿Cuánto es?",
+  "fr": "C'est combien ? / Ça fait combien ?",
+  "en": "How much is it?",
+  "tags": [
+   "question"
+  ]
+ },
+ {
+  "id": "es-0113",
+  "target": "¿Cuál quieres?",
+  "fr": "Tu veux lequel ?",
+  "en": "Which one do you want?",
+  "noteFr": "« cuál » = lequel / laquelle (un choix parmi plusieurs) ; « qué » = quoi, que.",
+  "noteEn": "\"cuál\" = which one (a choice among several); \"qué\" = what.",
+  "cloze": "¿{{Cuál}} quieres?",
+  "tags": [
+   "question"
+  ]
+ },
+ {
+  "id": "es-0114",
+  "target": "Es muy fácil",
+  "fr": "C'est très facile",
+  "en": "It's very easy",
+  "noteFr": "« muy » = très, devant un adjectif ou un adverbe. « Mucho » = beaucoup.",
+  "noteEn": "\"muy\" = very, before an adjective or adverb. \"Mucho\" = a lot.",
+  "tags": [
+   "connector"
+  ]
+ },
+ {
+  "id": "es-0115",
+  "target": "Quiero más",
+  "fr": "J'en veux plus / J'en veux encore",
+  "en": "I want more",
+  "tags": [
+   "connector"
+  ]
+ },
+ {
+  "id": "es-0116",
+  "target": "más o menos",
+  "fr": "plus ou moins / à peu près",
+  "en": "more or less",
+  "noteFr": "Très courant aussi pour répondre « bof, moyen » à « ¿Qué tal? ».",
+  "noteEn": "Also a very common answer to \"¿Qué tal?\" meaning \"so-so\".",
+  "tags": [
+   "connector"
+  ]
+ },
+ {
+  "id": "es-0117",
+  "target": "Estoy aquí",
+  "fr": "Je suis ici",
+  "en": "I'm here",
+  "noteFr": "Pour dire où l'on se trouve, toujours « estar », jamais « ser ».",
+  "noteEn": "To say where you are, always use \"estar\", never \"ser\".",
+  "cloze": "{{Estoy}} aquí",
+  "tags": [
+   "connector"
+  ]
+ },
+ {
+  "id": "es-0118",
+  "target": "Está allí",
+  "fr": "Il (elle) est là-bas / C'est là-bas",
+  "en": "He (she, it) is over there",
+  "noteFr": "« ll » se prononce à peu près comme le « y » de « yaourt » : « a-YI ».",
+  "noteEn": "\"ll\" sounds roughly like the \"y\" in \"yes\": \"a-YEE\".",
+  "tags": [
+   "connector"
+  ]
+ },
+ {
+  "id": "es-0119",
+  "target": "Ahora no puedo",
+  "fr": "Là, je ne peux pas / Maintenant je ne peux pas",
+  "en": "I can't right now",
+  "tags": [
+   "connector",
+   "time"
+  ]
+ },
+ {
+  "id": "es-0120",
+  "target": "Ya está",
+  "fr": "Ça y est / C'est bon",
+  "en": "That's it / Done",
+  "noteFr": "« ya » = déjà, mais aussi « ça y est, maintenant ». S'entend partout en Espagne.",
+  "noteEn": "\"ya\" = already, but also \"now, at last\". You hear it everywhere in Spain.",
+  "tags": [
+   "connector"
+  ]
+ },
+ {
+  "id": "es-0121",
+  "target": "Todavía no",
+  "fr": "Pas encore",
+  "en": "Not yet",
+  "noteFr": "« todavía » = encore (toujours) ; « todavía no » = pas encore. Accent sur le í : « to-da-BI-a ».",
+  "noteEn": "\"todavía\" = still; \"todavía no\" = not yet. Stress on the í: \"to-da-VEE-a\".",
+  "tags": [
+   "connector"
+  ]
+ },
+ {
+  "id": "es-0122",
+  "target": "Siempre quieres más",
+  "fr": "Tu en veux toujours plus",
+  "en": "You always want more",
+  "tags": [
+   "connector"
+  ]
+ },
+ {
+  "id": "es-0123",
+  "target": "No voy nunca",
+  "fr": "Je n'y vais jamais",
+  "en": "I never go",
+  "noteFr": "Après le verbe, « nunca » exige « no » devant. On peut aussi dire « Nunca voy », sans « no ».",
+  "noteEn": "After the verb, \"nunca\" needs \"no\" in front. You can also say \"Nunca voy\", without \"no\".",
+  "tags": [
+   "connector"
+  ]
+ },
+ {
+  "id": "es-0124",
+  "target": "Voy a Madrid",
+  "fr": "Je vais à Madrid",
+  "en": "I'm going to Madrid",
+  "noteFr": "Mouvement vers un lieu = « a ».",
+  "noteEn": "Movement towards a place = \"a\".",
+  "cloze": "Voy {{a}} Madrid",
+  "tags": [
+   "preposition"
+  ]
+ },
+ {
+  "id": "es-0125",
+  "target": "Trabajo en Madrid",
+  "fr": "Je travaille à Madrid",
+  "en": "I work in Madrid",
+  "noteFr": "Piège : être ou faire quelque chose dans un lieu = « en », pas « a ». « a » sert au mouvement.",
+  "noteEn": "Trap for French speakers: being or doing something in a place = \"en\", not \"a\".",
+  "cloze": "Trabajo {{en}} Madrid",
+  "tags": [
+   "preposition"
+  ]
+ },
+ {
+  "id": "es-0126",
+  "target": "¿De quién es?",
+  "fr": "C'est à qui ?",
+  "en": "Whose is it?",
+  "noteFr": "L'appartenance se dit avec « de », pas « a » : « Es de Ana » = c'est à Ana.",
+  "noteEn": "Possession uses \"de\": \"Es de Ana\" = it's Ana's.",
+  "cloze": "¿{{De}} quién es?",
+  "tags": [
+   "preposition",
+   "question"
+  ]
+ },
+ {
+  "id": "es-0127",
+  "target": "Voy con un amigo",
+  "fr": "J'y vais avec un ami",
+  "en": "I'm going with a friend",
+  "tags": [
+   "preposition"
+  ]
+ },
+ {
+  "id": "es-0128",
+  "target": "sin problema",
+  "fr": "sans problème",
+  "en": "no problem",
+  "noteFr": "« problema » est masculin malgré le -a : « un problema ».",
+  "noteEn": "\"problema\" is masculine despite the -a: \"un problema\".",
+  "tags": [
+   "preposition"
+  ]
+ },
+ {
+  "id": "es-0129",
+  "target": "Es para ti",
+  "fr": "C'est pour toi",
+  "en": "It's for you",
+  "noteFr": "Après une préposition : « ti » (sans accent) et « mí » (avec accent) : « para mí ».",
+  "noteEn": "After a preposition: \"ti\" (no accent) and \"mí\" (with accent): \"para mí\".",
+  "cloze": "Es {{para}} ti",
+  "tags": [
+   "preposition"
+  ]
+ },
+ {
+  "id": "es-0130",
+  "target": "cero, uno, dos, tres",
+  "fr": "zéro, un, deux, trois",
+  "en": "zero, one, two, three",
+  "noteFr": "En Espagne, z et c (devant e/i) = « th » anglais. « uno » devient « un » devant un nom : « un café ».",
+  "noteEn": "In Spain, z and c (before e/i) = English \"th\". \"uno\" becomes \"un\" before a noun: \"un café\".",
+  "tags": [
+   "number"
+  ]
+ },
+ {
+  "id": "es-0131",
+  "target": "cuatro, cinco, seis",
+  "fr": "quatre, cinq, six",
+  "en": "four, five, six",
+  "noteFr": "« cuatro » = « KOUA-tro » : le u se prononce. « cinco » = « THINE-ko ».",
+  "noteEn": "\"cuatro\" = \"KWA-tro\": the u is pronounced. \"cinco\" = \"THEEN-ko\".",
+  "tags": [
+   "number"
+  ]
+ },
+ {
+  "id": "es-0132",
+  "target": "siete, ocho, nueve, diez",
+  "fr": "sept, huit, neuf, dix",
+  "en": "seven, eight, nine, ten",
+  "noteFr": "« ch » se prononce « tch » : « O-tcho ». « diez » finit par le son « th ».",
+  "noteEn": "\"ch\" as in \"church\": \"O-cho\". \"diez\" ends with a \"th\" sound.",
+  "tags": [
+   "number"
+  ]
+ },
+ {
+  "id": "es-0133",
+  "target": "once, doce, trece",
+  "fr": "onze, douze, treize",
+  "en": "eleven, twelve, thirteen",
+  "tags": [
+   "number"
+  ]
+ },
+ {
+  "id": "es-0134",
+  "target": "catorce, quince, dieciséis",
+  "fr": "quatorze, quinze, seize",
+  "en": "fourteen, fifteen, sixteen",
+  "noteFr": "« quince » = « KINE-thé ». À partir de 16, c'est « dix-et-six » en un seul mot : dieciséis.",
+  "noteEn": "\"quince\" = \"KEEN-theh\". From 16 on it is \"ten-and-six\" in one word: dieciséis.",
+  "tags": [
+   "number"
+  ]
+ },
+ {
+  "id": "es-0135",
+  "target": "diecisiete, dieciocho, diecinueve",
+  "fr": "dix-sept, dix-huit, dix-neuf",
+  "en": "seventeen, eighteen, nineteen",
+  "tags": [
+   "number"
+  ]
+ },
+ {
+  "id": "es-0136",
+  "target": "veinte, treinta, cincuenta, cien",
+  "fr": "vingt, trente, cinquante, cent",
+  "en": "twenty, thirty, fifty, a hundred",
+  "noteFr": "« v » se prononce comme « b » : « BÉÏN-té ». 100 tout seul = « cien » ; 101 = « ciento uno ».",
+  "noteEn": "\"v\" sounds like \"b\": \"BAYN-teh\". 100 on its own = \"cien\"; 101 = \"ciento uno\".",
+  "tags": [
+   "number"
+  ]
+ },
+ {
+  "id": "es-0137",
+  "target": "¿Qué haces hoy?",
+  "fr": "Tu fais quoi aujourd'hui ?",
+  "en": "What are you doing today?",
+  "noteFr": "« hoy » se prononce « oï » (h muet).",
+  "noteEn": "\"hoy\" is pronounced \"oy\" (silent h).",
+  "tags": [
+   "time",
+   "question"
+  ]
+ },
+ {
+  "id": "es-0138",
+  "target": "¿Hoy o mañana?",
+  "fr": "Aujourd'hui ou demain ?",
+  "en": "Today or tomorrow?",
+  "noteFr": "« ñ » = le « gn » de « montagne » : « ma-GNA-na ».",
+  "noteEn": "\"ñ\" = the \"ny\" in \"canyon\": \"ma-NYA-na\".",
+  "tags": [
+   "time",
+   "connector"
+  ]
+ },
+ {
+  "id": "es-0139",
+  "target": "mañana por la mañana",
+  "fr": "demain matin",
+  "en": "tomorrow morning",
+  "noteFr": "« mañana » = demain ; « la mañana » = le matin. Et « por la tarde » = l'après-midi.",
+  "noteEn": "\"mañana\" = tomorrow; \"la mañana\" = the morning. And \"por la tarde\" = in the afternoon.",
+  "tags": [
+   "time"
+  ]
+ },
+ {
+  "id": "es-0140",
+  "target": "ayer",
+  "fr": "hier",
+  "en": "yesterday",
+  "noteFr": "Se prononce « a-YÈR », accent sur la dernière syllabe.",
+  "noteEn": "Pronounced \"a-YAIR\", stress on the last syllable.",
+  "tags": [
+   "time"
+  ]
+ },
+ {
+  "id": "es-0141",
+  "target": "lunes, martes, miércoles",
+  "fr": "lundi, mardi, mercredi",
+  "en": "Monday, Tuesday, Wednesday",
+  "noteFr": "Les jours s'écrivent sans majuscule et sont masculins. Accent tonique : « MIÈR-ko-lès ».",
+  "noteEn": "Days take no capital letter and are masculine. Stress: \"MYAIR-ko-les\".",
+  "tags": [
+   "day"
+  ]
+ },
+ {
+  "id": "es-0142",
+  "target": "jueves, viernes",
+  "fr": "jeudi, vendredi",
+  "en": "Thursday, Friday",
+  "noteFr": "« j » = son raclé dans la gorge (comme le « ch » allemand de « Bach ») : « HOUÉ-bès ».",
+  "noteEn": "\"j\" = a throaty h (like \"ch\" in Scottish \"loch\"): \"HWEH-bes\".",
+  "tags": [
+   "day"
+  ]
+ },
+ {
+  "id": "es-0143",
+  "target": "sábado y domingo",
+  "fr": "samedi et dimanche",
+  "en": "Saturday and Sunday",
+  "tags": [
+   "day"
+  ]
+ },
+ {
+  "id": "es-0144",
+  "target": "El lunes no puedo",
+  "fr": "Lundi, je ne peux pas",
+  "en": "I can't on Monday",
+  "noteFr": "« el lunes » = lundi (ce lundi) ; « los lunes » = le lundi (tous les lundis). Jamais « en lunes ».",
+  "noteEn": "\"el lunes\" = on Monday; \"los lunes\" = on Mondays. Never \"en lunes\".",
+  "cloze": "{{El}} lunes no puedo",
+  "tags": [
+   "day"
+  ]
+ },
+ {
+  "id": "es-0145",
+  "target": "¿Qué hora es?",
+  "fr": "Il est quelle heure ?",
+  "en": "What time is it?",
+  "tags": [
+   "time",
+   "question"
+  ]
+ },
+ {
+  "id": "es-0146",
+  "target": "Es la una",
+  "fr": "Il est une heure",
+  "en": "It's one o'clock",
+  "noteFr": "Féminin parce qu'on sous-entend « la hora ». Singulier « es » uniquement pour une heure.",
+  "noteEn": "Feminine because \"la hora\" is implied. Singular \"es\" only for one o'clock.",
+  "cloze": "{{Es}} la una",
+  "tags": [
+   "time"
+  ]
+ },
+ {
+  "id": "es-0147",
+  "target": "Son las dos",
+  "fr": "Il est deux heures",
+  "en": "It's two o'clock",
+  "noteFr": "À partir de deux heures : pluriel « son las… ». On ne dit pas le mot « horas ».",
+  "noteEn": "From two o'clock on: plural \"son las…\". The word \"horas\" is not said.",
+  "cloze": "{{Son}} las dos",
+  "tags": [
+   "time"
+  ]
+ },
+ {
+  "id": "es-0148",
+  "target": "Son las tres y media",
+  "fr": "Il est trois heures et demie",
+  "en": "It's half past three",
+  "noteFr": "« y cuarto » = et quart ; « menos cuarto » = moins le quart.",
+  "noteEn": "\"y cuarto\" = quarter past; \"menos cuarto\" = quarter to.",
+  "tags": [
+   "time"
+  ]
+ },
+ {
+  "id": "es-0149",
+  "target": "¿A qué hora?",
+  "fr": "À quelle heure ?",
+  "en": "At what time?",
+  "tags": [
+   "time",
+   "question"
+  ]
+ },
+ {
+  "id": "es-0150",
+  "target": "Mañana a las ocho",
+  "fr": "Demain à huit heures",
+  "en": "Tomorrow at eight",
+  "noteFr": "« a las ocho de la mañana » = 8 h du matin ; « de la tarde » = du soir (jusqu'à 20-21 h).",
+  "noteEn": "\"a las ocho de la mañana\" = 8 a.m.; \"de la tarde\" = p.m. (until about 8-9 p.m.).",
+  "cloze": "Mañana {{a}} las ocho",
+  "tags": [
+   "time",
+   "preposition"
+  ]
+ }
+]

@@ -1,0 +1,539 @@
+[
+  {
+    "id": "es-0201",
+    "target": "mi novia",
+    "fr": "ma copine",
+    "en": "my girlfriend",
+    "noteFr": "novia = copine (ou fiancée, mariée). Au masculin : mi novio.",
+    "noteEn": "novia = girlfriend (also fiancée, bride). Masculine: mi novio.",
+    "tags": [
+      "family"
+    ]
+  },
+  {
+    "id": "es-0202",
+    "target": "Mi novia se llama Ana",
+    "fr": "Ma copine s'appelle Ana",
+    "en": "My girlfriend is called Ana",
+    "tags": [
+      "family"
+    ]
+  },
+  {
+    "id": "es-0203",
+    "target": "mi hermano",
+    "fr": "mon frère",
+    "en": "my brother",
+    "noteFr": "Le h est muet : « ermano ».",
+    "noteEn": "The h is silent: \"ermano\".",
+    "tags": [
+      "family"
+    ]
+  },
+  {
+    "id": "es-0204",
+    "target": "Tengo una hermana",
+    "fr": "J'ai une sœur",
+    "en": "I have a sister",
+    "tags": [
+      "family"
+    ]
+  },
+  {
+    "id": "es-0205",
+    "target": "mis padres",
+    "fr": "mes parents",
+    "en": "my parents",
+    "noteFr": "Faux ami : los parientes = la famille au sens large (oncles, cousins…).",
+    "noteEn": "Trap: los parientes = relatives, not parents.",
+    "tags": [
+      "family"
+    ]
+  },
+  {
+    "id": "es-0206",
+    "target": "mis amigos",
+    "fr": "mes amis / mes potes",
+    "en": "my friends",
+    "tags": [
+      "family"
+    ]
+  },
+  {
+    "id": "es-0207",
+    "target": "Vale",
+    "fr": "D'accord / OK",
+    "en": "OK / all right",
+    "noteFr": "Le « OK » espagnol, partout en Espagne. Le v se prononce presque comme un b.",
+    "noteEn": "The Spanish \"OK\", used all the time in Spain. The v sounds close to a b.",
+    "tags": [
+      "filler"
+    ]
+  },
+  {
+    "id": "es-0208",
+    "target": "¡Qué bien!",
+    "fr": "Super ! / Trop bien !",
+    "en": "Great! / How nice!",
+    "tags": [
+      "filler"
+    ]
+  },
+  {
+    "id": "es-0209",
+    "target": "el trabajo",
+    "fr": "le travail / le boulot",
+    "en": "work / the job",
+    "noteFr": "Le j se prononce comme un r raclé au fond de la gorge.",
+    "noteEn": "The j is a throaty h, like the ch in \"loch\".",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "es-0210",
+    "target": "Trabajo como desarrollador",
+    "fr": "Je travaille comme développeur",
+    "en": "I work as a developer",
+    "noteFr": "Pas d'article après como. Une femme dit desarrolladora.",
+    "noteEn": "No article after como. A woman says desarrolladora.",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "es-0211",
+    "target": "Trabajo en una empresa de software",
+    "fr": "Je travaille dans une boîte de logiciels",
+    "en": "I work at a software company",
+    "noteFr": "la empresa = l'entreprise, la boîte.",
+    "noteEn": "la empresa = the company.",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "es-0212",
+    "target": "el ordenador",
+    "fr": "l'ordinateur",
+    "en": "the computer",
+    "noteFr": "En Espagne on dit ordenador ; computadora, c'est en Amérique latine.",
+    "noteEn": "Spain says ordenador; computadora is Latin American.",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "es-0213",
+    "target": "¿En qué trabajas?",
+    "fr": "Tu fais quoi dans la vie ?",
+    "en": "What do you do for a living?",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "es-0214",
+    "target": "Hago deporte",
+    "fr": "Je fais du sport",
+    "en": "I do sport / I work out",
+    "noteFr": "Pas d'article : hago deporte, jamais « hago del deporte ».",
+    "noteEn": "No article: hago deporte.",
+    "tags": [
+      "hobbies"
+    ]
+  },
+  {
+    "id": "es-0215",
+    "target": "Toco la guitarra",
+    "fr": "Je joue de la guitare",
+    "en": "I play the guitar",
+    "noteFr": "tocar pour un instrument, jugar pour un jeu ou un sport.",
+    "noteEn": "tocar for an instrument, jugar for a game or a sport.",
+    "tags": [
+      "hobbies"
+    ]
+  },
+  {
+    "id": "es-0216",
+    "target": "Me gusta viajar",
+    "fr": "J'aime voyager",
+    "en": "I like travelling",
+    "tags": [
+      "hobbies"
+    ]
+  },
+  {
+    "id": "es-0217",
+    "target": "¿Qué haces en tu tiempo libre?",
+    "fr": "Tu fais quoi pendant ton temps libre ?",
+    "en": "What do you do in your free time?",
+    "tags": [
+      "hobbies"
+    ]
+  },
+  {
+    "id": "es-0218",
+    "target": "Mi hermano es muy simpático",
+    "fr": "Mon frère est très sympa",
+    "en": "My brother is really nice",
+    "noteFr": "ser pour le caractère (ce qu'on est), estar pour un état passager.",
+    "noteEn": "ser for character (what someone is like), estar for a passing state.",
+    "cloze": "Mi hermano {{es}} muy simpático",
+    "tags": [
+      "describe"
+    ]
+  },
+  {
+    "id": "es-0219",
+    "target": "Mi novia es muy divertida",
+    "fr": "Ma copine est très drôle",
+    "en": "My girlfriend is really fun",
+    "noteFr": "divertido = drôle, amusant. L'adjectif s'accorde : divertido / divertida.",
+    "noteEn": "divertido = fun, funny. It agrees: divertido / divertida.",
+    "cloze": "Mi novia es muy {{divertida}}",
+    "tags": [
+      "describe"
+    ]
+  },
+  {
+    "id": "es-0220",
+    "target": "Estoy contento",
+    "fr": "Je suis content",
+    "en": "I'm happy / pleased",
+    "noteFr": "Un état, donc estar. Une femme dit : estoy contenta.",
+    "noteEn": "A state, so estar. A woman says: estoy contenta.",
+    "cloze": "{{Estoy}} contento",
+    "tags": [
+      "describe"
+    ]
+  },
+  {
+    "id": "es-0221",
+    "target": "El trabajo es aburrido",
+    "fr": "Le travail est ennuyeux",
+    "en": "Work is boring",
+    "noteFr": "ser aburrido = être ennuyeux ; estar aburrido = s'ennuyer.",
+    "noteEn": "ser aburrido = to be boring; estar aburrido = to be bored.",
+    "cloze": "El trabajo {{es}} aburrido",
+    "tags": [
+      "describe"
+    ]
+  },
+  {
+    "id": "es-0222",
+    "target": "Estoy aburrido",
+    "fr": "Je m'ennuie",
+    "en": "I'm bored",
+    "noteFr": "Avec estar : je m'ennuie. « Soy aburrido » = je suis quelqu'un d'ennuyeux !",
+    "noteEn": "With estar: I'm bored. \"Soy aburrido\" = I'm a boring person!",
+    "cloze": "{{Estoy}} aburrido",
+    "tags": [
+      "describe"
+    ]
+  },
+  {
+    "id": "es-0223",
+    "target": "Tu amigo es muy majo",
+    "fr": "Ton pote est très sympa",
+    "en": "Your friend is really nice",
+    "noteFr": "majo / maja : « sympa », très courant en Espagne.",
+    "noteEn": "majo / maja: \"nice, friendly\", very common in Spain.",
+    "tags": [
+      "describe"
+    ]
+  },
+  {
+    "id": "es-0224",
+    "target": "Mi hermano vive en París",
+    "fr": "Mon frère habite à Paris",
+    "en": "My brother lives in Paris",
+    "noteFr": "Paris s'écrit París, avec l'accent sur le i.",
+    "noteEn": "Paris is spelled París, stressed on the i.",
+    "cloze": "Mi hermano {{vive}} en París",
+    "tags": [
+      "verbs"
+    ]
+  },
+  {
+    "id": "es-0225",
+    "target": "Mi novia trabaja en un banco",
+    "fr": "Ma copine travaille dans une banque",
+    "en": "My girlfriend works at a bank",
+    "noteFr": "el banco est masculin (la banque).",
+    "noteEn": "el banco is masculine, unlike French la banque.",
+    "tags": [
+      "verbs",
+      "work"
+    ]
+  },
+  {
+    "id": "es-0226",
+    "target": "Mi hermana tiene treinta años",
+    "fr": "Ma sœur a trente ans",
+    "en": "My sister is thirty",
+    "tags": [
+      "verbs",
+      "family"
+    ]
+  },
+  {
+    "id": "es-0227",
+    "target": "Mis padres viven en Francia",
+    "fr": "Mes parents habitent en France",
+    "en": "My parents live in France",
+    "cloze": "Mis padres {{viven}} en Francia",
+    "tags": [
+      "verbs",
+      "family"
+    ]
+  },
+  {
+    "id": "es-0228",
+    "target": "Vivimos en París",
+    "fr": "On habite à Paris",
+    "en": "We live in Paris",
+    "noteFr": "Pas de « on » en espagnol : on utilise la forme nosotros, en -mos.",
+    "noteEn": "nosotros forms end in -mos; the pronoun is usually dropped.",
+    "cloze": "{{Vivimos}} en París",
+    "tags": [
+      "verbs"
+    ]
+  },
+  {
+    "id": "es-0229",
+    "target": "Somos franceses",
+    "fr": "On est français",
+    "en": "We're French",
+    "noteFr": "Pas de majuscule aux nationalités. Singulier : francés, francesa.",
+    "noteEn": "No capital on nationalities. Singular: francés, francesa.",
+    "cloze": "{{Somos}} franceses",
+    "tags": [
+      "verbs"
+    ]
+  },
+  {
+    "id": "es-0230",
+    "target": "Estamos de vacaciones",
+    "fr": "On est en vacances",
+    "en": "We're on holiday",
+    "noteFr": "de vacaciones, toujours au pluriel, et pas « en ».",
+    "noteEn": "de vacaciones: always plural, with de.",
+    "tags": [
+      "verbs"
+    ]
+  },
+  {
+    "id": "es-0231",
+    "target": "¿De dónde sois?",
+    "fr": "Vous venez d'où ? [à plusieurs personnes qu'on tutoie]",
+    "en": "Where are you from? [informal plural, you all]",
+    "noteFr": "vosotros = « vous » pour plusieurs personnes qu'on tutoie. Typique de l'Espagne.",
+    "noteEn": "vosotros = informal \"you all\". Typical of Spain.",
+    "cloze": "¿De dónde {{sois}}?",
+    "tags": [
+      "vosotros"
+    ]
+  },
+  {
+    "id": "es-0232",
+    "target": "¿Qué hacéis esta noche?",
+    "fr": "Vous faites quoi ce soir ? [à plusieurs amis]",
+    "en": "What are you doing tonight? [you all, informal]",
+    "noteFr": "Formes vosotros en -áis, -éis, -ís, avec l'accent tonique sur la fin.",
+    "noteEn": "vosotros forms end in -áis, -éis, -ís, stressed on the ending.",
+    "cloze": "¿Qué {{hacéis}} esta noche?",
+    "tags": [
+      "vosotros"
+    ]
+  },
+  {
+    "id": "es-0233",
+    "target": "¿Queréis tomar algo?",
+    "fr": "Vous voulez boire un verre ? [à plusieurs amis]",
+    "en": "Do you want to get a drink? [you all, informal]",
+    "cloze": "¿{{Queréis}} tomar algo?",
+    "tags": [
+      "vosotros"
+    ]
+  },
+  {
+    "id": "es-0234",
+    "target": "¿Vais a la fiesta?",
+    "fr": "Vous allez à la soirée ? [à plusieurs amis]",
+    "en": "Are you going to the party? [you all, informal]",
+    "noteFr": "la fiesta = la fête, la soirée.",
+    "noteEn": "la fiesta = the party.",
+    "tags": [
+      "vosotros"
+    ]
+  },
+  {
+    "id": "es-0235",
+    "target": "¿Cómo está usted?",
+    "fr": "Comment allez-vous ? [formel, à une personne]",
+    "en": "How are you? [formal, one person]",
+    "noteFr": "usted = vouvoiement, avec le verbe à la 3e personne. Rare entre jeunes en Espagne.",
+    "noteEn": "usted = formal you, with a 3rd-person verb. Rare among young people in Spain.",
+    "tags": [
+      "usted"
+    ]
+  },
+  {
+    "id": "es-0236",
+    "target": "Puedes tutearme",
+    "fr": "Tu peux me tutoyer",
+    "en": "You can call me tú [drop the formal usted]",
+    "noteFr": "En Espagne on se tutoie très vite, même avec des inconnus.",
+    "noteEn": "Spaniards switch to tú very quickly, even with strangers.",
+    "tags": [
+      "usted"
+    ],
+    "produce": false
+  },
+  {
+    "id": "es-0237",
+    "target": "Creo que sí",
+    "fr": "Je crois que oui",
+    "en": "I think so",
+    "noteFr": "Le contraire : creo que no.",
+    "noteEn": "The opposite: creo que no.",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "es-0238",
+    "target": "Tienes razón",
+    "fr": "Tu as raison",
+    "en": "You're right",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "es-0239",
+    "target": "Me parece bien",
+    "fr": "Ça me va / Ça me paraît bien",
+    "en": "Sounds good to me",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "es-0240",
+    "target": "¿Qué te parece?",
+    "fr": "Qu'est-ce que tu en penses ?",
+    "en": "What do you think?",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "es-0241",
+    "target": "Estoy de acuerdo",
+    "fr": "Je suis d'accord",
+    "en": "I agree",
+    "noteFr": "Avec estar, jamais ser. Négation : no estoy de acuerdo.",
+    "noteEn": "With estar, never ser. Negative: no estoy de acuerdo.",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "es-0242",
+    "target": "Depende",
+    "fr": "Ça dépend",
+    "en": "It depends",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "es-0243",
+    "target": "Pues no sé",
+    "fr": "Ben, je sais pas",
+    "en": "Well, I don't know",
+    "noteFr": "pues = « ben, eh bien » : le mot pour gagner du temps en début de phrase.",
+    "noteEn": "pues = \"well\": the word that buys you time at the start of a sentence.",
+    "tags": [
+      "filler"
+    ]
+  },
+  {
+    "id": "es-0244",
+    "target": "A ver",
+    "fr": "Voyons voir",
+    "en": "Let's see",
+    "noteFr": "Se prononce comme « haber ». Sert à réfléchir ou à attirer l'attention.",
+    "noteEn": "Sounds just like \"haber\". Used to think aloud or to get attention.",
+    "tags": [
+      "filler"
+    ]
+  },
+  {
+    "id": "es-0245",
+    "target": "Venga, vamos",
+    "fr": "Allez, on y va",
+    "en": "Come on, let's go",
+    "noteFr": "venga = « allez ». Sert aussi à dire d'accord ou à finir un appel.",
+    "noteEn": "venga = \"come on\". Also used to agree or to wrap up a call.",
+    "tags": [
+      "filler"
+    ]
+  },
+  {
+    "id": "es-0246",
+    "target": "¡Qué guay!",
+    "fr": "Trop cool !",
+    "en": "How cool!",
+    "noteFr": "guay = cool, typique de l'Espagne (familier).",
+    "noteEn": "guay = cool, typical of Spain (informal).",
+    "tags": [
+      "filler"
+    ]
+  },
+  {
+    "id": "es-0247",
+    "target": "Hombre, claro",
+    "fr": "Ben évidemment",
+    "en": "Well, of course",
+    "noteFr": "hombre : interjection très espagnole, dite aussi à une femme.",
+    "noteEn": "hombre: a very Spanish interjection, said to women too.",
+    "tags": [
+      "filler"
+    ]
+  },
+  {
+    "id": "es-0248",
+    "target": "¿En serio?",
+    "fr": "Sérieux ?",
+    "en": "Seriously? / Really?",
+    "tags": [
+      "filler"
+    ]
+  },
+  {
+    "id": "es-0249",
+    "target": "¡Qué va!",
+    "fr": "Mais non ! / Pas du tout !",
+    "en": "No way! / Not at all!",
+    "noteFr": "Façon familière et très courante en Espagne de dire non.",
+    "noteEn": "A very common, informal way to say no in Spain.",
+    "tags": [
+      "filler"
+    ]
+  },
+  {
+    "id": "es-0250",
+    "target": "¿Qué pasa, tío?",
+    "fr": "Quoi de neuf, mec ? [familier]",
+    "en": "What's up, mate? [informal]",
+    "noteFr": "tío / tía = oncle / tante, mais entre amis = « mec » / « meuf ».",
+    "noteEn": "tío / tía = uncle / aunt, but among friends = \"mate, dude\".",
+    "tags": [
+      "filler"
+    ],
+    "produce": false
+  }
+]

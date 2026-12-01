@@ -1,0 +1,307 @@
+[
+ {
+  "id": "q-001",
+  "text": "What gave you energy today?",
+  "theme": "Energy"
+ },
+ {
+  "id": "q-002",
+  "text": "What are you avoiding at the moment?",
+  "theme": "Listening to yourself"
+ },
+ {
+  "id": "q-003",
+  "text": "Who have you not spoken to in too long?",
+  "theme": "People"
+ },
+ {
+  "id": "q-004",
+  "text": "What is the one thing at work that, if done, would make this week a success?",
+  "theme": "Work"
+ },
+ {
+  "id": "q-005",
+  "text": "What is something you changed your mind about recently?",
+  "theme": "Growth"
+ },
+ {
+  "id": "q-006",
+  "text": "What made you laugh this week?",
+  "theme": "Joy"
+ },
+ {
+  "id": "q-007",
+  "text": "What matters most to you this quarter? Did today serve it?",
+  "theme": "Direction"
+ },
+ {
+  "id": "q-008",
+  "text": "How does your body feel right now, from head to feet?",
+  "theme": "Body"
+ },
+ {
+  "id": "q-009",
+  "text": "What are three good things from today?",
+  "theme": "Gratitude"
+ },
+ {
+  "id": "q-010",
+  "text": "Why did you pick up your phone just now?",
+  "theme": "Phone"
+ },
+ {
+  "id": "q-011",
+  "text": "What drained you today, and could you do less of it?",
+  "theme": "Energy"
+ },
+ {
+  "id": "q-012",
+  "text": "What do you actually want this week, as opposed to what you should want?",
+  "theme": "Listening to yourself"
+ },
+ {
+  "id": "q-013",
+  "text": "Who made your week better? Have you told them?",
+  "theme": "People"
+ },
+ {
+  "id": "q-014",
+  "text": "What did you learn at work this week?",
+  "theme": "Work"
+ },
+ {
+  "id": "q-015",
+  "text": "What skill would the you of next year thank you for starting now?",
+  "theme": "Growth"
+ },
+ {
+  "id": "q-016",
+  "text": "What are you looking forward to?",
+  "theme": "Joy"
+ },
+ {
+  "id": "q-017",
+  "text": "What would you regret not having tried in five years?",
+  "theme": "Direction"
+ },
+ {
+  "id": "q-018",
+  "text": "What did training teach you this week?",
+  "theme": "Body"
+ },
+ {
+  "id": "q-019",
+  "text": "What do you take for granted that you would miss badly?",
+  "theme": "Gratitude"
+ },
+ {
+  "id": "q-020",
+  "text": "What did you want to feel when you opened this app?",
+  "theme": "Phone"
+ },
+ {
+  "id": "q-021",
+  "text": "When did you last feel fully rested? What made it possible?",
+  "theme": "Energy"
+ },
+ {
+  "id": "q-022",
+  "text": "What is your gut telling you that your head keeps overruling?",
+  "theme": "Listening to yourself"
+ },
+ {
+  "id": "q-023",
+  "text": "What is one thing you appreciate about your girlfriend that you have not said out loud recently?",
+  "theme": "People"
+ },
+ {
+  "id": "q-024",
+  "text": "What are you doing at work out of habit that no longer serves anyone?",
+  "theme": "Work"
+ },
+ {
+  "id": "q-025",
+  "text": "What small risk could you take this week?",
+  "theme": "Growth"
+ },
+ {
+  "id": "q-026",
+  "text": "What small pleasure did you rush through today?",
+  "theme": "Joy"
+ },
+ {
+  "id": "q-027",
+  "text": "Which of your projects still excites you, and which has become a duty?",
+  "theme": "Direction"
+ },
+ {
+  "id": "q-028",
+  "text": "Are you sleeping enough? What is in the way?",
+  "theme": "Body"
+ },
+ {
+  "id": "q-029",
+  "text": "Who helped you become who you are? What did they give you?",
+  "theme": "Gratitude"
+ },
+ {
+  "id": "q-030",
+  "text": "What could you do in the next ten minutes instead of scrolling?",
+  "theme": "Phone"
+ },
+ {
+  "id": "q-031",
+  "text": "What is one thing your body is asking for right now?",
+  "theme": "Energy"
+ },
+ {
+  "id": "q-032",
+  "text": "What did you say yes to recently that you wanted to say no to?",
+  "theme": "Listening to yourself"
+ },
+ {
+  "id": "q-033",
+  "text": "Which friend would you like to see more often? What is the next step?",
+  "theme": "People"
+ },
+ {
+  "id": "q-034",
+  "text": "What would you work on if you could choose freely for a month?",
+  "theme": "Work"
+ },
+ {
+  "id": "q-035",
+  "text": "What did you fail at recently, and what did it teach you?",
+  "theme": "Growth"
+ },
+ {
+  "id": "q-036",
+  "text": "What would a perfect ordinary Tuesday look like?",
+  "theme": "Joy"
+ },
+ {
+  "id": "q-037",
+  "text": "What is one thing you could stop doing to make room for what matters?",
+  "theme": "Direction"
+ },
+ {
+  "id": "q-038",
+  "text": "When did you last spend an hour outside without your phone?",
+  "theme": "Body"
+ },
+ {
+  "id": "q-039",
+  "text": "What went better than expected this week?",
+  "theme": "Gratitude"
+ },
+ {
+  "id": "q-040",
+  "text": "What part of today would you happily repeat tomorrow?",
+  "theme": "Energy"
+ },
+ {
+  "id": "q-041",
+  "text": "If nobody would ever know, what would you do differently tomorrow?",
+  "theme": "Listening to yourself"
+ },
+ {
+  "id": "q-042",
+  "text": "Who do you admire at the moment, and for what exactly?",
+  "theme": "People"
+ },
+ {
+  "id": "q-043",
+  "text": "Which piece of feedback are you still thinking about?",
+  "theme": "Work"
+ },
+ {
+  "id": "q-044",
+  "text": "What are you better at than a year ago?",
+  "theme": "Growth"
+ },
+ {
+  "id": "q-045",
+  "text": "What song, place or meal lifted your mood lately?",
+  "theme": "Joy"
+ },
+ {
+  "id": "q-046",
+  "text": "If this month were a chapter, what would its title be?",
+  "theme": "Direction"
+ },
+ {
+  "id": "q-047",
+  "text": "What did you eat today that you really enjoyed?",
+  "theme": "Body"
+ },
+ {
+  "id": "q-048",
+  "text": "What problem from last year no longer bothers you?",
+  "theme": "Gratitude"
+ },
+ {
+  "id": "q-049",
+  "text": "Which activity made time disappear this week?",
+  "theme": "Energy"
+ },
+ {
+  "id": "q-050",
+  "text": "What feeling have you been pushing away lately?",
+  "theme": "Listening to yourself"
+ },
+ {
+  "id": "q-051",
+  "text": "What conversation are you postponing?",
+  "theme": "People"
+ },
+ {
+  "id": "q-052",
+  "text": "What are you proud of at work that nobody noticed?",
+  "theme": "Work"
+ },
+ {
+  "id": "q-053",
+  "text": "What is one habit you could drop without missing it?",
+  "theme": "Growth"
+ },
+ {
+  "id": "q-054",
+  "text": "When did you last do something for the first time?",
+  "theme": "Joy"
+ },
+ {
+  "id": "q-055",
+  "text": "What does a good life look like for you at 40?",
+  "theme": "Direction"
+ },
+ {
+  "id": "q-056",
+  "text": "What would make today feel like enough?",
+  "theme": "Listening to yourself"
+ },
+ {
+  "id": "q-057",
+  "text": "When did you last ask someone for help?",
+  "theme": "People"
+ },
+ {
+  "id": "q-058",
+  "text": "What are you curious about right now?",
+  "theme": "Growth"
+ },
+ {
+  "id": "q-059",
+  "text": "What is beautiful in the place where you are right now?",
+  "theme": "Joy"
+ },
+ {
+  "id": "q-060",
+  "text": "What is the smallest next step on the thing you keep thinking about?",
+  "theme": "Direction"
+ },
+ {
+  "id": "q-061",
+  "text": "Where are you going too fast?",
+  "theme": "Listening to yourself"
+ }
+]

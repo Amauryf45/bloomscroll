@@ -1,0 +1,557 @@
+[
+  {
+    "id": "es-0251",
+    "target": "He comido",
+    "fr": "J'ai mangé",
+    "en": "I've eaten",
+    "noteFr": "haber + participe : -ar donne -ado, -er / -ir donnent -ido. He, has, ha…",
+    "noteEn": "haber + participle: -ar gives -ado, -er / -ir give -ido. He, has, ha…",
+    "tags": [
+      "perfecto"
+    ]
+  },
+  {
+    "id": "es-0252",
+    "target": "Hoy he trabajado mucho",
+    "fr": "Aujourd'hui j'ai beaucoup travaillé",
+    "en": "I've worked a lot today",
+    "noteFr": "En Espagne : pretérito perfecto si la période n'est pas finie (hoy, esta semana).",
+    "noteEn": "In Spain: pretérito perfecto when the period isn't over (hoy, esta semana).",
+    "cloze": "Hoy {{he trabajado}} mucho",
+    "tags": [
+      "perfecto"
+    ]
+  },
+  {
+    "id": "es-0253",
+    "target": "¿Has estado en Madrid?",
+    "fr": "Tu es déjà allé à Madrid ?",
+    "en": "Have you been to Madrid?",
+    "noteFr": "Toujours haber, jamais ser : pas de « je suis allé » en espagnol.",
+    "noteEn": "Always haber as the auxiliary, never ser or estar.",
+    "tags": [
+      "perfecto"
+    ]
+  },
+  {
+    "id": "es-0254",
+    "target": "Todavía no he comido",
+    "fr": "Je n'ai pas encore mangé",
+    "en": "I haven't eaten yet",
+    "noteFr": "todavía no = pas encore. Rien ne se glisse entre he et comido.",
+    "noteEn": "todavía no = not yet. Nothing goes between he and comido.",
+    "tags": [
+      "perfecto"
+    ]
+  },
+  {
+    "id": "es-0255",
+    "target": "Nunca he estado en Sevilla",
+    "fr": "Je ne suis jamais allé à Séville",
+    "en": "I've never been to Seville",
+    "noteFr": "nunca devant le verbe : pas besoin de « no ».",
+    "noteEn": "nunca before the verb: no extra \"no\" needed.",
+    "tags": [
+      "perfecto"
+    ]
+  },
+  {
+    "id": "es-0256",
+    "target": "Esta semana he hecho mucho deporte",
+    "fr": "Cette semaine j'ai fait beaucoup de sport",
+    "en": "I've done a lot of sport this week",
+    "noteFr": "hecho : participe irrégulier de hacer.",
+    "noteEn": "hecho: irregular participle of hacer.",
+    "cloze": "Esta semana he {{hecho}} mucho deporte",
+    "tags": [
+      "perfecto"
+    ]
+  },
+  {
+    "id": "es-0257",
+    "target": "Hoy he visto a mi hermano",
+    "fr": "Aujourd'hui j'ai vu mon frère",
+    "en": "I saw my brother today",
+    "noteFr": "visto : participe de ver. Et « a » devant une personne complément.",
+    "noteEn": "visto: participle of ver. Note the \"a\" before a person as object.",
+    "tags": [
+      "perfecto"
+    ]
+  },
+  {
+    "id": "es-0258",
+    "target": "¿Qué has hecho hoy?",
+    "fr": "Qu'est-ce que tu as fait aujourd'hui ?",
+    "en": "What have you done today?",
+    "tags": [
+      "perfecto"
+    ]
+  },
+  {
+    "id": "es-0259",
+    "target": "Ayer fui al cine",
+    "fr": "Hier je suis allé au ciné",
+    "en": "I went to the cinema yesterday",
+    "noteFr": "Période terminée (ayer = hier) : indefinido. fui = je suis allé.",
+    "noteEn": "Finished period (ayer): indefinido. fui = I went.",
+    "cloze": "Ayer {{fui}} al cine",
+    "tags": [
+      "indefinido"
+    ]
+  },
+  {
+    "id": "es-0260",
+    "target": "Fue genial",
+    "fr": "C'était génial",
+    "en": "It was great",
+    "noteFr": "ir et ser ont le même passé : fui, fuiste, fue. Le contexte tranche.",
+    "noteEn": "ir and ser share the same past: fui, fuiste, fue. Context decides.",
+    "tags": [
+      "indefinido"
+    ]
+  },
+  {
+    "id": "es-0261",
+    "target": "La semana pasada estuve en Barcelona",
+    "fr": "La semaine dernière j'étais à Barcelone",
+    "en": "Last week I was in Barcelona",
+    "noteFr": "estuve : passé irrégulier de estar, sans accent écrit.",
+    "noteEn": "estuve: irregular past of estar, no written accent.",
+    "tags": [
+      "indefinido"
+    ]
+  },
+  {
+    "id": "es-0262",
+    "target": "Ayer hice deporte",
+    "fr": "Hier j'ai fait du sport",
+    "en": "I worked out yesterday",
+    "noteFr": "hice (j'ai fait), mais hizo avec un z (il / elle a fait).",
+    "noteEn": "hice (I did), but hizo with a z (he / she did).",
+    "tags": [
+      "indefinido"
+    ]
+  },
+  {
+    "id": "es-0263",
+    "target": "Ayer comí con mis padres",
+    "fr": "Hier j'ai mangé avec mes parents",
+    "en": "I had lunch with my parents yesterday",
+    "noteFr": "L'accent compte : comí = j'ai mangé. Comparer : hoy he comido.",
+    "noteEn": "The accent matters: comí = I ate. Compare: hoy he comido.",
+    "cloze": "Ayer {{comí}} con mis padres",
+    "tags": [
+      "indefinido"
+    ]
+  },
+  {
+    "id": "es-0264",
+    "target": "Anoche hablé con mi hermana",
+    "fr": "Hier soir j'ai parlé avec ma sœur",
+    "en": "I talked to my sister last night",
+    "noteFr": "hablé (j'ai parlé) ≠ hable. anoche = hier soir.",
+    "noteEn": "hablé (I spoke), stressed on the end. anoche = last night.",
+    "tags": [
+      "indefinido"
+    ]
+  },
+  {
+    "id": "es-0265",
+    "target": "Ayer tuve mucho trabajo",
+    "fr": "Hier j'ai eu beaucoup de boulot",
+    "en": "I had a lot of work yesterday",
+    "noteFr": "tuve : passé irrégulier de tener.",
+    "noteEn": "tuve: irregular past of tener.",
+    "tags": [
+      "indefinido"
+    ]
+  },
+  {
+    "id": "es-0266",
+    "target": "¿Qué hiciste ayer?",
+    "fr": "Qu'est-ce que tu as fait hier ?",
+    "en": "What did you do yesterday?",
+    "tags": [
+      "indefinido"
+    ]
+  },
+  {
+    "id": "es-0267",
+    "target": "Voy a comer",
+    "fr": "Je vais manger",
+    "en": "I'm going to eat",
+    "noteFr": "Comme en français, mais avec « a » : voy a + infinitif.",
+    "noteEn": "Like English \"going to\": voy a + infinitive.",
+    "tags": [
+      "future"
+    ]
+  },
+  {
+    "id": "es-0268",
+    "target": "¿Vas a venir mañana?",
+    "fr": "Tu vas venir demain ?",
+    "en": "Are you going to come tomorrow?",
+    "tags": [
+      "future"
+    ]
+  },
+  {
+    "id": "es-0269",
+    "target": "Mañana voy a trabajar desde casa",
+    "fr": "Demain je vais bosser de chez moi",
+    "en": "Tomorrow I'm going to work from home",
+    "tags": [
+      "future",
+      "work"
+    ]
+  },
+  {
+    "id": "es-0270",
+    "target": "Este verano vamos a viajar a Italia",
+    "fr": "Cet été on va voyager en Italie",
+    "en": "This summer we're going to travel to Italy",
+    "noteFr": "el verano = l'été. Avec un pays : viajar a, ir a.",
+    "noteEn": "el verano = summer. With a country: viajar a, ir a.",
+    "tags": [
+      "future"
+    ]
+  },
+  {
+    "id": "es-0271",
+    "target": "¿Qué vas a hacer este fin de semana?",
+    "fr": "Tu vas faire quoi ce week-end ?",
+    "en": "What are you going to do this weekend?",
+    "noteFr": "el fin de semana = le week-end. Familier : el finde.",
+    "noteEn": "el fin de semana = the weekend. Informal: el finde.",
+    "tags": [
+      "future"
+    ]
+  },
+  {
+    "id": "es-0272",
+    "target": "Salgo del trabajo a las seis",
+    "fr": "Je sors du boulot à six heures",
+    "en": "I leave work at six",
+    "noteFr": "Faux ami : salir = sortir. « Salir » en français = ensuciar.",
+    "noteEn": "salir = to go out, to leave. Irregular yo form: salgo.",
+    "tags": [
+      "false-friend"
+    ]
+  },
+  {
+    "id": "es-0273",
+    "target": "¿Cuál es tu nombre?",
+    "fr": "C'est quoi ton prénom ?",
+    "en": "What's your name?",
+    "noteFr": "Faux ami : el nombre = le prénom. Un nombre = un número.",
+    "noteEn": "el nombre = (first) name. Surname = el apellido.",
+    "tags": [
+      "false-friend"
+    ]
+  },
+  {
+    "id": "es-0274",
+    "target": "El viaje es muy largo",
+    "fr": "Le voyage est très long",
+    "en": "The trip is very long",
+    "noteFr": "Faux ami : largo = long. « Large » se dit ancho. Et el viaje est masculin.",
+    "noteEn": "Trap: largo = long. Wide = ancho, large = grande.",
+    "tags": [
+      "false-friend"
+    ]
+  },
+  {
+    "id": "es-0275",
+    "target": "No te oigo bien",
+    "fr": "Je ne t'entends pas bien",
+    "en": "I can't hear you well",
+    "noteFr": "Faux ami : entendre = oír. entender = comprendre (no entiendo).",
+    "noteEn": "oír = to hear (yo oigo). entender = to understand.",
+    "tags": [
+      "false-friend"
+    ]
+  },
+  {
+    "id": "es-0276",
+    "target": "Subo al tren",
+    "fr": "Je monte dans le train",
+    "en": "I'm getting on the train",
+    "noteFr": "Faux ami : subir = monter. « Subir » en français = sufrir.",
+    "noteEn": "subir = to go up, to get on. The opposite is bajar.",
+    "tags": [
+      "false-friend"
+    ]
+  },
+  {
+    "id": "es-0277",
+    "target": "La habitación es muy grande",
+    "fr": "La chambre est très grande",
+    "en": "The room is very big",
+    "noteFr": "Faux ami : la habitación = la chambre, la pièce. Une habitation = una vivienda.",
+    "noteEn": "la habitación = (bed)room, e.g. at a hotel.",
+    "tags": [
+      "false-friend"
+    ]
+  },
+  {
+    "id": "es-0278",
+    "target": "¿Puedes quitar esto?",
+    "fr": "Tu peux enlever ça ?",
+    "en": "Can you take this away?",
+    "noteFr": "Faux ami : quitar = enlever. Quitter = dejar ou irse de.",
+    "noteEn": "quitar = to remove, not \"to quit\" (that is dejar).",
+    "tags": [
+      "false-friend"
+    ]
+  },
+  {
+    "id": "es-0279",
+    "target": "Todavía no ha contestado",
+    "fr": "Il / elle n'a pas encore répondu",
+    "en": "He / she hasn't replied yet",
+    "noteFr": "Faux ami : contestar = répondre. Contester = cuestionar.",
+    "noteEn": "contestar = to answer, not \"to contest\".",
+    "tags": [
+      "false-friend"
+    ]
+  },
+  {
+    "id": "es-0280",
+    "target": "He discutido con mi novia",
+    "fr": "Je me suis disputé avec ma copine",
+    "en": "I've had an argument with my girlfriend",
+    "noteFr": "Faux ami : discutir = se disputer, le plus souvent. Discuter = hablar, charlar.",
+    "noteEn": "discutir usually means to argue. To chat = hablar, charlar.",
+    "tags": [
+      "false-friend"
+    ]
+  },
+  {
+    "id": "es-0281",
+    "target": "Estoy constipado",
+    "fr": "Je suis enrhumé",
+    "en": "I have a cold",
+    "noteFr": "Faux ami : constipado = enrhumé. Constipé se dit estreñido.",
+    "noteEn": "Trap: constipado = having a cold. Constipated = estreñido.",
+    "tags": [
+      "false-friend"
+    ]
+  },
+  {
+    "id": "es-0282",
+    "target": "Tengo mucho equipaje",
+    "fr": "J'ai beaucoup de bagages",
+    "en": "I have a lot of luggage",
+    "noteFr": "Faux ami : el equipaje = les bagages. L'équipage = la tripulación.",
+    "noteEn": "el equipaje = luggage, always singular, as in English.",
+    "tags": [
+      "false-friend"
+    ]
+  },
+  {
+    "id": "es-0283",
+    "target": "Voy a escribir una carta",
+    "fr": "Je vais écrire une lettre",
+    "en": "I'm going to write a letter",
+    "noteFr": "Faux ami : la carta = la lettre (ou le menu). Carte bancaire = la tarjeta.",
+    "noteEn": "la carta = letter (or menu). A bank or greeting card = la tarjeta.",
+    "tags": [
+      "false-friend"
+    ]
+  },
+  {
+    "id": "es-0284",
+    "target": "Mi hermana está embarazada",
+    "fr": "Ma sœur est enceinte",
+    "en": "My sister is pregnant",
+    "noteFr": "Faux ami : embarazada = enceinte. Embarrassé = avergonzado, incómodo.",
+    "noteEn": "Trap: embarazada = pregnant. Embarrassed = avergonzado.",
+    "tags": [
+      "false-friend"
+    ]
+  },
+  {
+    "id": "es-0285",
+    "target": "Estoy un poco débil",
+    "fr": "Je me sens un peu faible",
+    "en": "I feel a bit weak",
+    "noteFr": "Faux ami : débil = faible. « Débile » se dit tonto ou estúpido.",
+    "noteEn": "débil = weak, stressed on the first syllable.",
+    "tags": [
+      "false-friend"
+    ]
+  },
+  {
+    "id": "es-0286",
+    "target": "Voy a exprimir una naranja",
+    "fr": "Je vais presser une orange",
+    "en": "I'm going to squeeze an orange",
+    "noteFr": "Faux ami : exprimir = presser (un fruit). Exprimer = expresar.",
+    "noteEn": "exprimir = to squeeze. To express = expresar.",
+    "tags": [
+      "false-friend"
+    ]
+  },
+  {
+    "id": "es-0287",
+    "target": "Esto es para ti",
+    "fr": "C'est pour toi",
+    "en": "This is for you",
+    "noteFr": "para = destinataire, but, destination.",
+    "noteEn": "para = recipient, purpose, destination.",
+    "cloze": "Esto es {{para}} ti",
+    "tags": [
+      "por-para"
+    ]
+  },
+  {
+    "id": "es-0288",
+    "target": "Gracias por todo",
+    "fr": "Merci pour tout",
+    "en": "Thanks for everything",
+    "noteFr": "Piège : « merci pour » = gracias por. por = cause, raison, échange.",
+    "noteEn": "gracias por, never para. por = cause, reason, exchange.",
+    "cloze": "Gracias {{por}} todo",
+    "tags": [
+      "por-para"
+    ]
+  },
+  {
+    "id": "es-0289",
+    "target": "Necesito el ordenador para trabajar",
+    "fr": "J'ai besoin de l'ordinateur pour travailler",
+    "en": "I need the computer to work",
+    "noteFr": "para + infinitif = pour (faire quelque chose) : le but.",
+    "noteEn": "para + infinitive = in order to: the goal.",
+    "cloze": "Necesito el ordenador {{para}} trabajar",
+    "tags": [
+      "por-para"
+    ]
+  },
+  {
+    "id": "es-0290",
+    "target": "Voy a pasar por tu casa",
+    "fr": "Je vais passer par chez toi",
+    "en": "I'm going to drop by your place",
+    "noteFr": "por = par, à travers (un lieu qu'on traverse).",
+    "noteEn": "por = through, by, via (a place you pass).",
+    "cloze": "Voy a pasar {{por}} tu casa",
+    "tags": [
+      "por-para"
+    ]
+  },
+  {
+    "id": "es-0291",
+    "target": "Por la mañana hago deporte",
+    "fr": "Le matin je fais du sport",
+    "en": "I work out in the morning",
+    "noteFr": "Moments de la journée : por la mañana, por la tarde, por la noche.",
+    "noteEn": "Parts of the day: por la mañana, por la tarde, por la noche.",
+    "cloze": "{{Por}} la mañana hago deporte",
+    "tags": [
+      "por-para"
+    ]
+  },
+  {
+    "id": "es-0292",
+    "target": "El trabajo es para el lunes",
+    "fr": "Le travail est pour lundi",
+    "en": "The work is due on Monday",
+    "noteFr": "para + date = échéance, date limite.",
+    "noteEn": "para + date = deadline.",
+    "cloze": "El trabajo es {{para}} el lunes",
+    "tags": [
+      "por-para"
+    ]
+  },
+  {
+    "id": "es-0293",
+    "target": "Un minuto, por favor",
+    "fr": "Une minute, s'il vous plaît",
+    "en": "One minute, please",
+    "noteFr": "Genre inversé : el minuto, masculin (la minute).",
+    "noteEn": "el minuto is masculine, unlike French la minute.",
+    "tags": [
+      "gender"
+    ]
+  },
+  {
+    "id": "es-0294",
+    "target": "La leche está fría",
+    "fr": "Le lait est froid",
+    "en": "The milk is cold",
+    "noteFr": "Genre inversé : la leche, féminin (le lait). L'adjectif suit : fría.",
+    "noteEn": "la leche is feminine, unlike French le lait. So: fría.",
+    "cloze": "La leche está {{fría}}",
+    "tags": [
+      "gender"
+    ]
+  },
+  {
+    "id": "es-0295",
+    "target": "¿Me pasas la sal?",
+    "fr": "Tu me passes le sel ?",
+    "en": "Can you pass me the salt?",
+    "noteFr": "Genre inversé : la sal, féminin (le sel).",
+    "noteEn": "la sal is feminine, unlike French le sel.",
+    "tags": [
+      "gender"
+    ]
+  },
+  {
+    "id": "es-0296",
+    "target": "Mi coche es nuevo",
+    "fr": "Ma voiture est neuve",
+    "en": "My car is new",
+    "noteFr": "Genre inversé : el coche, masculin (la voiture). En Espagne : coche, pas carro.",
+    "noteEn": "el coche is masculine, unlike French la voiture. Spain says coche, not carro.",
+    "cloze": "Mi coche es {{nuevo}}",
+    "tags": [
+      "gender"
+    ]
+  },
+  {
+    "id": "es-0297",
+    "target": "¿De qué color es tu coche?",
+    "fr": "De quelle couleur est ta voiture ?",
+    "en": "What colour is your car?",
+    "noteFr": "Genre inversé : el color, masculin (la couleur).",
+    "noteEn": "el color is masculine, unlike French la couleur.",
+    "tags": [
+      "gender"
+    ]
+  },
+  {
+    "id": "es-0298",
+    "target": "Tengo la nariz fría",
+    "fr": "J'ai le nez froid",
+    "en": "My nose is cold",
+    "noteFr": "Genre inversé : la nariz, féminin (le nez).",
+    "noteEn": "la nariz is feminine, unlike French le nez.",
+    "tags": [
+      "gender"
+    ]
+  },
+  {
+    "id": "es-0299",
+    "target": "La sangre es roja",
+    "fr": "Le sang est rouge",
+    "en": "Blood is red",
+    "noteFr": "Genre inversé : la sangre, féminin (le sang). rojo / roja = rouge.",
+    "noteEn": "la sangre is feminine, unlike French le sang. rojo / roja = red.",
+    "tags": [
+      "gender"
+    ]
+  },
+  {
+    "id": "es-0300",
+    "target": "Me duele un diente",
+    "fr": "J'ai mal à une dent",
+    "en": "I have a toothache",
+    "noteFr": "Genre inversé : el diente, masculin (la dent). me duele marche comme me gusta.",
+    "noteEn": "el diente is masculine, unlike French la dent. me duele works like me gusta.",
+    "tags": [
+      "gender"
+    ]
+  }
+]

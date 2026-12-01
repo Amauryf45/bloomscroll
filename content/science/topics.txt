@@ -1,0 +1,258 @@
+# One line per card: Field | Wikipedia article title (English).
+# After editing, run: python3 scripts/build-science.py
+Physics | Quantum tunnelling
+Physics | Double-slit experiment
+Physics | Quantum entanglement
+Physics | Superconductivity
+Physics | Superfluidity
+Physics | Bose–Einstein condensate
+Physics | Casimir effect
+Physics | Cherenkov radiation
+Physics | Time dilation
+Physics | Twin paradox
+Physics | Gravitational wave
+Physics | Leidenfrost effect
+Physics | Mpemba effect
+Physics | Triple point
+Physics | Brownian motion
+Physics | Maxwell's demon
+Physics | Schrödinger's cat
+Physics | Uncertainty principle
+Physics | Antimatter
+Physics | Neutrino
+Physics | Higgs boson
+Physics | Absolute zero
+Physics | Sonoluminescence
+Physics | Coriolis force
+Physics | Doppler effect
+Physics | Rayleigh scattering
+Physics | Non-Newtonian fluid
+Physics | Ferrofluid
+Physics | Aerogel
+Physics | Graphene
+Physics | Quantum Zeno effect
+Physics | Entropy
+Physics | Nuclear fusion
+Physics | Oklo
+Physics | Ball lightning
+Physics | Triboluminescence
+Space | Neutron star
+Space | Magnetar
+Space | Pulsar
+Space | Black hole
+Space | Hawking radiation
+Space | Event horizon
+Space | Spaghettification
+Space | Dark matter
+Space | Dark energy
+Space | Cosmic microwave background
+Space | Fermi paradox
+Space | Drake equation
+Space | Oort cloud
+Space | Kuiper belt
+Space | Voyager 1
+Space | Pale Blue Dot
+Space | Great Red Spot
+Space | Europa (moon)
+Space | Enceladus
+Space | Titan (moon)
+Space | Io (moon)
+Space | Olympus Mons
+Space | Tidal locking
+Space | Lagrange point
+Space | Kessler syndrome
+Space | Roche limit
+Space | Rogue planet
+Space | Hot Jupiter
+Space | Gravitational lens
+Space | Supernova
+Space | Betelgeuse
+Space | Tunguska event
+Space | Chicxulub crater
+Space | ʻOumuamua
+Space | Wow! signal
+Space | Overview effect
+Space | Boötes Void
+Space | Sagittarius A*
+Space | Quasar
+Space | Carrington Event
+Life | Tardigrade
+Life | Turritopsis dohrnii
+Life | Axolotl
+Life | Mantis shrimp
+Life | Naked mole-rat
+Life | Octopus
+Life | Mimic octopus
+Life | Electric eel
+Life | Bombardier beetle
+Life | Pistol shrimp
+Life | Ophiocordyceps unilateralis
+Life | Slime mold
+Life | Physarum polycephalum
+Life | Pando (tree)
+Life | Armillaria ostoyae
+Life | Mycorrhizal network
+Life | Bioluminescence
+Life | Animal echolocation
+Life | Magnetoreception
+Life | Horizontal gene transfer
+Life | Endosymbiosis
+Life | CRISPR
+Life | Telomere
+Life | HeLa
+Life | Prion
+Life | Bacteriophage
+Life | Extremophile
+Life | Hydrothermal vent
+Life | Convergent evolution
+Life | Carcinisation
+Life | Cambrian explosion
+Life | Great Oxidation Event
+Life | Lazarus taxon
+Life | Coelacanth
+Life | Horseshoe crab
+Life | Greenland shark
+Life | Bar-tailed godwit
+Life | Arctic tern
+Life | Monarch butterfly
+Life | Periodical cicadas
+Life | Waggle dance
+Life | Leafcutter ant
+Life | Toxoplasma gondii
+Life | Venus flytrap
+Life | Welwitschia
+Life | Lichen
+Life | Gut microbiota
+Life | Photosynthesis
+Life | Cryptobiosis
+Life | Biological immortality
+Life | Wood frog
+Life | Platypus
+Life | Cuttlefish
+Mind and body | Neuroplasticity
+Mind and body | Placebo
+Mind and body | Phantom limb
+Mind and body | Synesthesia
+Mind and body | Blindsight
+Mind and body | Circadian rhythm
+Mind and body | Mirror neuron
+Mind and body | Split-brain
+Mind and body | Henry Molaison
+Mind and body | Phineas Gage
+Mind and body | Proprioception
+Mind and body | Glymphatic system
+Mind and body | Spacing effect
+Mind and body | Testing effect
+Mind and body | Forgetting curve
+Mind and body | Dunning–Kruger effect
+Mind and body | McGurk effect
+Mind and body | Change blindness
+Mind and body | Cocktail party effect
+Mind and body | Hedonic treadmill
+Mind and body | Flow (psychology)
+Mind and body | Lucid dream
+Mind and body | Sleep paralysis
+Mind and body | Brown adipose tissue
+Mind and body | Vagus nerve
+Mind and body | Mitochondrion
+Earth | Plate tectonics
+Earth | Geomagnetic reversal
+Earth | Snowball Earth
+Earth | Mariana Trench
+Earth | Thermohaline circulation
+Earth | Milankovitch cycles
+Earth | Permian–Triassic extinction event
+Earth | Year Without a Summer
+Earth | 1883 eruption of Krakatoa
+Earth | Yellowstone Caldera
+Earth | Lake Vostok
+Earth | Lake Nyos disaster
+Earth | Rogue wave
+Earth | Aurora
+Earth | Sprite (lightning)
+Earth | Catatumbo lightning
+Earth | Danakil Depression
+Earth | Messinian salinity crisis
+Earth | Zanclean flood
+Earth | Doggerland
+Earth | Pangaea
+Earth | Mid-Atlantic Ridge
+Earth | Kola Superdeep Borehole
+Earth | Permafrost
+Earth | Giant's Causeway
+Earth | Movile Cave
+Earth | Cave of the Crystals
+Chemistry | Periodic table
+Chemistry | Haber process
+Chemistry | Noble gas
+Chemistry | Buckminsterfullerene
+Chemistry | Chirality (chemistry)
+Chemistry | Catalysis
+Chemistry | Belousov–Zhabotinsky reaction
+Chemistry | Gallium
+Chemistry | Supercritical fluid
+Chemistry | Maillard reaction
+Chemistry | Thermite
+Chemistry | Fluoroantimonic acid
+Chemistry | Island of stability
+Chemistry | Radiocarbon dating
+Chemistry | Technetium
+Chemistry | Prussian blue
+Chemistry | Liquid crystal
+Chemistry | Ice Ih
+Chemistry | Capsaicin
+Maths | Monty Hall problem
+Maths | Birthday problem
+Maths | Benford's law
+Maths | Euler's identity
+Maths | Golden ratio
+Maths | Fibonacci sequence
+Maths | Mandelbrot set
+Maths | Fractal
+Maths | Coastline paradox
+Maths | Banach–Tarski paradox
+Maths | Hilbert's paradox of the Grand Hotel
+Maths | Gödel's incompleteness theorems
+Maths | Halting problem
+Maths | P versus NP problem
+Maths | Collatz conjecture
+Maths | Riemann hypothesis
+Maths | Four color theorem
+Maths | Möbius strip
+Maths | Klein bottle
+Maths | Simpson's paradox
+Maths | Bayes' theorem
+Maths | Central limit theorem
+Maths | Prisoner's dilemma
+Maths | Conway's Game of Life
+Maths | Butterfly effect
+Maths | Zipf's law
+Maths | Gabriel's horn
+Maths | Graham's number
+Maths | Seven Bridges of Königsberg
+Maths | Zeno's paradoxes
+Maths | Kolmogorov complexity
+Maths | Secretary problem
+History of science | Antikythera mechanism
+History of science | Michelson–Morley experiment
+History of science | Cavendish experiment
+History of science | Miller–Urey experiment
+History of science | Rosalind Franklin
+History of science | Ignaz Semmelweis
+History of science | Eratosthenes
+History of science | Foucault pendulum
+History of science | Trinity (nuclear test)
+History of science | Penicillin
+History of science | Smallpox
+History of science | Human Genome Project
+History of science | Large Hadron Collider
+History of science | LIGO
+History of science | James Webb Space Telescope
+History of science | Apollo 11
+History of science | Ada Lovelace
+History of science | Emmy Noether
+History of science | Srinivasa Ramanujan
+History of science | Marie Curie
+History of science | Galileo's Leaning Tower of Pisa experiment
+History of science | Eddington experiment
+History of science | Pitch drop experiment

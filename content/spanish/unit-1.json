@@ -1,0 +1,543 @@
+[
+  {
+    "id": "es-0001",
+    "target": "Hola",
+    "fr": "Salut / Bonjour",
+    "en": "Hello / Hi",
+    "noteFr": "Le h est toujours muet : « ola ». Marche à toute heure, avec tout le monde.",
+    "noteEn": "The h is always silent: 'ola'. Works at any time, with anyone.",
+    "tags": [
+      "greeting"
+    ]
+  },
+  {
+    "id": "es-0002",
+    "target": "Sí",
+    "fr": "Oui",
+    "en": "Yes",
+    "noteFr": "Avec accent = « oui ». Sans accent, « si » = « si » (condition).",
+    "noteEn": "With an accent = 'yes'. Without it, 'si' = 'if'.",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "es-0003",
+    "target": "No",
+    "fr": "Non",
+    "en": "No",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "es-0004",
+    "target": "Gracias",
+    "fr": "Merci",
+    "en": "Thank you",
+    "noteFr": "En Espagne, c devant i/e se prononce comme le « th » anglais de « think ».",
+    "noteEn": "In Spain, c before i/e sounds like the English 'th' in 'think'.",
+    "tags": [
+      "politeness"
+    ]
+  },
+  {
+    "id": "es-0005",
+    "target": "Por favor",
+    "fr": "S'il te plaît / S'il vous plaît",
+    "en": "Please",
+    "tags": [
+      "politeness"
+    ]
+  },
+  {
+    "id": "es-0006",
+    "target": "Buenos días",
+    "fr": "Bonjour (le matin)",
+    "en": "Good morning",
+    "noteFr": "Jusqu'au déjeuner, vers 14 h en Espagne. « Día » est masculin malgré le -a.",
+    "noteEn": "Used until lunch, around 2 pm in Spain. 'Día' is masculine despite the -a.",
+    "tags": [
+      "greeting"
+    ]
+  },
+  {
+    "id": "es-0007",
+    "target": "Buenas tardes",
+    "fr": "Bonjour (l'après-midi) / Bonsoir",
+    "en": "Good afternoon / Good evening",
+    "noteFr": "Du déjeuner jusqu'à la tombée de la nuit, vers 20-21 h.",
+    "noteEn": "From lunch until nightfall, around 8-9 pm.",
+    "tags": [
+      "greeting"
+    ]
+  },
+  {
+    "id": "es-0008",
+    "target": "Buenas noches",
+    "fr": "Bonsoir / Bonne nuit",
+    "en": "Good evening / Good night",
+    "noteFr": "Sert à saluer le soir en arrivant et à souhaiter bonne nuit en partant.",
+    "noteEn": "Used both to greet people at night and to say good night.",
+    "tags": [
+      "greeting"
+    ]
+  },
+  {
+    "id": "es-0009",
+    "target": "Adiós",
+    "fr": "Au revoir",
+    "en": "Goodbye",
+    "tags": [
+      "goodbye"
+    ]
+  },
+  {
+    "id": "es-0010",
+    "target": "Hasta luego",
+    "fr": "À plus tard / Au revoir",
+    "en": "See you later / Bye",
+    "noteFr": "L'au revoir le plus courant en Espagne, même avec des inconnus.",
+    "noteEn": "The most common goodbye in Spain, even with strangers.",
+    "tags": [
+      "goodbye"
+    ]
+  },
+  {
+    "id": "es-0011",
+    "target": "Hasta mañana",
+    "fr": "À demain",
+    "en": "See you tomorrow",
+    "noteFr": "ñ se prononce « gn » comme dans « montagne ».",
+    "noteEn": "ñ sounds like the 'ny' in 'canyon'.",
+    "tags": [
+      "goodbye"
+    ]
+  },
+  {
+    "id": "es-0012",
+    "target": "Muchas gracias",
+    "fr": "Merci beaucoup",
+    "en": "Thank you very much",
+    "tags": [
+      "politeness"
+    ]
+  },
+  {
+    "id": "es-0013",
+    "target": "De nada",
+    "fr": "De rien",
+    "en": "You're welcome",
+    "tags": [
+      "politeness"
+    ]
+  },
+  {
+    "id": "es-0014",
+    "target": "Perdón",
+    "fr": "Pardon",
+    "en": "Sorry / Excuse me",
+    "noteFr": "Pour une bousculade ou pour faire répéter. L'accent indique la syllabe forte : per-DÓN.",
+    "noteEn": "For bumping into someone or asking them to repeat. Stress the last syllable: per-DÓN.",
+    "tags": [
+      "politeness"
+    ]
+  },
+  {
+    "id": "es-0015",
+    "target": "Lo siento",
+    "fr": "Je suis désolé",
+    "en": "I'm sorry",
+    "noteFr": "Pour de vraies excuses ou de la compassion. Pour une broutille, « perdón » suffit.",
+    "noteEn": "For real apologies or sympathy. For small things, 'perdón' is enough.",
+    "tags": [
+      "politeness"
+    ]
+  },
+  {
+    "id": "es-0016",
+    "target": "¿Qué tal?",
+    "fr": "Ça va ?",
+    "en": "How's it going?",
+    "noteFr": "Les questions s'ouvrent par ¿. Très courant, convient à presque toutes les situations.",
+    "noteEn": "Questions open with ¿. Very common and fits almost any situation.",
+    "tags": [
+      "greeting",
+      "question"
+    ]
+  },
+  {
+    "id": "es-0017",
+    "target": "Bien, gracias",
+    "fr": "Bien, merci",
+    "en": "Fine, thanks",
+    "tags": [
+      "greeting"
+    ]
+  },
+  {
+    "id": "es-0018",
+    "target": "¿Y tú?",
+    "fr": "Et toi ?",
+    "en": "And you? (informal)",
+    "tags": [
+      "greeting",
+      "question"
+    ]
+  },
+  {
+    "id": "es-0019",
+    "target": "Muy bien",
+    "fr": "Très bien",
+    "en": "Very well / Great",
+    "tags": [
+      "greeting"
+    ]
+  },
+  {
+    "id": "es-0020",
+    "target": "Regular",
+    "fr": "Bof / Moyen",
+    "en": "So-so",
+    "noteFr": "Faux ami : ici « regular » veut dire « moyen », pas « régulier ».",
+    "noteEn": "False friend: here it means 'so-so', not 'regular'.",
+    "tags": [
+      "greeting"
+    ]
+  },
+  {
+    "id": "es-0021",
+    "target": "¿Cómo estás?",
+    "fr": "Comment vas-tu ? (tu)",
+    "en": "How are you? (informal)",
+    "tags": [
+      "greeting",
+      "question"
+    ]
+  },
+  {
+    "id": "es-0022",
+    "target": "Estoy bien",
+    "fr": "Je vais bien",
+    "en": "I'm fine",
+    "noteFr": "État du moment → estar, pas ser. « Soy bien » est faux.",
+    "noteEn": "A current state → estar, not ser. 'Soy bien' is wrong.",
+    "cloze": "{{Estoy}} bien",
+    "tags": [
+      "greeting",
+      "estar"
+    ]
+  },
+  {
+    "id": "es-0023",
+    "target": "¿Cómo te llamas?",
+    "fr": "Comment tu t'appelles ? (tu)",
+    "en": "What's your name? (informal)",
+    "noteFr": "ll se prononce à peu près comme le « y » de « yaourt » : « yamas ».",
+    "noteEn": "ll sounds roughly like the 'y' in 'yes': 'yamas'.",
+    "tags": [
+      "introduction",
+      "question"
+    ]
+  },
+  {
+    "id": "es-0024",
+    "target": "Me llamo Amaury",
+    "fr": "Je m'appelle Amaury",
+    "en": "My name is Amaury",
+    "cloze": "Me {{llamo}} Amaury",
+    "tags": [
+      "introduction"
+    ]
+  },
+  {
+    "id": "es-0025",
+    "target": "Encantado",
+    "fr": "Enchanté",
+    "en": "Nice to meet you",
+    "noteFr": "Une femme dit « encantada ».",
+    "noteEn": "A woman says 'encantada'.",
+    "tags": [
+      "introduction"
+    ]
+  },
+  {
+    "id": "es-0026",
+    "target": "Igualmente",
+    "fr": "De même / Moi aussi (en réponse)",
+    "en": "Likewise / You too",
+    "noteFr": "Réponse à « encantado », ou à un souhait comme « buen fin de semana ».",
+    "noteEn": "Reply to 'encantado', or to a wish like 'buen fin de semana'.",
+    "tags": [
+      "introduction",
+      "politeness"
+    ]
+  },
+  {
+    "id": "es-0027",
+    "target": "¿De dónde eres?",
+    "fr": "Tu viens d'où ? (tu)",
+    "en": "Where are you from? (informal)",
+    "tags": [
+      "introduction",
+      "question"
+    ]
+  },
+  {
+    "id": "es-0028",
+    "target": "Soy de Francia",
+    "fr": "Je viens de France / Je suis français",
+    "en": "I'm from France",
+    "noteFr": "Origine → ser, jamais estar.",
+    "noteEn": "Origin → ser, never estar.",
+    "cloze": "{{Soy}} de Francia",
+    "tags": [
+      "introduction",
+      "ser"
+    ]
+  },
+  {
+    "id": "es-0029",
+    "target": "Soy francés",
+    "fr": "Je suis français",
+    "en": "I'm French",
+    "noteFr": "Au féminin : « francesa », sans accent. Pas de majuscule aux nationalités.",
+    "noteEn": "Feminine: 'francesa', no accent. Nationalities take no capital letter.",
+    "tags": [
+      "introduction",
+      "ser"
+    ]
+  },
+  {
+    "id": "es-0030",
+    "target": "Vivo en París",
+    "fr": "J'habite à Paris",
+    "en": "I live in Paris",
+    "noteFr": "v se prononce presque comme b : « bibo ». Devant une ville : « en », pas « a ».",
+    "noteEn": "v sounds almost like b: 'bibo'. Cities take 'en', not 'a'.",
+    "cloze": "{{Vivo}} en París",
+    "tags": [
+      "introduction"
+    ]
+  },
+  {
+    "id": "es-0031",
+    "target": "No entiendo",
+    "fr": "Je ne comprends pas",
+    "en": "I don't understand",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "id": "es-0032",
+    "target": "¿Cómo?",
+    "fr": "Comment ? / Pardon ?",
+    "en": "Sorry? / What was that?",
+    "noteFr": "Plus poli que « ¿qué? » quand on n'a pas entendu.",
+    "noteEn": "More polite than '¿qué?' when you didn't catch something.",
+    "tags": [
+      "communication",
+      "question"
+    ]
+  },
+  {
+    "id": "es-0033",
+    "target": "¿Puedes repetir?",
+    "fr": "Tu peux répéter ? (tu)",
+    "en": "Can you repeat? (informal)",
+    "cloze": "¿{{Puedes}} repetir?",
+    "tags": [
+      "communication",
+      "question"
+    ]
+  },
+  {
+    "id": "es-0034",
+    "target": "Otra vez, por favor",
+    "fr": "Encore une fois, s'il te plaît",
+    "en": "Once more, please",
+    "noteFr": "z se prononce comme le « th » anglais en Espagne. Jamais « una otra vez ».",
+    "noteEn": "z sounds like English 'th' in Spain. Never 'una otra vez'.",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "id": "es-0035",
+    "target": "Más despacio, por favor",
+    "fr": "Plus lentement, s'il te plaît",
+    "en": "Slower, please",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "id": "es-0036",
+    "target": "¿Puedes hablar más despacio?",
+    "fr": "Tu peux parler plus lentement ? (tu)",
+    "en": "Can you speak more slowly? (informal)",
+    "cloze": "¿Puedes {{hablar}} más despacio?",
+    "tags": [
+      "communication",
+      "question"
+    ]
+  },
+  {
+    "id": "es-0037",
+    "target": "¿Hablas inglés?",
+    "fr": "Tu parles anglais ? (tu)",
+    "en": "Do you speak English? (informal)",
+    "noteFr": "Pas de pronom sujet : la terminaison -as indique déjà « tu ».",
+    "noteEn": "No subject pronoun: the -as ending already means 'you'.",
+    "tags": [
+      "communication",
+      "question"
+    ]
+  },
+  {
+    "id": "es-0038",
+    "target": "¿Hablas francés?",
+    "fr": "Tu parles français ? (tu)",
+    "en": "Do you speak French? (informal)",
+    "cloze": "¿{{Hablas}} francés?",
+    "tags": [
+      "communication",
+      "question"
+    ]
+  },
+  {
+    "id": "es-0039",
+    "target": "Hablo un poco de español",
+    "fr": "Je parle un peu espagnol",
+    "en": "I speak a little Spanish",
+    "noteFr": "Pas de majuscule aux langues. Terminaison -o = je.",
+    "noteEn": "Languages take no capital letter. The -o ending = I.",
+    "cloze": "{{Hablo}} un poco de español",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "id": "es-0040",
+    "target": "No hablo muy bien español",
+    "fr": "Je ne parle pas très bien espagnol",
+    "en": "I don't speak Spanish very well",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "id": "es-0041",
+    "target": "Estoy aprendiendo español",
+    "fr": "J'apprends l'espagnol",
+    "en": "I'm learning Spanish",
+    "noteFr": "estar + -ando/-iendo = « être en train de ». Le français dit juste « j'apprends ».",
+    "noteEn": "estar + -ando/-iendo = the English '-ing' form.",
+    "cloze": "{{Estoy}} aprendiendo español",
+    "tags": [
+      "communication",
+      "estar"
+    ]
+  },
+  {
+    "id": "es-0042",
+    "target": "¿Cómo se dice esto en español?",
+    "fr": "Comment on dit ça en espagnol ?",
+    "en": "How do you say this in Spanish?",
+    "noteFr": "Remplace « esto » par le mot français ou anglais que tu cherches.",
+    "noteEn": "Swap 'esto' for the French or English word you're looking for.",
+    "tags": [
+      "communication",
+      "question"
+    ]
+  },
+  {
+    "id": "es-0043",
+    "target": "¿Qué significa?",
+    "fr": "Qu'est-ce que ça veut dire ?",
+    "en": "What does it mean?",
+    "tags": [
+      "communication",
+      "question"
+    ]
+  },
+  {
+    "id": "es-0044",
+    "target": "No lo sé",
+    "fr": "Je ne sais pas",
+    "en": "I don't know",
+    "noteFr": "Littéralement « je ne le sais pas ». On dit aussi « no sé » tout court.",
+    "noteEn": "Literally 'I don't know it'. Plain 'no sé' is also common.",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "id": "es-0045",
+    "target": "¿Entiendes?",
+    "fr": "Tu comprends ? (tu)",
+    "en": "Do you understand? (informal)",
+    "tags": [
+      "communication",
+      "question"
+    ],
+    "produce": false
+  },
+  {
+    "id": "es-0046",
+    "target": "¿Puedes escribirlo?",
+    "fr": "Tu peux l'écrire ? (tu)",
+    "en": "Can you write it down? (informal)",
+    "noteFr": "Le pronom « lo » se colle à la fin de l'infinitif : escribir + lo.",
+    "noteEn": "The pronoun 'lo' attaches to the end of the infinitive: escribir + lo.",
+    "tags": [
+      "communication",
+      "question"
+    ]
+  },
+  {
+    "id": "es-0047",
+    "target": "Perdona",
+    "fr": "Excuse-moi (tu)",
+    "en": "Excuse me (informal)",
+    "noteFr": "Pour interpeller quelqu'un. En vouvoyant : « perdone ».",
+    "noteEn": "To get someone's attention. Formal version: 'perdone'.",
+    "tags": [
+      "politeness"
+    ]
+  },
+  {
+    "id": "es-0048",
+    "target": "No pasa nada",
+    "fr": "Ce n'est pas grave / Pas de souci",
+    "en": "It's fine / No worries",
+    "noteFr": "Très courant en Espagne pour répondre à des excuses.",
+    "noteEn": "Very common in Spain as a reply to an apology.",
+    "tags": [
+      "politeness"
+    ]
+  },
+  {
+    "id": "es-0049",
+    "target": "Claro",
+    "fr": "Bien sûr",
+    "en": "Of course / Sure",
+    "noteFr": "Littéralement « clair ». Très fréquent à l'oral.",
+    "noteEn": "Literally 'clear'. Extremely common in speech.",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "es-0050",
+    "target": "Nos vemos",
+    "fr": "On se voit bientôt / À plus",
+    "en": "See you",
+    "noteFr": "Au revoir décontracté, entre gens qui vont se revoir.",
+    "noteEn": "Casual goodbye between people who will meet again.",
+    "tags": [
+      "goodbye"
+    ]
+  }
+]
