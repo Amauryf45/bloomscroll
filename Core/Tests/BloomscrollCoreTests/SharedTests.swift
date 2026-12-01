@@ -100,4 +100,19 @@ final class SharedTests: XCTestCase {
         library.settings.disabledSources = [.memories]
         XCTAssertTrue(memories(date(20)).isEmpty)
     }
+
+    func testOnlyWebLinksAreKept() {
+        var library = Library()
+        XCTAssertTrue(library.saveLink(url: "https://example.com/a", now: Date()))
+        XCTAssertFalse(library.saveLink(url: "tel:+33123456789", now: Date()))
+        XCTAssertFalse(library.saveLink(url: "otherapp://do/something", now: Date()))
+        XCTAssertFalse(library.saveLink(url: "javascript:alert(1)", now: Date()))
+        XCTAssertFalse(library.saveLink(url: "https://", now: Date()))
+        XCTAssertEqual(library.saved.count, 1)
+
+        let item = SharedItem(id: "s-1", url: "tel:+33123456789", title: "", note: "Call me",
+                              category: nil, tags: [], date: Date())
+        XCTAssertEqual(library.importShared([item]), 1)
+        XCTAssertNil(library.reflections.last?.url)
+    }
 }

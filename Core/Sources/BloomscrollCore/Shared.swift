@@ -100,7 +100,8 @@ extension Library {
         for item in items where !reflections.contains(where: { $0.id == item.id }) {
             let note = item.note.trimmingCharacters(in: .whitespacesAndNewlines)
             let title = item.title.trimmingCharacters(in: .whitespacesAndNewlines)
-            let address = item.url.trimmingCharacters(in: .whitespacesAndNewlines)
+            let given = item.url.trimmingCharacters(in: .whitespacesAndNewlines)
+            let address = WebAddress.isWeb(given) ? given : ""
             let text = !note.isEmpty ? note : (!title.isEmpty ? title : address)
             guard !text.isEmpty else { continue }
             let host = URL(string: address)?.host.map { $0.hasPrefix("www.") ? String($0.dropFirst(4)) : $0 }

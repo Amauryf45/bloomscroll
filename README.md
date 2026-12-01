@@ -33,7 +33,7 @@ dated backups of the data.
 
 - **SwiftUI**, iOS 17 and later, no third-party dependency.
 - **`Core/` is a Swift package with all the logic and no UI**: data model, scheduler, feed
-  composer, habit statistics, saving. It has 45 unit tests and runs with `swift test`,
+  composer, habit statistics, saving. It has 46 unit tests and runs with `swift test`,
   without a simulator.
 - **Three targets share one App Group**: the app, a WidgetKit extension and a share
   extension.

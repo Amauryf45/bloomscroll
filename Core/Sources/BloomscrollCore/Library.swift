@@ -254,7 +254,7 @@ public struct Library: Codable, Sendable {
     @discardableResult
     public mutating func saveLink(url: String, title: String = "", note: String = "", now: Date) -> Bool {
         let trimmed = url.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard !trimmed.isEmpty else { return false }
+        guard WebAddress.isWeb(trimmed) else { return false }
         if saved.contains(where: { $0.url == trimmed && $0.doneAt == nil }) { return false }
         saved.append(SavedLink(url: trimmed, title: title, note: note, addedAt: now))
         return true
@@ -323,5 +323,17 @@ public enum Day {
         let start = calendar.startOfDay(for: shifted)
         let next = calendar.date(byAdding: .day, value: 1, to: start) ?? start.addingTimeInterval(86_400)
         return next.addingTimeInterval(TimeInterval(rolloverHour * 3600))
+    }
+}
+
+/// Links can arrive from outside (the share sheet, a bloomscroll:// address), and the app
+/// opens them later. Only web addresses are kept, so that nothing can plant a link that
+/// would start a call or open another app.
+public enum WebAddress {
+    public static func isWeb(_ address: String) -> Bool {
+        guard let url = URL(string: address.trimmingCharacters(in: .whitespacesAndNewlines)),
+              let scheme = url.scheme?.lowercased(), scheme == "http" || scheme == "https",
+              let host = url.host, !host.isEmpty else { return false }
+        return true
     }
 }
