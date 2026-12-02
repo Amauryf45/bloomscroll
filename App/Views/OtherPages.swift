@@ -7,23 +7,27 @@ struct NewsImage: View {
     var item: NewsItem
 
     var body: some View {
-        ZStack {
-            LinearGradient(colors: [Theme.news.opacity(0.55), Theme.reflection.opacity(0.35)],
-                           startPoint: .topLeading, endPoint: .bottomTrailing)
-            Image(systemName: "newspaper.fill")
-                .font(.system(size: 44))
-                .foregroundStyle(Color.primary.opacity(0.35))
-            if let address = item.imageURL, let url = URL(string: address) {
-                AsyncImage(url: url) { phase in
-                    if let image = phase.image {
-                        image.resizable().scaledToFill()
+        // The gradient sets the size. The picture sits in an overlay, so that a wide or tall
+        // picture fills the holder and is cut at its edges without ever making it bigger.
+        LinearGradient(colors: [Theme.news.opacity(0.55), Theme.reflection.opacity(0.35)],
+                       startPoint: .topLeading, endPoint: .bottomTrailing)
+            .frame(maxWidth: .infinity)
+            .frame(height: 210)
+            .overlay {
+                Image(systemName: "newspaper.fill")
+                    .font(.system(size: 44))
+                    .foregroundStyle(Color.primary.opacity(0.35))
+            }
+            .overlay {
+                if let address = item.imageURL, let url = URL(string: address) {
+                    AsyncImage(url: url) { phase in
+                        if let image = phase.image {
+                            image.resizable().scaledToFill()
+                        }
                     }
                 }
             }
-        }
-        .frame(maxWidth: .infinity)
-        .frame(height: 210)
-        .clipShape(RoundedRectangle(cornerRadius: 18))
+            .clipShape(RoundedRectangle(cornerRadius: 18))
     }
 }
 
