@@ -51,8 +51,14 @@ struct RootView: View {
             if newTab == 0 { store.refreshFeedIfNeeded() }
         }
         .sheet(isPresented: .constant(debugScreen != nil)) {
-            NavigationStack {
-                if debugScreen == "habits-settings" { HabitsSettingsView() } else { HabitsView() }
+            // "note-2" opens the third journal entry, to check how a note shows its card.
+            if let screen = debugScreen, screen.hasPrefix("note-"),
+               let index = Int(screen.dropFirst(5)), store.library.reflections.indices.contains(index) {
+                JournalEditor(mode: .edit(store.library.reflections[index]))
+            } else {
+                NavigationStack {
+                    if debugScreen == "habits-settings" { HabitsSettingsView() } else { HabitsView() }
+                }
             }
         }
         .alert("Saved data", isPresented: .constant(store.loadError != nil)) {

@@ -86,6 +86,9 @@ struct JournalEditor: View {
                     if let heading {
                         Text(heading).font(.subheadline.weight(.semibold)).foregroundStyle(Theme.reflection)
                     }
+                    if let id = context.id, OriginalCard.exists(id, store: store) {
+                        OriginalCard(contextID: id)
+                    }
                     if let address = linkAddress, let url = URL(string: address) {
                         Link(destination: url) { Label(address, systemImage: "link").font(.footnote).lineLimit(1) }
                     }
@@ -217,6 +220,93 @@ struct JournalEditor: View {
         } else {
             editingID = store.addJournalNote(text: text, category: category, tags: tags,
                                              context: context.text, contextID: context.id)
+        }
+    }
+}
+
+/// The card a note was written from, shown again above the note: the flashcard with its
+/// answer, the news story, the science card, the saved link or the habits of that day.
+struct OriginalCard: View {
+    enum Content {
+        case flashcard(Card)
+        case news(NewsItem)
+        case science(ScienceFact)
+        case saved(SavedLink)
+        case habits(day: String, habits: [Habit])
+    }
+
+    @Environment(AppStore.self) private var store
+    var contextID: String
+    @State private var readingNews: NewsItem?
+
+    /// Finds the card behind a note. Nil when it is gone, for example a news story too old
+    /// to be in the archive.
+    @MainActor static func content(_ contextID: String, store: AppStore) -> Content? {
+        guard let colon = contextID.firstIndex(of: ":") else { return nil }
+        let kind = contextID[..<colon]
+        let id = String(contextID[contextID.index(after: colon)...])
+        switch kind {
+        case "card": return store.catalog.cardsByID[id].map { .flashcard($0) }
+        case "news": return store.library.news.first { $0.id == id }.map { .news($0) }
+        case "science": return store.catalog.scienceFacts.first { $0.id == id }.map { .science($0) }
+        case "saved": return store.library.saved.first { $0.id == id }.map { .saved($0) }
+        case "habits":
+            let habits = store.library.habits(onDay: id, calendar: store.calendar)
+            return habits.isEmpty ? nil : .habits(day: id, habits: habits)
+        default: return nil
+        }
+    }
+
+    @MainActor static func exists(_ contextID: String, store: AppStore) -> Bool {
+        content(contextID, store: store) != nil
+    }
+
+    var body: some View {
+        if let content = OriginalCard.content(contextID, store: store) {
+            VStack(alignment: .leading, spacing: 6) {
+                switch content {
+                case .flashcard(let card):
+                    Text(card.prompt).font(.body.weight(.semibold))
+                    Text(card.answer)
+                    if let note = card.note, !note.isEmpty {
+                        Text(note).font(.footnote).foregroundStyle(.secondary)
+                    }
+                case .news(let item):
+                    Text(item.short).font(.footnote).foregroundStyle(.secondary)
+                    Button("Read the summary") { readingNews = item }
+                        .font(.footnote.weight(.semibold))
+                        .buttonStyle(.borderless)
+                case .science(let fact):
+                    Text(fact.text).font(.footnote).foregroundStyle(.secondary).lineLimit(8)
+                    if let url = URL(string: fact.url) {
+                        Link("Read more on Wikipedia", destination: url).font(.footnote.weight(.semibold))
+                    }
+                case .saved(let link):
+                    if let url = URL(string: link.url) {
+                        Link(destination: url) {
+                            Label(url.host ?? link.url, systemImage: "link").font(.footnote).lineLimit(1)
+                        }
+                    }
+                    if !link.note.isEmpty {
+                        Text(link.note).font(.footnote).foregroundStyle(.secondary)
+                    }
+                case .habits(let day, let habits):
+                    ForEach(habits) { habit in
+                        let done = store.library.isHabitDone(habit.id, onDay: day)
+                        Label {
+                            Text(habit.emoji + " " + habit.name).foregroundStyle(done ? .primary : .secondary)
+                        } icon: {
+                            Image(systemName: done ? "checkmark.circle.fill" : "circle")
+                                .foregroundStyle(done ? Theme.habits : Color.secondary)
+                        }
+                        .font(.footnote)
+                    }
+                }
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(12)
+            .background(Theme.surface, in: RoundedRectangle(cornerRadius: 12))
+            .sheet(item: $readingNews) { NewsDetailView(item: $0) }
         }
     }
 }
