@@ -101,6 +101,25 @@ final class SharedTests: XCTestCase {
         XCTAssertTrue(memories(date(20)).isEmpty)
     }
 
+    func testEveryOldNoteIsShownBeforeAnyComesBack() {
+        var library = Library()
+        let composer = FeedComposer(calendar: calendar)
+        for number in 1...5 {
+            let written = calendar.date(from: DateComponents(year: 2026, month: 11, day: number, hour: 9))!
+            library.reflections.append(ReflectionEntry(id: "old\(number)", answer: "text", date: written))
+        }
+        func shown(_ days: ClosedRange<Int>) -> [String] {
+            days.compactMap { day in
+                if case .memory(let entry)? = composer.memoryItem(library: library, now: date(day)) { return entry.id }
+                return nil
+            }
+        }
+        // 12 December 2026 starts a round of five days.
+        XCTAssertEqual(Set(shown(12...16)).count, 5)
+        XCTAssertEqual(Set(shown(17...21)).count, 5)
+        XCTAssertNotEqual(shown(12...16), shown(17...21))
+    }
+
     func testOnlyWebLinksAreKept() {
         var library = Library()
         XCTAssertTrue(library.saveLink(url: "https://example.com/a", now: Date()))

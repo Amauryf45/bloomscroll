@@ -175,15 +175,33 @@ public struct FeedComposer: Sendable {
         return .reflection(catalog.reflectionQuestions[((index % count) + count) % count])
     }
 
-    /// One older journal entry a day. The choice changes every day and stays the same during a day.
+    /// One older journal entry a day. The choice stays the same during a day, and every old
+    /// entry is shown once before any of them comes back: the days are cut into rounds as
+    /// long as the number of entries, and each round goes through them in a new mixed order.
     func memoryItem(library: Library, now: Date) -> FeedItem? {
         let limit = now.addingTimeInterval(TimeInterval(-max(1, library.settings.memoryMinAgeDays) * 86_400))
-        let old = library.reflections.filter { $0.date <= limit }.sorted { ($0.date, $0.id) < ($1.date, $1.id) }
+        let old = library.reflections.filter { $0.date <= limit }
         guard !old.isEmpty else { return nil }
-        // A large odd step walks through the entries in a scattered order rather than by date.
-        let index = Day.index(for: now, calendar: calendar)
-        let position = ((index &* 7919) % old.count + old.count) % old.count
-        return .memory(old[position])
+        let index = max(0, Day.index(for: now, calendar: calendar))
+        let round = index / old.count
+        let order = old.sorted {
+            (FeedComposer.mix($0.id, round), $0.id) < (FeedComposer.mix($1.id, round), $1.id)
+        }
+        return .memory(order[index % old.count])
+    }
+
+    /// A number that depends on the text and the round, the same on every launch
+    /// (FNV-1a, then the SplitMix64 finishing step so that a new round reorders everything).
+    static func mix(_ text: String, _ round: Int) -> UInt64 {
+        var hash: UInt64 = 14_695_981_039_346_656_037
+        for byte in text.utf8 {
+            hash ^= UInt64(byte)
+            hash = hash &* 1_099_511_628_211
+        }
+        hash = hash &+ UInt64(truncatingIfNeeded: round) &* 0x9E37_79B9_7F4A_7C15
+        hash = (hash ^ (hash >> 30)) &* 0xBF58_476D_1CE4_E5B9
+        hash = (hash ^ (hash >> 27)) &* 0x94D0_49BB_1331_11EB
+        return hash ^ (hash >> 31)
     }
 
     /// One saved link a day: the one shown longest ago, never the same one twice in a day.
