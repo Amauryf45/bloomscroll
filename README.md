@@ -18,7 +18,7 @@ I built it for myself and use it every day. It is not on the App Store.
 - **Habits form.** The first card of the day: tick what you did yesterday. Habits can be
   daily or "every n days", with runs and statistics.
 - **Flashcards.** A built-in Spanish deck of 300 items (understand it, say it, fill the
-  gap) and your own decks, scheduled with FSRS-6 spaced repetition.
+  gap), a conjugation and grammar deck of about 300 cards, and your own decks, scheduled with FSRS-6 spaced repetition.
 - **Tech news.** The few big stories of the day, picked and summarised each morning by a
   pipeline on the Mac, then published as a JSON file the app downloads.
 - **Science cards.** The opening of a Wikipedia article, with its picture.
@@ -33,7 +33,7 @@ dated backups of the data.
 
 - **SwiftUI**, iOS 17 and later, no third-party dependency.
 - **`Core/` is a Swift package with all the logic and no UI**: data model, scheduler, feed
-  composer, habit statistics, saving. It has 46 unit tests and runs with `swift test`,
+  composer, habit statistics, saving. It has 47 unit tests and runs with `swift test`,
   without a simulator.
 - **Three targets share one App Group**: the app, a WidgetKit extension and a share
   extension.
@@ -89,6 +89,20 @@ python3 scripts/build-deck.py
 Never change the `id` of an existing item: progress is stored by id. Each item gives a card
 to understand it (`id:r`), a card to say it (`id:p`, introduced 2 items later), and a
 fill-the-gap card when it has a `cloze` (`id:c`).
+
+## Change the conjugation and grammar deck
+
+A second built-in deck teaches the common verbs tense by tense and the basic grammar rules,
+with explanations in French. Its source is `content/spanish-grammar/grammar.json`: a list of
+rules (one card each) and of verbs in one tense (seven cards each: the conjugation to recite,
+then one sentence to complete per person). After editing it:
+
+```bash
+python3 scripts/build-grammar.py
+```
+
+The script checks that each sentence uses the form of its person, then writes
+`App/Resources/deck-es-grammar.json`. As for the other deck, never change an existing `id`.
 
 To ship another built-in deck, add a `deck-<name>.json` file to `App/Resources/` with the
 same shape. Plain decks can use `"cards": [...]` instead of `"items"`.
@@ -172,7 +186,9 @@ In the app (Settings, Tech news), the address of the news file is
 token stays empty. The repository is public: anyone can read the news selection.
 
 Then `pipeline/daily.sh` builds the file and publishes it (`publish.sh` commits `feed.json` to
-the `feed` branch and pushes it). To run it every morning at 7:15 while the Mac is awake:
+the `feed` branch and pushes it). The schedule calls it six times a day, from 7:15 to 21:30:
+the first call that finds a network connection does the work, and the later ones of that day
+stop at once. To install the schedule:
 
 ```bash
 cp pipeline/com.bloomscroll.news.plist ~/Library/LaunchAgents/

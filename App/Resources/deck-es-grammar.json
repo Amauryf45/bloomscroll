@@ -1,0 +1,3829 @@
+{
+ "deck": {
+  "id": "es-grammar",
+  "name": "Conjugación y gramática",
+  "summary": "The common Spanish verbs, tense by tense, and the basic grammar rules. Explanations are in French.",
+  "emoji": "🧩",
+  "isBuiltin": true,
+  "defaultNewPerDay": 6
+ },
+ "targetLang": "es-ES",
+ "cards": [
+  {
+   "id": "eg-pronouns",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 0,
+   "prompt": "Les pronoms sujets en espagnol ?",
+   "answer": "yo · tú · él / ella / usted\nnosotros · vosotros · ellos / ellas / ustedes",
+   "instruction": "Règle",
+   "note": "On les omet le plus souvent : le verbe suffit. « Hablo » = je parle. usted et ustedes (vouvoiement) prennent le verbe à la 3e personne."
+  },
+  {
+   "id": "eg-ar-endings",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 10,
+   "prompt": "Présent des verbes en -ar : quelles terminaisons ?",
+   "answer": "-o · -as · -a\n-amos · -áis · -an",
+   "instruction": "Règle",
+   "note": "hablar → hablo, hablas, habla, hablamos, habláis, hablan."
+  },
+  {
+   "id": "eg-hablar-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 20,
+   "prompt": "hablar\nprésent",
+   "answer": "hablo · hablas · habla\nhablamos · habláis · hablan",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "parler — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-hablar-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 30,
+   "prompt": "Yo _____ un poco de español.\n(Je parle un peu espagnol.)",
+   "answer": "Yo hablo un poco de español.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, présent, yo",
+   "note": "hablar (parler) : hablo, hablas, habla, hablamos, habláis, hablan"
+  },
+  {
+   "id": "eg-hablar-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 40,
+   "prompt": "¿Tú _____ francés?\n(Tu parles français ?)",
+   "answer": "¿Tú hablas francés?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, présent, tú",
+   "note": "hablar (parler) : hablo, hablas, habla, hablamos, habláis, hablan"
+  },
+  {
+   "id": "eg-hablar-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 50,
+   "prompt": "Ella _____ muy rápido.\n(Elle parle très vite.)",
+   "answer": "Ella habla muy rápido.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, présent, él / ella / usted",
+   "note": "hablar (parler) : hablo, hablas, habla, hablamos, habláis, hablan"
+  },
+  {
+   "id": "eg-hablar-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 60,
+   "prompt": "Nosotros _____ por teléfono cada semana.\n(Nous nous parlons au téléphone chaque semaine.)",
+   "answer": "Nosotros hablamos por teléfono cada semana.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, présent, nosotros",
+   "note": "hablar (parler) : hablo, hablas, habla, hablamos, habláis, hablan"
+  },
+  {
+   "id": "eg-hablar-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 70,
+   "prompt": "¿Vosotros _____ inglés?\n(Vous parlez anglais ?)",
+   "answer": "¿Vosotros habláis inglés?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, présent, vosotros",
+   "note": "hablar (parler) : hablo, hablas, habla, hablamos, habláis, hablan"
+  },
+  {
+   "id": "eg-hablar-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 80,
+   "prompt": "Ellos _____ demasiado.\n(Ils parlent trop.)",
+   "answer": "Ellos hablan demasiado.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, présent, ellos / ustedes",
+   "note": "hablar (parler) : hablo, hablas, habla, hablamos, habláis, hablan"
+  },
+  {
+   "id": "eg-er-endings",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 90,
+   "prompt": "Présent des verbes en -er : quelles terminaisons ?",
+   "answer": "-o · -es · -e\n-emos · -éis · -en",
+   "instruction": "Règle",
+   "note": "comer → como, comes, come, comemos, coméis, comen."
+  },
+  {
+   "id": "eg-comer-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 100,
+   "prompt": "comer\nprésent",
+   "answer": "como · comes · come\ncomemos · coméis · comen",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "manger — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-comer-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 110,
+   "prompt": "Yo _____ en casa.\n(Je mange à la maison.)",
+   "answer": "Yo como en casa.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : comer, présent, yo",
+   "note": "comer (manger) : como, comes, come, comemos, coméis, comen"
+  },
+  {
+   "id": "eg-comer-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 120,
+   "prompt": "¿Tú _____ carne?\n(Tu manges de la viande ?)",
+   "answer": "¿Tú comes carne?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : comer, présent, tú",
+   "note": "comer (manger) : como, comes, come, comemos, coméis, comen"
+  },
+  {
+   "id": "eg-comer-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 130,
+   "prompt": "Él _____ muy tarde.\n(Il mange très tard.)",
+   "answer": "Él come muy tarde.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : comer, présent, él / ella / usted",
+   "note": "comer (manger) : como, comes, come, comemos, coméis, comen"
+  },
+  {
+   "id": "eg-comer-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 140,
+   "prompt": "Nosotros _____ a las dos.\n(Nous mangeons à deux heures.)",
+   "answer": "Nosotros comemos a las dos.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : comer, présent, nosotros",
+   "note": "comer (manger) : como, comes, come, comemos, coméis, comen"
+  },
+  {
+   "id": "eg-comer-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 150,
+   "prompt": "¿Vosotros _____ aquí?\n(Vous mangez ici ?)",
+   "answer": "¿Vosotros coméis aquí?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : comer, présent, vosotros",
+   "note": "comer (manger) : como, comes, come, comemos, coméis, comen"
+  },
+  {
+   "id": "eg-comer-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 160,
+   "prompt": "Ellas _____ juntas.\n(Elles mangent ensemble.)",
+   "answer": "Ellas comen juntas.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : comer, présent, ellos / ustedes",
+   "note": "comer (manger) : como, comes, come, comemos, coméis, comen"
+  },
+  {
+   "id": "eg-ir-endings",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 170,
+   "prompt": "Présent des verbes en -ir : quelles terminaisons ?",
+   "answer": "-o · -es · -e\n-imos · -ís · -en",
+   "instruction": "Règle",
+   "note": "vivir → vivo, vives, vive, vivimos, vivís, viven. Comme les verbes en -er, sauf nosotros et vosotros."
+  },
+  {
+   "id": "eg-vivir-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 180,
+   "prompt": "vivir\nprésent",
+   "answer": "vivo · vives · vive\nvivimos · vivís · viven",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "vivre, habiter — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-vivir-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 190,
+   "prompt": "Yo _____ en París.\n(J'habite à Paris.)",
+   "answer": "Yo vivo en París.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : vivir, présent, yo",
+   "note": "vivir (vivre, habiter) : vivo, vives, vive, vivimos, vivís, viven"
+  },
+  {
+   "id": "eg-vivir-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 200,
+   "prompt": "¿Dónde _____?\n(Tu habites où ?)",
+   "answer": "¿Dónde vives?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : vivir, présent, tú",
+   "note": "vivir (vivre, habiter) : vivo, vives, vive, vivimos, vivís, viven"
+  },
+  {
+   "id": "eg-vivir-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 210,
+   "prompt": "Mi hermano _____ en Madrid.\n(Mon frère habite à Madrid.)",
+   "answer": "Mi hermano vive en Madrid.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : vivir, présent, él / ella / usted",
+   "note": "vivir (vivre, habiter) : vivo, vives, vive, vivimos, vivís, viven"
+  },
+  {
+   "id": "eg-vivir-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 220,
+   "prompt": "Nosotros _____ cerca del centro.\n(Nous habitons près du centre.)",
+   "answer": "Nosotros vivimos cerca del centro.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : vivir, présent, nosotros",
+   "note": "vivir (vivre, habiter) : vivo, vives, vive, vivimos, vivís, viven"
+  },
+  {
+   "id": "eg-vivir-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 230,
+   "prompt": "¿Vosotros _____ juntos?\n(Vous habitez ensemble ?)",
+   "answer": "¿Vosotros vivís juntos?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : vivir, présent, vosotros",
+   "note": "vivir (vivre, habiter) : vivo, vives, vive, vivimos, vivís, viven"
+  },
+  {
+   "id": "eg-vivir-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 240,
+   "prompt": "Mis padres _____ en el campo.\n(Mes parents habitent à la campagne.)",
+   "answer": "Mis padres viven en el campo.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : vivir, présent, ellos / ustedes",
+   "note": "vivir (vivre, habiter) : vivo, vives, vive, vivimos, vivís, viven"
+  },
+  {
+   "id": "eg-negation",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 250,
+   "prompt": "Comment faire une phrase négative ?",
+   "answer": "« no » devant le verbe : No hablo inglés.",
+   "instruction": "Règle",
+   "note": "La double négation est normale : No tengo nada. No viene nadie. No voy nunca."
+  },
+  {
+   "id": "eg-questions",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 260,
+   "prompt": "Comment poser une question ?",
+   "answer": "Avec l'intonation et ¿ ? : ¿Hablas español?\nSi le sujet est dit, il passe après le verbe : ¿Dónde vive Ana?",
+   "instruction": "Règle",
+   "note": "Les mots interrogatifs portent un accent : qué, quién, dónde, cuándo, cómo, cuánto, por qué."
+  },
+  {
+   "id": "eg-ser-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 270,
+   "prompt": "ser\nprésent",
+   "answer": "soy · eres · es\nsomos · sois · son",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "être (ce qu'on est) — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-ser-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 280,
+   "prompt": "Yo _____ francés.\n(Je suis français.)",
+   "answer": "Yo soy francés.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ser, présent, yo",
+   "note": "ser (être (ce qu'on est)) : soy, eres, es, somos, sois, son"
+  },
+  {
+   "id": "eg-ser-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 290,
+   "prompt": "¿De dónde _____?\n(Tu es d'où ?)",
+   "answer": "¿De dónde eres?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ser, présent, tú",
+   "note": "ser (être (ce qu'on est)) : soy, eres, es, somos, sois, son"
+  },
+  {
+   "id": "eg-ser-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 300,
+   "prompt": "Ella _____ mi amiga.\n(C'est mon amie.)",
+   "answer": "Ella es mi amiga.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ser, présent, él / ella / usted",
+   "note": "ser (être (ce qu'on est)) : soy, eres, es, somos, sois, son"
+  },
+  {
+   "id": "eg-ser-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 310,
+   "prompt": "Nosotros _____ amigos.\n(Nous sommes amis.)",
+   "answer": "Nosotros somos amigos.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ser, présent, nosotros",
+   "note": "ser (être (ce qu'on est)) : soy, eres, es, somos, sois, son"
+  },
+  {
+   "id": "eg-ser-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 320,
+   "prompt": "¿Vosotros _____ hermanos?\n(Vous êtes frères ?)",
+   "answer": "¿Vosotros sois hermanos?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ser, présent, vosotros",
+   "note": "ser (être (ce qu'on est)) : soy, eres, es, somos, sois, son"
+  },
+  {
+   "id": "eg-ser-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 330,
+   "prompt": "Ellos _____ muy simpáticos.\n(Ils sont très sympas.)",
+   "answer": "Ellos son muy simpáticos.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ser, présent, ellos / ustedes",
+   "note": "ser (être (ce qu'on est)) : soy, eres, es, somos, sois, son"
+  },
+  {
+   "id": "eg-estar-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 340,
+   "prompt": "estar\nprésent",
+   "answer": "estoy · estás · está\nestamos · estáis · están",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "être (où et comment on est) — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-estar-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 350,
+   "prompt": "Yo _____ en casa.\n(Je suis à la maison.)",
+   "answer": "Yo estoy en casa.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : estar, présent, yo",
+   "note": "estar (être (où et comment on est)) : estoy, estás, está, estamos, estáis, están"
+  },
+  {
+   "id": "eg-estar-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 360,
+   "prompt": "¿Cómo _____?\n(Comment vas-tu ?)",
+   "answer": "¿Cómo estás?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : estar, présent, tú",
+   "note": "estar (être (où et comment on est)) : estoy, estás, está, estamos, estáis, están"
+  },
+  {
+   "id": "eg-estar-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 370,
+   "prompt": "El bar _____ cerrado.\n(Le bar est fermé.)",
+   "answer": "El bar está cerrado.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : estar, présent, él / ella / usted",
+   "note": "estar (être (où et comment on est)) : estoy, estás, está, estamos, estáis, están"
+  },
+  {
+   "id": "eg-estar-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 380,
+   "prompt": "Nosotros _____ de vacaciones.\n(Nous sommes en vacances.)",
+   "answer": "Nosotros estamos de vacaciones.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : estar, présent, nosotros",
+   "note": "estar (être (où et comment on est)) : estoy, estás, está, estamos, estáis, están"
+  },
+  {
+   "id": "eg-estar-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 390,
+   "prompt": "¿Dónde _____?\n(Vous êtes où ?)",
+   "answer": "¿Dónde estáis?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : estar, présent, vosotros",
+   "note": "estar (être (où et comment on est)) : estoy, estás, está, estamos, estáis, están"
+  },
+  {
+   "id": "eg-estar-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 400,
+   "prompt": "Mis amigos _____ en la playa.\n(Mes amis sont à la plage.)",
+   "answer": "Mis amigos están en la playa.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : estar, présent, ellos / ustedes",
+   "note": "estar (être (où et comment on est)) : estoy, estás, está, estamos, estáis, están"
+  },
+  {
+   "id": "eg-ser-estar",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 410,
+   "prompt": "ser ou estar ?",
+   "answer": "ser : identité, origine, métier, caractère, heure.\nestar : lieu, état passager, humeur.",
+   "instruction": "Règle",
+   "note": "Soy francés. Es la una. / Estoy en casa. Estoy cansado."
+  },
+  {
+   "id": "eg-ser-estar-meaning",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 420,
+   "prompt": "« Es aburrido » ou « está aburrido » ?",
+   "answer": "Es aburrido = il est ennuyeux.\nEstá aburrido = il s'ennuie.",
+   "instruction": "Règle",
+   "note": "Même jeu avec listo : es listo = il est malin, está listo = il est prêt."
+  },
+  {
+   "id": "eg-articles-def",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 430,
+   "prompt": "Les articles définis (le, la, les) ?",
+   "answer": "el · la · los · las",
+   "instruction": "Règle",
+   "note": "el libro, la casa, los libros, las casas."
+  },
+  {
+   "id": "eg-articles-indef",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 440,
+   "prompt": "Les articles indéfinis (un, une, des) ?",
+   "answer": "un · una · unos · unas",
+   "instruction": "Règle",
+   "note": "Au pluriel on les omet souvent : Tengo amigos en Madrid."
+  },
+  {
+   "id": "eg-gender",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 450,
+   "prompt": "Comment reconnaître le genre d'un nom ?",
+   "answer": "-o : masculin en général (el libro).\n-a : féminin en général (la casa).",
+   "instruction": "Règle",
+   "note": "Exceptions courantes : el día, el problema, el mapa, la mano, la foto. Les noms en -ción et -dad sont féminins : la canción, la ciudad."
+  },
+  {
+   "id": "eg-plural",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 460,
+   "prompt": "Comment former le pluriel ?",
+   "answer": "Voyelle finale : + s (casa → casas).\nConsonne finale : + es (ciudad → ciudades).",
+   "instruction": "Règle",
+   "note": "-z devient -ces : vez → veces."
+  },
+  {
+   "id": "eg-adjectives",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 470,
+   "prompt": "Où se place l'adjectif, et comment s'accorde-t-il ?",
+   "answer": "Après le nom, accordé en genre et en nombre : un coche rojo, una casa roja, unas casas rojas.",
+   "instruction": "Règle",
+   "note": "La plupart des adjectifs en -e ou en consonne ont la même forme au masculin et au féminin : grande, fácil. Exceptions : les nationalités et les adjectifs en -or (francés → francesa, trabajador → trabajadora)."
+  },
+  {
+   "id": "eg-tener-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 480,
+   "prompt": "tener\nprésent",
+   "answer": "tengo · tienes · tiene\ntenemos · tenéis · tienen",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "avoir — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-tener-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 490,
+   "prompt": "Yo _____ hambre.\n(J'ai faim.)",
+   "answer": "Yo tengo hambre.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : tener, présent, yo",
+   "note": "tener (avoir) : tengo, tienes, tiene, tenemos, tenéis, tienen"
+  },
+  {
+   "id": "eg-tener-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 500,
+   "prompt": "¿Cuántos años _____?\n(Tu as quel âge ?)",
+   "answer": "¿Cuántos años tienes?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : tener, présent, tú",
+   "note": "tener (avoir) : tengo, tienes, tiene, tenemos, tenéis, tienen"
+  },
+  {
+   "id": "eg-tener-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 510,
+   "prompt": "Ella _____ dos hermanos.\n(Elle a deux frères.)",
+   "answer": "Ella tiene dos hermanos.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : tener, présent, él / ella / usted",
+   "note": "tener (avoir) : tengo, tienes, tiene, tenemos, tenéis, tienen"
+  },
+  {
+   "id": "eg-tener-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 520,
+   "prompt": "Nosotros _____ tiempo.\n(Nous avons le temps.)",
+   "answer": "Nosotros tenemos tiempo.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : tener, présent, nosotros",
+   "note": "tener (avoir) : tengo, tienes, tiene, tenemos, tenéis, tienen"
+  },
+  {
+   "id": "eg-tener-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 530,
+   "prompt": "¿Vosotros _____ coche?\n(Vous avez une voiture ?)",
+   "answer": "¿Vosotros tenéis coche?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : tener, présent, vosotros",
+   "note": "tener (avoir) : tengo, tienes, tiene, tenemos, tenéis, tienen"
+  },
+  {
+   "id": "eg-tener-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 540,
+   "prompt": "Ellos _____ un perro.\n(Ils ont un chien.)",
+   "answer": "Ellos tienen un perro.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : tener, présent, ellos / ustedes",
+   "note": "tener (avoir) : tengo, tienes, tiene, tenemos, tenéis, tienen"
+  },
+  {
+   "id": "eg-tener-que",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 550,
+   "prompt": "Comment dire « je dois » et « il faut » ?",
+   "answer": "tener que + infinitif : Tengo que irme.\nhay que + infinitif : Hay que esperar.",
+   "instruction": "Règle",
+   "note": "tener que = obligation de quelqu'un en particulier. hay que = obligation générale, sans sujet."
+  },
+  {
+   "id": "eg-ir-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 560,
+   "prompt": "ir\nprésent",
+   "answer": "voy · vas · va\nvamos · vais · van",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "aller — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-ir-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 570,
+   "prompt": "Yo _____ al trabajo.\n(Je vais au travail.)",
+   "answer": "Yo voy al trabajo.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ir, présent, yo",
+   "note": "ir (aller) : voy, vas, va, vamos, vais, van"
+  },
+  {
+   "id": "eg-ir-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 580,
+   "prompt": "¿Adónde _____?\n(Tu vas où ?)",
+   "answer": "¿Adónde vas?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ir, présent, tú",
+   "note": "ir (aller) : voy, vas, va, vamos, vais, van"
+  },
+  {
+   "id": "eg-ir-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 590,
+   "prompt": "Él _____ al gimnasio.\n(Il va à la salle de sport.)",
+   "answer": "Él va al gimnasio.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ir, présent, él / ella / usted",
+   "note": "ir (aller) : voy, vas, va, vamos, vais, van"
+  },
+  {
+   "id": "eg-ir-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 600,
+   "prompt": "Nosotros _____ a la playa.\n(Nous allons à la plage.)",
+   "answer": "Nosotros vamos a la playa.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ir, présent, nosotros",
+   "note": "ir (aller) : voy, vas, va, vamos, vais, van"
+  },
+  {
+   "id": "eg-ir-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 610,
+   "prompt": "¿Vosotros _____ en tren?\n(Vous y allez en train ?)",
+   "answer": "¿Vosotros vais en tren?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ir, présent, vosotros",
+   "note": "ir (aller) : voy, vas, va, vamos, vais, van"
+  },
+  {
+   "id": "eg-ir-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 620,
+   "prompt": "Ellos _____ al cine.\n(Ils vont au cinéma.)",
+   "answer": "Ellos van al cine.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ir, présent, ellos / ustedes",
+   "note": "ir (aller) : voy, vas, va, vamos, vais, van"
+  },
+  {
+   "id": "eg-contractions",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 630,
+   "prompt": "a + el, de + el ?",
+   "answer": "al · del",
+   "instruction": "Règle",
+   "note": "Voy al bar. Vengo del trabajo. Pas de contraction avec la, los, las : Voy a la playa."
+  },
+  {
+   "id": "eg-en-a",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 640,
+   "prompt": "« Je suis à Madrid », « je vais à Madrid » ?",
+   "answer": "Estoy en Madrid.\nVoy a Madrid.",
+   "instruction": "Règle",
+   "note": "en = le lieu où l'on est. a = la destination."
+  },
+  {
+   "id": "eg-near-future",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 650,
+   "prompt": "Comment former le futur proche ?",
+   "answer": "ir + a + infinitif : Voy a comer.",
+   "instruction": "Règle",
+   "note": "C'est le futur le plus courant à l'oral."
+  },
+  {
+   "id": "eg-ir-a:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 660,
+   "prompt": "ir a + infinitif\nfutur proche",
+   "answer": "voy a · vas a · va a\nvamos a · vais a · van a",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "aller faire — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-ir-a:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 670,
+   "prompt": "Esta noche _____ cocinar.\n(Ce soir je vais cuisiner.)",
+   "answer": "Esta noche voy a cocinar.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ir a + infinitif, futur proche, yo",
+   "note": "ir a + infinitif (aller faire) : voy a, vas a, va a, vamos a, vais a, van a"
+  },
+  {
+   "id": "eg-ir-a:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 680,
+   "prompt": "¿Qué _____ hacer mañana?\n(Qu'est-ce que tu vas faire demain ?)",
+   "answer": "¿Qué vas a hacer mañana?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ir a + infinitif, futur proche, tú",
+   "note": "ir a + infinitif (aller faire) : voy a, vas a, va a, vamos a, vais a, van a"
+  },
+  {
+   "id": "eg-ir-a:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 690,
+   "prompt": "Ella _____ llegar tarde.\n(Elle va arriver en retard.)",
+   "answer": "Ella va a llegar tarde.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ir a + infinitif, futur proche, él / ella / usted",
+   "note": "ir a + infinitif (aller faire) : voy a, vas a, va a, vamos a, vais a, van a"
+  },
+  {
+   "id": "eg-ir-a:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 700,
+   "prompt": "_____ comer fuera.\n(Nous allons manger dehors.)",
+   "answer": "Vamos a comer fuera.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ir a + infinitif, futur proche, nosotros",
+   "note": "ir a + infinitif (aller faire) : voy a, vas a, va a, vamos a, vais a, van a"
+  },
+  {
+   "id": "eg-ir-a:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 710,
+   "prompt": "¿_____ venir?\n(Vous allez venir ?)",
+   "answer": "¿Vais a venir?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ir a + infinitif, futur proche, vosotros",
+   "note": "ir a + infinitif (aller faire) : voy a, vas a, va a, vamos a, vais a, van a"
+  },
+  {
+   "id": "eg-ir-a:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 720,
+   "prompt": "Ellos _____ comprar un piso.\n(Ils vont acheter un appartement.)",
+   "answer": "Ellos van a comprar un piso.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ir a + infinitif, futur proche, ellos / ustedes",
+   "note": "ir a + infinitif (aller faire) : voy a, vas a, va a, vamos a, vais a, van a"
+  },
+  {
+   "id": "eg-hay-estar",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 730,
+   "prompt": "« hay » ou « está » pour dire où se trouve quelque chose ?",
+   "answer": "hay + un / una / nombre : Hay un bar aquí.\nestá(n) + el / la / nom propre : El bar está aquí.",
+   "instruction": "Règle",
+   "note": "hay = il y a (on annonce que ça existe). estar = se trouver (on situe une chose connue)."
+  },
+  {
+   "id": "eg-hacer-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 740,
+   "prompt": "hacer\nprésent",
+   "answer": "hago · haces · hace\nhacemos · hacéis · hacen",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "faire — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-hacer-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 750,
+   "prompt": "Yo _____ deporte por la mañana.\n(Je fais du sport le matin.)",
+   "answer": "Yo hago deporte por la mañana.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hacer, présent, yo",
+   "note": "hacer (faire) : hago, haces, hace, hacemos, hacéis, hacen"
+  },
+  {
+   "id": "eg-hacer-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 760,
+   "prompt": "¿Qué _____?\n(Qu'est-ce que tu fais ?)",
+   "answer": "¿Qué haces?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hacer, présent, tú",
+   "note": "hacer (faire) : hago, haces, hace, hacemos, hacéis, hacen"
+  },
+  {
+   "id": "eg-hacer-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 770,
+   "prompt": "Hoy _____ frío.\n(Aujourd'hui il fait froid.)",
+   "answer": "Hoy hace frío.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hacer, présent, él / ella / usted",
+   "note": "hacer (faire) : hago, haces, hace, hacemos, hacéis, hacen"
+  },
+  {
+   "id": "eg-hacer-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 780,
+   "prompt": "Nosotros _____ la cena.\n(Nous préparons le dîner.)",
+   "answer": "Nosotros hacemos la cena.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hacer, présent, nosotros",
+   "note": "hacer (faire) : hago, haces, hace, hacemos, hacéis, hacen"
+  },
+  {
+   "id": "eg-hacer-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 790,
+   "prompt": "¿Qué _____ este fin de semana?\n(Qu'est-ce que vous faites ce week-end ?)",
+   "answer": "¿Qué hacéis este fin de semana?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hacer, présent, vosotros",
+   "note": "hacer (faire) : hago, haces, hace, hacemos, hacéis, hacen"
+  },
+  {
+   "id": "eg-hacer-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 800,
+   "prompt": "Ellos _____ mucho ruido.\n(Ils font beaucoup de bruit.)",
+   "answer": "Ellos hacen mucho ruido.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hacer, présent, ellos / ustedes",
+   "note": "hacer (faire) : hago, haces, hace, hacemos, hacéis, hacen"
+  },
+  {
+   "id": "eg-go-verbs",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 810,
+   "prompt": "Quels verbes courants font -go à « yo » ?",
+   "answer": "tengo · vengo · pongo · salgo\nhago · digo · traigo · oigo",
+   "instruction": "Règle",
+   "note": "tener, venir, poner, salir, hacer, decir, traer, oír. Les autres personnes suivent leur propre modèle."
+  },
+  {
+   "id": "eg-stem-e-ie",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 820,
+   "prompt": "Verbes e → ie au présent : à quelles personnes ?",
+   "answer": "Partout sauf nosotros et vosotros :\nquiero, quieres, quiere, queremos, queréis, quieren.",
+   "instruction": "Règle",
+   "note": "Même modèle : pensar, empezar, entender, preferir, cerrar."
+  },
+  {
+   "id": "eg-querer-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 830,
+   "prompt": "querer\nprésent",
+   "answer": "quiero · quieres · quiere\nqueremos · queréis · quieren",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "vouloir — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-querer-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 840,
+   "prompt": "Yo _____ un café.\n(Je veux un café.)",
+   "answer": "Yo quiero un café.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : querer, présent, yo",
+   "note": "querer (vouloir) : quiero, quieres, quiere, queremos, queréis, quieren"
+  },
+  {
+   "id": "eg-querer-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 850,
+   "prompt": "¿_____ venir?\n(Tu veux venir ?)",
+   "answer": "¿Quieres venir?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : querer, présent, tú",
+   "note": "querer (vouloir) : quiero, quieres, quiere, queremos, queréis, quieren"
+  },
+  {
+   "id": "eg-querer-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 860,
+   "prompt": "Ella _____ aprender francés.\n(Elle veut apprendre le français.)",
+   "answer": "Ella quiere aprender francés.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : querer, présent, él / ella / usted",
+   "note": "querer (vouloir) : quiero, quieres, quiere, queremos, queréis, quieren"
+  },
+  {
+   "id": "eg-querer-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 870,
+   "prompt": "Nosotros _____ una mesa para dos.\n(Nous voulons une table pour deux.)",
+   "answer": "Nosotros queremos una mesa para dos.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : querer, présent, nosotros",
+   "note": "querer (vouloir) : quiero, quieres, quiere, queremos, queréis, quieren"
+  },
+  {
+   "id": "eg-querer-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 880,
+   "prompt": "¿Qué _____ beber?\n(Qu'est-ce que vous voulez boire ?)",
+   "answer": "¿Qué queréis beber?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : querer, présent, vosotros",
+   "note": "querer (vouloir) : quiero, quieres, quiere, queremos, queréis, quieren"
+  },
+  {
+   "id": "eg-querer-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 890,
+   "prompt": "Ellos _____ salir esta noche.\n(Ils veulent sortir ce soir.)",
+   "answer": "Ellos quieren salir esta noche.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : querer, présent, ellos / ustedes",
+   "note": "querer (vouloir) : quiero, quieres, quiere, queremos, queréis, quieren"
+  },
+  {
+   "id": "eg-pensar-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 900,
+   "prompt": "pensar\nprésent",
+   "answer": "pienso · piensas · piensa\npensamos · pensáis · piensan",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "penser, compter faire — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-pensar-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 910,
+   "prompt": "Yo _____ que sí.\n(Je pense que oui.)",
+   "answer": "Yo pienso que sí.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : pensar, présent, yo",
+   "note": "pensar (penser, compter faire) : pienso, piensas, piensa, pensamos, pensáis, piensan"
+  },
+  {
+   "id": "eg-pensar-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 920,
+   "prompt": "¿Qué _____?\n(Qu'est-ce que tu en penses ?)",
+   "answer": "¿Qué piensas?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : pensar, présent, tú",
+   "note": "pensar (penser, compter faire) : pienso, piensas, piensa, pensamos, pensáis, piensan"
+  },
+  {
+   "id": "eg-pensar-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 930,
+   "prompt": "Ella _____ en ti.\n(Elle pense à toi.)",
+   "answer": "Ella piensa en ti.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : pensar, présent, él / ella / usted",
+   "note": "pensar (penser, compter faire) : pienso, piensas, piensa, pensamos, pensáis, piensan"
+  },
+  {
+   "id": "eg-pensar-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 940,
+   "prompt": "Nosotros _____ lo mismo.\n(Nous pensons la même chose.)",
+   "answer": "Nosotros pensamos lo mismo.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : pensar, présent, nosotros",
+   "note": "pensar (penser, compter faire) : pienso, piensas, piensa, pensamos, pensáis, piensan"
+  },
+  {
+   "id": "eg-pensar-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 950,
+   "prompt": "¿Qué _____ hacer?\n(Qu'est-ce que vous comptez faire ?)",
+   "answer": "¿Qué pensáis hacer?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : pensar, présent, vosotros",
+   "note": "pensar (penser, compter faire) : pienso, piensas, piensa, pensamos, pensáis, piensan"
+  },
+  {
+   "id": "eg-pensar-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 960,
+   "prompt": "Ellos _____ viajar este verano.\n(Ils comptent voyager cet été.)",
+   "answer": "Ellos piensan viajar este verano.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : pensar, présent, ellos / ustedes",
+   "note": "pensar (penser, compter faire) : pienso, piensas, piensa, pensamos, pensáis, piensan"
+  },
+  {
+   "id": "eg-stem-o-ue",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 970,
+   "prompt": "Verbes o → ue au présent : à quelles personnes ?",
+   "answer": "Partout sauf nosotros et vosotros :\npuedo, puedes, puede, podemos, podéis, pueden.",
+   "instruction": "Règle",
+   "note": "Même modèle : volver, dormir, encontrar, costar, recordar. Et jugar (u → ue) : juego."
+  },
+  {
+   "id": "eg-poder-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 980,
+   "prompt": "poder\nprésent",
+   "answer": "puedo · puedes · puede\npodemos · podéis · pueden",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "pouvoir — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-poder-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 990,
+   "prompt": "Yo no _____ hoy.\n(Je ne peux pas aujourd'hui.)",
+   "answer": "Yo no puedo hoy.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : poder, présent, yo",
+   "note": "poder (pouvoir) : puedo, puedes, puede, podemos, podéis, pueden"
+  },
+  {
+   "id": "eg-poder-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1000,
+   "prompt": "¿_____ repetir?\n(Tu peux répéter ?)",
+   "answer": "¿Puedes repetir?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : poder, présent, tú",
+   "note": "poder (pouvoir) : puedo, puedes, puede, podemos, podéis, pueden"
+  },
+  {
+   "id": "eg-poder-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1010,
+   "prompt": "Ella _____ ayudarte.\n(Elle peut t'aider.)",
+   "answer": "Ella puede ayudarte.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : poder, présent, él / ella / usted",
+   "note": "poder (pouvoir) : puedo, puedes, puede, podemos, podéis, pueden"
+  },
+  {
+   "id": "eg-poder-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1020,
+   "prompt": "Nosotros _____ quedar mañana.\n(Nous pouvons nous voir demain.)",
+   "answer": "Nosotros podemos quedar mañana.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : poder, présent, nosotros",
+   "note": "poder (pouvoir) : puedo, puedes, puede, podemos, podéis, pueden"
+  },
+  {
+   "id": "eg-poder-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1030,
+   "prompt": "¿_____ esperar un momento?\n(Vous pouvez attendre un moment ?)",
+   "answer": "¿Podéis esperar un momento?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : poder, présent, vosotros",
+   "note": "poder (pouvoir) : puedo, puedes, puede, podemos, podéis, pueden"
+  },
+  {
+   "id": "eg-poder-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1040,
+   "prompt": "Ellos no _____ venir.\n(Ils ne peuvent pas venir.)",
+   "answer": "Ellos no pueden venir.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : poder, présent, ellos / ustedes",
+   "note": "poder (pouvoir) : puedo, puedes, puede, podemos, podéis, pueden"
+  },
+  {
+   "id": "eg-volver-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 1050,
+   "prompt": "volver\nprésent",
+   "answer": "vuelvo · vuelves · vuelve\nvolvemos · volvéis · vuelven",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "revenir, rentrer — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-volver-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1060,
+   "prompt": "Yo _____ a casa.\n(Je rentre à la maison.)",
+   "answer": "Yo vuelvo a casa.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : volver, présent, yo",
+   "note": "volver (revenir, rentrer) : vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven"
+  },
+  {
+   "id": "eg-volver-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1070,
+   "prompt": "¿Cuándo _____?\n(Tu reviens quand ?)",
+   "answer": "¿Cuándo vuelves?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : volver, présent, tú",
+   "note": "volver (revenir, rentrer) : vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven"
+  },
+  {
+   "id": "eg-volver-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1080,
+   "prompt": "Ella _____ el lunes.\n(Elle revient lundi.)",
+   "answer": "Ella vuelve el lunes.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : volver, présent, él / ella / usted",
+   "note": "volver (revenir, rentrer) : vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven"
+  },
+  {
+   "id": "eg-volver-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1090,
+   "prompt": "Nosotros _____ tarde.\n(Nous rentrons tard.)",
+   "answer": "Nosotros volvemos tarde.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : volver, présent, nosotros",
+   "note": "volver (revenir, rentrer) : vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven"
+  },
+  {
+   "id": "eg-volver-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1100,
+   "prompt": "¿_____ mañana?\n(Vous revenez demain ?)",
+   "answer": "¿Volvéis mañana?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : volver, présent, vosotros",
+   "note": "volver (revenir, rentrer) : vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven"
+  },
+  {
+   "id": "eg-volver-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1110,
+   "prompt": "Ellos _____ en tren.\n(Ils rentrent en train.)",
+   "answer": "Ellos vuelven en tren.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : volver, présent, ellos / ustedes",
+   "note": "volver (revenir, rentrer) : vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven"
+  },
+  {
+   "id": "eg-stem-e-i",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 1120,
+   "prompt": "Verbes e → i au présent : à quelles personnes ?",
+   "answer": "Partout sauf nosotros et vosotros :\npido, pides, pide, pedimos, pedís, piden.",
+   "instruction": "Règle",
+   "note": "Même modèle : repetir, seguir, servir."
+  },
+  {
+   "id": "eg-pedir-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 1130,
+   "prompt": "pedir\nprésent",
+   "answer": "pido · pides · pide\npedimos · pedís · piden",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "demander, commander — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-pedir-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1140,
+   "prompt": "Yo _____ una cerveza.\n(Je commande une bière.)",
+   "answer": "Yo pido una cerveza.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : pedir, présent, yo",
+   "note": "pedir (demander, commander) : pido, pides, pide, pedimos, pedís, piden"
+  },
+  {
+   "id": "eg-pedir-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1150,
+   "prompt": "¿Qué _____?\n(Tu commandes quoi ?)",
+   "answer": "¿Qué pides?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : pedir, présent, tú",
+   "note": "pedir (demander, commander) : pido, pides, pide, pedimos, pedís, piden"
+  },
+  {
+   "id": "eg-pedir-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1160,
+   "prompt": "Él siempre _____ lo mismo.\n(Il commande toujours la même chose.)",
+   "answer": "Él siempre pide lo mismo.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : pedir, présent, él / ella / usted",
+   "note": "pedir (demander, commander) : pido, pides, pide, pedimos, pedís, piden"
+  },
+  {
+   "id": "eg-pedir-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1170,
+   "prompt": "Nosotros _____ la cuenta.\n(Nous demandons l'addition.)",
+   "answer": "Nosotros pedimos la cuenta.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : pedir, présent, nosotros",
+   "note": "pedir (demander, commander) : pido, pides, pide, pedimos, pedís, piden"
+  },
+  {
+   "id": "eg-pedir-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1180,
+   "prompt": "¿_____ postre?\n(Vous commandez un dessert ?)",
+   "answer": "¿Pedís postre?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : pedir, présent, vosotros",
+   "note": "pedir (demander, commander) : pido, pides, pide, pedimos, pedís, piden"
+  },
+  {
+   "id": "eg-pedir-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1190,
+   "prompt": "Ellos _____ ayuda.\n(Ils demandent de l'aide.)",
+   "answer": "Ellos piden ayuda.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : pedir, présent, ellos / ustedes",
+   "note": "pedir (demander, commander) : pido, pides, pide, pedimos, pedís, piden"
+  },
+  {
+   "id": "eg-usted",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 1200,
+   "prompt": "Tu veux vouvoyer quelqu'un : quel pronom et quelle forme du verbe ?",
+   "answer": "usted + 3e personne du singulier : ¿Cómo está usted?",
+   "instruction": "Règle",
+   "note": "En Espagne on tutoie vite. usted sert avec les personnes âgées, les clients, l'administration."
+  },
+  {
+   "id": "eg-vosotros-ustedes",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 1210,
+   "prompt": "vosotros ou ustedes ?",
+   "answer": "vosotros : vous, plusieurs personnes qu'on tutoie (Espagne).\nustedes : vous de politesse au pluriel.",
+   "instruction": "Règle",
+   "note": "En Amérique latine, ustedes est le seul « vous » pluriel."
+  },
+  {
+   "id": "eg-possessives",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 1220,
+   "prompt": "Les possessifs (mon, ton, son, notre, votre, leur) ?",
+   "answer": "mi · tu · su\nnuestro/a · vuestro/a · su",
+   "instruction": "Règle",
+   "note": "Au pluriel + s : mis amigos, nuestras casas. su = son, sa, leur, et votre (usted)."
+  },
+  {
+   "id": "eg-demonstratives",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 1230,
+   "prompt": "este, ese, aquel : quelle différence ?",
+   "answer": "este / esta : près de moi.\nese / esa : près de toi.\naquel / aquella : loin des deux.",
+   "instruction": "Règle",
+   "note": "Formes neutres pour une chose non nommée : ¿Qué es esto? Eso es."
+  },
+  {
+   "id": "eg-personal-a",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 1240,
+   "prompt": "« Je vois María » : que faut-il ajouter ?",
+   "answer": "« a » devant une personne complément : Veo a María.",
+   "instruction": "Règle",
+   "note": "Pas devant une chose : Veo la tele."
+  },
+  {
+   "id": "eg-decir-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 1250,
+   "prompt": "decir\nprésent",
+   "answer": "digo · dices · dice\ndecimos · decís · dicen",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "dire — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-decir-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1260,
+   "prompt": "Yo _____ la verdad.\n(Je dis la vérité.)",
+   "answer": "Yo digo la verdad.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : decir, présent, yo",
+   "note": "decir (dire) : digo, dices, dice, decimos, decís, dicen"
+  },
+  {
+   "id": "eg-decir-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1270,
+   "prompt": "¿Qué _____?\n(Qu'est-ce que tu dis ?)",
+   "answer": "¿Qué dices?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : decir, présent, tú",
+   "note": "decir (dire) : digo, dices, dice, decimos, decís, dicen"
+  },
+  {
+   "id": "eg-decir-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1280,
+   "prompt": "Ella _____ que sí.\n(Elle dit que oui.)",
+   "answer": "Ella dice que sí.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : decir, présent, él / ella / usted",
+   "note": "decir (dire) : digo, dices, dice, decimos, decís, dicen"
+  },
+  {
+   "id": "eg-decir-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1290,
+   "prompt": "Nosotros _____ lo mismo.\n(Nous disons la même chose.)",
+   "answer": "Nosotros decimos lo mismo.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : decir, présent, nosotros",
+   "note": "decir (dire) : digo, dices, dice, decimos, decís, dicen"
+  },
+  {
+   "id": "eg-decir-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1300,
+   "prompt": "¿Qué _____?\n(Qu'est-ce que vous dites ?)",
+   "answer": "¿Qué decís?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : decir, présent, vosotros",
+   "note": "decir (dire) : digo, dices, dice, decimos, decís, dicen"
+  },
+  {
+   "id": "eg-decir-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1310,
+   "prompt": "Ellos _____ que es fácil.\n(Ils disent que c'est facile.)",
+   "answer": "Ellos dicen que es fácil.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : decir, présent, ellos / ustedes",
+   "note": "decir (dire) : digo, dices, dice, decimos, decís, dicen"
+  },
+  {
+   "id": "eg-saber-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 1320,
+   "prompt": "saber\nprésent",
+   "answer": "sé · sabes · sabe\nsabemos · sabéis · saben",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "savoir — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-saber-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1330,
+   "prompt": "Yo no _____.\n(Je ne sais pas.)",
+   "answer": "Yo no sé.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : saber, présent, yo",
+   "note": "saber (savoir) : sé, sabes, sabe, sabemos, sabéis, saben"
+  },
+  {
+   "id": "eg-saber-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1340,
+   "prompt": "¿_____ cocinar?\n(Tu sais cuisiner ?)",
+   "answer": "¿Sabes cocinar?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : saber, présent, tú",
+   "note": "saber (savoir) : sé, sabes, sabe, sabemos, sabéis, saben"
+  },
+  {
+   "id": "eg-saber-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1350,
+   "prompt": "Ella _____ mucho de vino.\n(Elle s'y connaît en vin.)",
+   "answer": "Ella sabe mucho de vino.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : saber, présent, él / ella / usted",
+   "note": "saber (savoir) : sé, sabes, sabe, sabemos, sabéis, saben"
+  },
+  {
+   "id": "eg-saber-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1360,
+   "prompt": "Nosotros no _____ la respuesta.\n(Nous ne savons pas la réponse.)",
+   "answer": "Nosotros no sabemos la respuesta.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : saber, présent, nosotros",
+   "note": "saber (savoir) : sé, sabes, sabe, sabemos, sabéis, saben"
+  },
+  {
+   "id": "eg-saber-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1370,
+   "prompt": "¿_____ dónde está?\n(Vous savez où c'est ?)",
+   "answer": "¿Sabéis dónde está?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : saber, présent, vosotros",
+   "note": "saber (savoir) : sé, sabes, sabe, sabemos, sabéis, saben"
+  },
+  {
+   "id": "eg-saber-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1380,
+   "prompt": "Ellos _____ la verdad.\n(Ils savent la vérité.)",
+   "answer": "Ellos saben la verdad.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : saber, présent, ellos / ustedes",
+   "note": "saber (savoir) : sé, sabes, sabe, sabemos, sabéis, saben"
+  },
+  {
+   "id": "eg-conocer-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 1390,
+   "prompt": "conocer\nprésent",
+   "answer": "conozco · conoces · conoce\nconocemos · conocéis · conocen",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "connaître — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-conocer-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1400,
+   "prompt": "Yo _____ un buen restaurante.\n(Je connais un bon restaurant.)",
+   "answer": "Yo conozco un buen restaurante.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : conocer, présent, yo",
+   "note": "conocer (connaître) : conozco, conoces, conoce, conocemos, conocéis, conocen"
+  },
+  {
+   "id": "eg-conocer-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1410,
+   "prompt": "¿_____ a María?\n(Tu connais María ?)",
+   "answer": "¿Conoces a María?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : conocer, présent, tú",
+   "note": "conocer (connaître) : conozco, conoces, conoce, conocemos, conocéis, conocen"
+  },
+  {
+   "id": "eg-conocer-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1420,
+   "prompt": "Él _____ bien la ciudad.\n(Il connaît bien la ville.)",
+   "answer": "Él conoce bien la ciudad.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : conocer, présent, él / ella / usted",
+   "note": "conocer (connaître) : conozco, conoces, conoce, conocemos, conocéis, conocen"
+  },
+  {
+   "id": "eg-conocer-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1430,
+   "prompt": "Nosotros _____ a tus padres.\n(Nous connaissons tes parents.)",
+   "answer": "Nosotros conocemos a tus padres.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : conocer, présent, nosotros",
+   "note": "conocer (connaître) : conozco, conoces, conoce, conocemos, conocéis, conocen"
+  },
+  {
+   "id": "eg-conocer-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1440,
+   "prompt": "¿_____ este bar?\n(Vous connaissez ce bar ?)",
+   "answer": "¿Conocéis este bar?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : conocer, présent, vosotros",
+   "note": "conocer (connaître) : conozco, conoces, conoce, conocemos, conocéis, conocen"
+  },
+  {
+   "id": "eg-conocer-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1450,
+   "prompt": "Ellos no _____ España.\n(Ils ne connaissent pas l'Espagne.)",
+   "answer": "Ellos no conocen España.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : conocer, présent, ellos / ustedes",
+   "note": "conocer (connaître) : conozco, conoces, conoce, conocemos, conocéis, conocen"
+  },
+  {
+   "id": "eg-saber-conocer",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 1460,
+   "prompt": "saber ou conocer ?",
+   "answer": "saber : savoir un fait, savoir faire (Sé nadar).\nconocer : connaître une personne ou un lieu (Conozco Madrid).",
+   "instruction": "Règle",
+   "note": "No sé dónde vive. / No conozco a su hermano."
+  },
+  {
+   "id": "eg-venir-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 1470,
+   "prompt": "venir\nprésent",
+   "answer": "vengo · vienes · viene\nvenimos · venís · vienen",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "venir — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-venir-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1480,
+   "prompt": "Yo _____ de Francia.\n(Je viens de France.)",
+   "answer": "Yo vengo de Francia.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : venir, présent, yo",
+   "note": "venir (venir) : vengo, vienes, viene, venimos, venís, vienen"
+  },
+  {
+   "id": "eg-venir-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1490,
+   "prompt": "¿_____ conmigo?\n(Tu viens avec moi ?)",
+   "answer": "¿Vienes conmigo?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : venir, présent, tú",
+   "note": "venir (venir) : vengo, vienes, viene, venimos, venís, vienen"
+  },
+  {
+   "id": "eg-venir-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1500,
+   "prompt": "Ella _____ mañana.\n(Elle vient demain.)",
+   "answer": "Ella viene mañana.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : venir, présent, él / ella / usted",
+   "note": "venir (venir) : vengo, vienes, viene, venimos, venís, vienen"
+  },
+  {
+   "id": "eg-venir-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1510,
+   "prompt": "Nosotros _____ en coche.\n(Nous venons en voiture.)",
+   "answer": "Nosotros venimos en coche.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : venir, présent, nosotros",
+   "note": "venir (venir) : vengo, vienes, viene, venimos, venís, vienen"
+  },
+  {
+   "id": "eg-venir-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1520,
+   "prompt": "¿_____ a la fiesta?\n(Vous venez à la fête ?)",
+   "answer": "¿Venís a la fiesta?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : venir, présent, vosotros",
+   "note": "venir (venir) : vengo, vienes, viene, venimos, venís, vienen"
+  },
+  {
+   "id": "eg-venir-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1530,
+   "prompt": "Ellos _____ a cenar.\n(Ils viennent dîner.)",
+   "answer": "Ellos vienen a cenar.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : venir, présent, ellos / ustedes",
+   "note": "venir (venir) : vengo, vienes, viene, venimos, venís, vienen"
+  },
+  {
+   "id": "eg-salir-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 1540,
+   "prompt": "salir\nprésent",
+   "answer": "salgo · sales · sale\nsalimos · salís · salen",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "sortir, partir — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-salir-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1550,
+   "prompt": "Yo _____ del trabajo a las seis.\n(Je sors du travail à six heures.)",
+   "answer": "Yo salgo del trabajo a las seis.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : salir, présent, yo",
+   "note": "salir (sortir, partir) : salgo, sales, sale, salimos, salís, salen"
+  },
+  {
+   "id": "eg-salir-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1560,
+   "prompt": "¿_____ esta noche?\n(Tu sors ce soir ?)",
+   "answer": "¿Sales esta noche?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : salir, présent, tú",
+   "note": "salir (sortir, partir) : salgo, sales, sale, salimos, salís, salen"
+  },
+  {
+   "id": "eg-salir-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1570,
+   "prompt": "El tren _____ a las diez.\n(Le train part à dix heures.)",
+   "answer": "El tren sale a las diez.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : salir, présent, él / ella / usted",
+   "note": "salir (sortir, partir) : salgo, sales, sale, salimos, salís, salen"
+  },
+  {
+   "id": "eg-salir-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1580,
+   "prompt": "Nosotros _____ los viernes.\n(Nous sortons le vendredi.)",
+   "answer": "Nosotros salimos los viernes.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : salir, présent, nosotros",
+   "note": "salir (sortir, partir) : salgo, sales, sale, salimos, salís, salen"
+  },
+  {
+   "id": "eg-salir-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1590,
+   "prompt": "¿A qué hora _____?\n(Vous partez à quelle heure ?)",
+   "answer": "¿A qué hora salís?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : salir, présent, vosotros",
+   "note": "salir (sortir, partir) : salgo, sales, sale, salimos, salís, salen"
+  },
+  {
+   "id": "eg-salir-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1600,
+   "prompt": "Ellos _____ juntos.\n(Ils sortent ensemble.)",
+   "answer": "Ellos salen juntos.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : salir, présent, ellos / ustedes",
+   "note": "salir (sortir, partir) : salgo, sales, sale, salimos, salís, salen"
+  },
+  {
+   "id": "eg-poner-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 1610,
+   "prompt": "poner\nprésent",
+   "answer": "pongo · pones · pone\nponemos · ponéis · ponen",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "mettre — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-poner-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1620,
+   "prompt": "Yo _____ la mesa.\n(Je mets la table.)",
+   "answer": "Yo pongo la mesa.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : poner, présent, yo",
+   "note": "poner (mettre) : pongo, pones, pone, ponemos, ponéis, ponen"
+  },
+  {
+   "id": "eg-poner-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1630,
+   "prompt": "¿Me _____ un café?\n(Tu me sers un café ?)",
+   "answer": "¿Me pones un café?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : poner, présent, tú",
+   "note": "poner (mettre) : pongo, pones, pone, ponemos, ponéis, ponen"
+  },
+  {
+   "id": "eg-poner-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1640,
+   "prompt": "Ella _____ música.\n(Elle met de la musique.)",
+   "answer": "Ella pone música.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : poner, présent, él / ella / usted",
+   "note": "poner (mettre) : pongo, pones, pone, ponemos, ponéis, ponen"
+  },
+  {
+   "id": "eg-poner-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1650,
+   "prompt": "Nosotros _____ la tele.\n(Nous allumons la télé.)",
+   "answer": "Nosotros ponemos la tele.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : poner, présent, nosotros",
+   "note": "poner (mettre) : pongo, pones, pone, ponemos, ponéis, ponen"
+  },
+  {
+   "id": "eg-poner-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1660,
+   "prompt": "¿Dónde _____ las llaves?\n(Où mettez-vous les clés ?)",
+   "answer": "¿Dónde ponéis las llaves?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : poner, présent, vosotros",
+   "note": "poner (mettre) : pongo, pones, pone, ponemos, ponéis, ponen"
+  },
+  {
+   "id": "eg-poner-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1670,
+   "prompt": "Ellos _____ las maletas en el coche.\n(Ils mettent les valises dans la voiture.)",
+   "answer": "Ellos ponen las maletas en el coche.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : poner, présent, ellos / ustedes",
+   "note": "poner (mettre) : pongo, pones, pone, ponemos, ponéis, ponen"
+  },
+  {
+   "id": "eg-dar-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 1680,
+   "prompt": "dar\nprésent",
+   "answer": "doy · das · da\ndamos · dais · dan",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "donner — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-dar-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1690,
+   "prompt": "Yo te _____ mi número.\n(Je te donne mon numéro.)",
+   "answer": "Yo te doy mi número.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : dar, présent, yo",
+   "note": "dar (donner) : doy, das, da, damos, dais, dan"
+  },
+  {
+   "id": "eg-dar-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1700,
+   "prompt": "¿Me _____ tu número?\n(Tu me donnes ton numéro ?)",
+   "answer": "¿Me das tu número?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : dar, présent, tú",
+   "note": "dar (donner) : doy, das, da, damos, dais, dan"
+  },
+  {
+   "id": "eg-dar-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1710,
+   "prompt": "Ella _____ clases de español.\n(Elle donne des cours d'espagnol.)",
+   "answer": "Ella da clases de español.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : dar, présent, él / ella / usted",
+   "note": "dar (donner) : doy, das, da, damos, dais, dan"
+  },
+  {
+   "id": "eg-dar-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1720,
+   "prompt": "Nosotros _____ un paseo.\n(Nous faisons une promenade.)",
+   "answer": "Nosotros damos un paseo.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : dar, présent, nosotros",
+   "note": "dar (donner) : doy, das, da, damos, dais, dan"
+  },
+  {
+   "id": "eg-dar-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1730,
+   "prompt": "¿Me _____ un minuto?\n(Vous me donnez une minute ?)",
+   "answer": "¿Me dais un minuto?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : dar, présent, vosotros",
+   "note": "dar (donner) : doy, das, da, damos, dais, dan"
+  },
+  {
+   "id": "eg-dar-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1740,
+   "prompt": "Ellos _____ las gracias.\n(Ils remercient.)",
+   "answer": "Ellos dan las gracias.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : dar, présent, ellos / ustedes",
+   "note": "dar (donner) : doy, das, da, damos, dais, dan"
+  },
+  {
+   "id": "eg-ver-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 1750,
+   "prompt": "ver\nprésent",
+   "answer": "veo · ves · ve\nvemos · veis · ven",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "voir, regarder — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-ver-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1760,
+   "prompt": "Yo no _____ nada.\n(Je ne vois rien.)",
+   "answer": "Yo no veo nada.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ver, présent, yo",
+   "note": "ver (voir, regarder) : veo, ves, ve, vemos, veis, ven"
+  },
+  {
+   "id": "eg-ver-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1770,
+   "prompt": "¿_____ la diferencia?\n(Tu vois la différence ?)",
+   "answer": "¿Ves la diferencia?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ver, présent, tú",
+   "note": "ver (voir, regarder) : veo, ves, ve, vemos, veis, ven"
+  },
+  {
+   "id": "eg-ver-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1780,
+   "prompt": "Él _____ la tele por la noche.\n(Il regarde la télé le soir.)",
+   "answer": "Él ve la tele por la noche.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ver, présent, él / ella / usted",
+   "note": "ver (voir, regarder) : veo, ves, ve, vemos, veis, ven"
+  },
+  {
+   "id": "eg-ver-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1790,
+   "prompt": "Nosotros _____ una película.\n(Nous regardons un film.)",
+   "answer": "Nosotros vemos una película.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ver, présent, nosotros",
+   "note": "ver (voir, regarder) : veo, ves, ve, vemos, veis, ven"
+  },
+  {
+   "id": "eg-ver-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1800,
+   "prompt": "¿_____ el mar desde aquí?\n(Vous voyez la mer d'ici ?)",
+   "answer": "¿Veis el mar desde aquí?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ver, présent, vosotros",
+   "note": "ver (voir, regarder) : veo, ves, ve, vemos, veis, ven"
+  },
+  {
+   "id": "eg-ver-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1810,
+   "prompt": "Ellos se _____ cada semana.\n(Ils se voient chaque semaine.)",
+   "answer": "Ellos se ven cada semana.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ver, présent, ellos / ustedes",
+   "note": "ver (voir, regarder) : veo, ves, ve, vemos, veis, ven"
+  },
+  {
+   "id": "eg-reflexive",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 1820,
+   "prompt": "Les pronoms des verbes réfléchis (me lever, m'appeler) ?",
+   "answer": "me · te · se\nnos · os · se",
+   "instruction": "Règle",
+   "note": "Devant le verbe conjugué : Me levanto. Collé à l'infinitif : Voy a levantarme."
+  },
+  {
+   "id": "eg-llamarse-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 1830,
+   "prompt": "llamarse\nprésent",
+   "answer": "me llamo · te llamas · se llama\nnos llamamos · os llamáis · se llaman",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "s'appeler — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-llamarse-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1840,
+   "prompt": "_____ Pablo.\n(Je m'appelle Pablo.)",
+   "answer": "Me llamo Pablo.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : llamarse, présent, yo",
+   "note": "llamarse (s'appeler) : me llamo, te llamas, se llama, nos llamamos, os llamáis, se llaman"
+  },
+  {
+   "id": "eg-llamarse-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1850,
+   "prompt": "¿Cómo _____?\n(Comment tu t'appelles ?)",
+   "answer": "¿Cómo te llamas?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : llamarse, présent, tú",
+   "note": "llamarse (s'appeler) : me llamo, te llamas, se llama, nos llamamos, os llamáis, se llaman"
+  },
+  {
+   "id": "eg-llamarse-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1860,
+   "prompt": "Mi hermana _____ Ana.\n(Ma sœur s'appelle Ana.)",
+   "answer": "Mi hermana se llama Ana.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : llamarse, présent, él / ella / usted",
+   "note": "llamarse (s'appeler) : me llamo, te llamas, se llama, nos llamamos, os llamáis, se llaman"
+  },
+  {
+   "id": "eg-llamarse-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1870,
+   "prompt": "_____ igual.\n(Nous avons le même prénom.)",
+   "answer": "Nos llamamos igual.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : llamarse, présent, nosotros",
+   "note": "llamarse (s'appeler) : me llamo, te llamas, se llama, nos llamamos, os llamáis, se llaman"
+  },
+  {
+   "id": "eg-llamarse-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1880,
+   "prompt": "¿Cómo _____?\n(Comment vous vous appelez ?)",
+   "answer": "¿Cómo os llamáis?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : llamarse, présent, vosotros",
+   "note": "llamarse (s'appeler) : me llamo, te llamas, se llama, nos llamamos, os llamáis, se llaman"
+  },
+  {
+   "id": "eg-llamarse-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1890,
+   "prompt": "Mis padres _____ Luis y Carmen.\n(Mes parents s'appellent Luis et Carmen.)",
+   "answer": "Mis padres se llaman Luis y Carmen.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : llamarse, présent, ellos / ustedes",
+   "note": "llamarse (s'appeler) : me llamo, te llamas, se llama, nos llamamos, os llamáis, se llaman"
+  },
+  {
+   "id": "eg-levantarse-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 1900,
+   "prompt": "levantarse\nprésent",
+   "answer": "me levanto · te levantas · se levanta\nnos levantamos · os levantáis · se levantan",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "se lever — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-levantarse-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1910,
+   "prompt": "_____ a las siete.\n(Je me lève à sept heures.)",
+   "answer": "Me levanto a las siete.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : levantarse, présent, yo",
+   "note": "levantarse (se lever) : me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan"
+  },
+  {
+   "id": "eg-levantarse-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1920,
+   "prompt": "¿A qué hora _____?\n(Tu te lèves à quelle heure ?)",
+   "answer": "¿A qué hora te levantas?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : levantarse, présent, tú",
+   "note": "levantarse (se lever) : me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan"
+  },
+  {
+   "id": "eg-levantarse-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1930,
+   "prompt": "Ella _____ temprano.\n(Elle se lève tôt.)",
+   "answer": "Ella se levanta temprano.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : levantarse, présent, él / ella / usted",
+   "note": "levantarse (se lever) : me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan"
+  },
+  {
+   "id": "eg-levantarse-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1940,
+   "prompt": "_____ tarde los domingos.\n(Nous nous levons tard le dimanche.)",
+   "answer": "Nos levantamos tarde los domingos.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : levantarse, présent, nosotros",
+   "note": "levantarse (se lever) : me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan"
+  },
+  {
+   "id": "eg-levantarse-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1950,
+   "prompt": "¿_____ pronto mañana?\n(Vous vous levez tôt demain ?)",
+   "answer": "¿Os levantáis pronto mañana?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : levantarse, présent, vosotros",
+   "note": "levantarse (se lever) : me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan"
+  },
+  {
+   "id": "eg-levantarse-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1960,
+   "prompt": "Los niños _____ a las ocho.\n(Les enfants se lèvent à huit heures.)",
+   "answer": "Los niños se levantan a las ocho.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : levantarse, présent, ellos / ustedes",
+   "note": "levantarse (se lever) : me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan"
+  },
+  {
+   "id": "eg-gustar",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 1970,
+   "prompt": "Comment marche « gustar » ?",
+   "answer": "Comme « plaire » : me gusta + singulier ou infinitif, me gustan + pluriel.",
+   "instruction": "Règle",
+   "note": "Me gusta el vino. Me gustan los gatos. Pour insister : A mí me gusta. Même construction : encantar, interesar, doler."
+  },
+  {
+   "id": "eg-gustar-pres:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 1980,
+   "prompt": "gustar\nprésent",
+   "answer": "me gusta · te gusta · le gusta\nnos gusta · os gusta · les gusta",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "aimer (plaire) — a mí, a ti, a él / ella / usted, a nosotros, a vosotros, a ellos / ustedes"
+  },
+  {
+   "id": "eg-gustar-pres:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 1990,
+   "prompt": "_____ el café.\n(J'aime le café.)",
+   "answer": "Me gusta el café.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : gustar, présent, a mí",
+   "note": "gustar (aimer (plaire)) : me gusta, te gusta, le gusta, nos gusta, os gusta, les gusta"
+  },
+  {
+   "id": "eg-gustar-pres:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2000,
+   "prompt": "¿_____ bailar?\n(Tu aimes danser ?)",
+   "answer": "¿Te gusta bailar?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : gustar, présent, a ti",
+   "note": "gustar (aimer (plaire)) : me gusta, te gusta, le gusta, nos gusta, os gusta, les gusta"
+  },
+  {
+   "id": "eg-gustar-pres:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2010,
+   "prompt": "A mi madre _____ leer.\n(Ma mère aime lire.)",
+   "answer": "A mi madre le gusta leer.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : gustar, présent, a él / ella / usted",
+   "note": "gustar (aimer (plaire)) : me gusta, te gusta, le gusta, nos gusta, os gusta, les gusta"
+  },
+  {
+   "id": "eg-gustar-pres:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2020,
+   "prompt": "_____ esta ciudad.\n(Nous aimons cette ville.)",
+   "answer": "Nos gusta esta ciudad.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : gustar, présent, a nosotros",
+   "note": "gustar (aimer (plaire)) : me gusta, te gusta, le gusta, nos gusta, os gusta, les gusta"
+  },
+  {
+   "id": "eg-gustar-pres:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2030,
+   "prompt": "¿_____ la comida?\n(Vous aimez le repas ?)",
+   "answer": "¿Os gusta la comida?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : gustar, présent, a vosotros",
+   "note": "gustar (aimer (plaire)) : me gusta, te gusta, le gusta, nos gusta, os gusta, les gusta"
+  },
+  {
+   "id": "eg-gustar-pres:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2040,
+   "prompt": "A ellos _____ viajar.\n(Ils aiment voyager.)",
+   "answer": "A ellos les gusta viajar.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : gustar, présent, a ellos / ustedes",
+   "note": "gustar (aimer (plaire)) : me gusta, te gusta, le gusta, nos gusta, os gusta, les gusta"
+  },
+  {
+   "id": "eg-muy-mucho",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 2050,
+   "prompt": "muy ou mucho ?",
+   "answer": "muy + adjectif ou adverbe : muy bien, muy caro.\nmucho + nom, ou après un verbe : mucha gente, trabajo mucho.",
+   "instruction": "Règle",
+   "note": "mucho s'accorde avec le nom : mucho tiempo, muchas cosas."
+  },
+  {
+   "id": "eg-por-que",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 2060,
+   "prompt": "« Pourquoi ? » et « parce que » ?",
+   "answer": "¿Por qué? · porque",
+   "instruction": "Règle",
+   "note": "La question en deux mots avec accent, la réponse en un mot sans accent."
+  },
+  {
+   "id": "eg-object-direct",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 2070,
+   "prompt": "« Je le vois », « je la vois » ?",
+   "answer": "Lo veo. · La veo.",
+   "instruction": "Règle",
+   "note": "lo, la, los, las se placent devant le verbe conjugué. Avec un infinitif, deux places possibles : Quiero verlo = Lo quiero ver."
+  },
+  {
+   "id": "eg-object-indirect",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 2080,
+   "prompt": "« Je lui donne le livre » ?",
+   "answer": "Le doy el libro.",
+   "instruction": "Règle",
+   "note": "me, te, le, nos, os, les. Quand le et lo se suivent, le devient se : Se lo doy (je le lui donne)."
+  },
+  {
+   "id": "eg-conmigo",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 2090,
+   "prompt": "« Avec moi », « avec toi » ?",
+   "answer": "conmigo · contigo",
+   "instruction": "Règle",
+   "note": "Ensuite c'est régulier : con él, con ella, con nosotros."
+  },
+  {
+   "id": "eg-gerund",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 2100,
+   "prompt": "Comment dire « je suis en train de manger » ?",
+   "answer": "estar + gérondif : Estoy comiendo.",
+   "instruction": "Règle",
+   "note": "-ar → -ando, -er et -ir → -iendo. Irréguliers courants : diciendo, durmiendo, leyendo."
+  },
+  {
+   "id": "eg-comparatives",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 2110,
+   "prompt": "Comment comparer (plus, moins, aussi … que) ?",
+   "answer": "más … que · menos … que · tan … como",
+   "instruction": "Règle",
+   "note": "Es más alto que yo. Irréguliers : mejor (meilleur), peor (pire), mayor (plus âgé), menor (plus jeune)."
+  },
+  {
+   "id": "eg-por-para",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 2120,
+   "prompt": "por ou para ?",
+   "answer": "para : but, destinataire, destination, échéance.\npor : cause, durée, moyen, échange, moment de la journée.",
+   "instruction": "Règle",
+   "note": "Es para ti. Para mañana. / Gracias por todo. Por la mañana."
+  },
+  {
+   "id": "eg-imperative-tu",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 2130,
+   "prompt": "L'impératif à « tú » : comment le former ?",
+   "answer": "Comme la 3e personne du présent : ¡Habla! ¡Come! ¡Espera!",
+   "instruction": "Règle",
+   "note": "Irréguliers courants : ven, di, haz, pon, sal, ten, ve. À la forme négative, on utilise le subjonctif : no hables."
+  },
+  {
+   "id": "eg-participle",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 2140,
+   "prompt": "Comment former le participe passé ?",
+   "answer": "-ar → -ado\n-er, -ir → -ido",
+   "instruction": "Règle",
+   "note": "hablado, comido, vivido. Invariable avec haber. Irréguliers : hecho, dicho, visto, puesto, vuelto, escrito, abierto, roto."
+  },
+  {
+   "id": "eg-haber-perfecto:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 2150,
+   "prompt": "haber + participe\npassé composé (pretérito perfecto)",
+   "answer": "he · has · ha\nhemos · habéis · han",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "avoir fait — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-haber-perfecto:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2160,
+   "prompt": "Hoy _____ trabajado mucho.\n(Aujourd'hui j'ai beaucoup travaillé.)",
+   "answer": "Hoy he trabajado mucho.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : haber + participe, passé composé (pretérito perfecto), yo",
+   "note": "haber + participe (avoir fait) : he, has, ha, hemos, habéis, han"
+  },
+  {
+   "id": "eg-haber-perfecto:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2170,
+   "prompt": "¿_____ comido ya?\n(Tu as déjà mangé ?)",
+   "answer": "¿Has comido ya?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : haber + participe, passé composé (pretérito perfecto), tú",
+   "note": "haber + participe (avoir fait) : he, has, ha, hemos, habéis, han"
+  },
+  {
+   "id": "eg-haber-perfecto:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2180,
+   "prompt": "Ella _____ llegado tarde.\n(Elle est arrivée en retard.)",
+   "answer": "Ella ha llegado tarde.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : haber + participe, passé composé (pretérito perfecto), él / ella / usted",
+   "note": "haber + participe (avoir fait) : he, has, ha, hemos, habéis, han"
+  },
+  {
+   "id": "eg-haber-perfecto:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2190,
+   "prompt": "Esta semana _____ visto a Pablo.\n(Cette semaine nous avons vu Pablo.)",
+   "answer": "Esta semana hemos visto a Pablo.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : haber + participe, passé composé (pretérito perfecto), nosotros",
+   "note": "haber + participe (avoir fait) : he, has, ha, hemos, habéis, han"
+  },
+  {
+   "id": "eg-haber-perfecto:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2200,
+   "prompt": "¿_____ estado en Sevilla?\n(Vous êtes déjà allés à Séville ?)",
+   "answer": "¿Habéis estado en Sevilla?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : haber + participe, passé composé (pretérito perfecto), vosotros",
+   "note": "haber + participe (avoir fait) : he, has, ha, hemos, habéis, han"
+  },
+  {
+   "id": "eg-haber-perfecto:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2210,
+   "prompt": "Todavía no _____ llamado.\n(Ils n'ont pas encore appelé.)",
+   "answer": "Todavía no han llamado.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : haber + participe, passé composé (pretérito perfecto), ellos / ustedes",
+   "note": "haber + participe (avoir fait) : he, has, ha, hemos, habéis, han"
+  },
+  {
+   "id": "eg-perfecto-indefinido",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 2220,
+   "prompt": "« He comido » ou « comí » ?",
+   "answer": "he comido : période pas finie (hoy, esta semana, ya, todavía no).\ncomí : moment fini (ayer, el lunes, el año pasado).",
+   "instruction": "Règle",
+   "note": "C'est l'usage en Espagne. En Amérique latine, « comí » sert dans les deux cas."
+  },
+  {
+   "id": "eg-indefinido-ar",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 2230,
+   "prompt": "Passé simple (indefinido) des verbes en -ar : quelles terminaisons ?",
+   "answer": "-é · -aste · -ó\n-amos · -asteis · -aron",
+   "instruction": "Règle",
+   "note": "hablar → hablé, hablaste, habló, hablamos, hablasteis, hablaron. L'accent change le sens : hablo = je parle, habló = il a parlé."
+  },
+  {
+   "id": "eg-hablar-indef:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 2240,
+   "prompt": "hablar\npassé simple (indefinido)",
+   "answer": "hablé · hablaste · habló\nhablamos · hablasteis · hablaron",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "parler — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-hablar-indef:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2250,
+   "prompt": "Ayer _____ con mi madre.\n(Hier j'ai parlé avec ma mère.)",
+   "answer": "Ayer hablé con mi madre.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, passé simple (indefinido), yo",
+   "note": "hablar (parler) : hablé, hablaste, habló, hablamos, hablasteis, hablaron"
+  },
+  {
+   "id": "eg-hablar-indef:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2260,
+   "prompt": "¿_____ con él?\n(Tu lui as parlé ?)",
+   "answer": "¿Hablaste con él?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, passé simple (indefinido), tú",
+   "note": "hablar (parler) : hablé, hablaste, habló, hablamos, hablasteis, hablaron"
+  },
+  {
+   "id": "eg-hablar-indef:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2270,
+   "prompt": "Ella _____ durante una hora.\n(Elle a parlé pendant une heure.)",
+   "answer": "Ella habló durante una hora.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, passé simple (indefinido), él / ella / usted",
+   "note": "hablar (parler) : hablé, hablaste, habló, hablamos, hablasteis, hablaron"
+  },
+  {
+   "id": "eg-hablar-indef:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2280,
+   "prompt": "Anoche _____ hasta tarde.\n(Hier soir nous avons parlé jusque tard.)",
+   "answer": "Anoche hablamos hasta tarde.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, passé simple (indefinido), nosotros",
+   "note": "hablar (parler) : hablé, hablaste, habló, hablamos, hablasteis, hablaron"
+  },
+  {
+   "id": "eg-hablar-indef:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2290,
+   "prompt": "¿_____ del viaje?\n(Vous avez parlé du voyage ?)",
+   "answer": "¿Hablasteis del viaje?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, passé simple (indefinido), vosotros",
+   "note": "hablar (parler) : hablé, hablaste, habló, hablamos, hablasteis, hablaron"
+  },
+  {
+   "id": "eg-hablar-indef:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2300,
+   "prompt": "Ellos _____ de todo.\n(Ils ont parlé de tout.)",
+   "answer": "Ellos hablaron de todo.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, passé simple (indefinido), ellos / ustedes",
+   "note": "hablar (parler) : hablé, hablaste, habló, hablamos, hablasteis, hablaron"
+  },
+  {
+   "id": "eg-indefinido-er-ir",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 2310,
+   "prompt": "Passé simple (indefinido) des verbes en -er et -ir : quelles terminaisons ?",
+   "answer": "-í · -iste · -ió\n-imos · -isteis · -ieron",
+   "instruction": "Règle",
+   "note": "comer → comí, comiste, comió, comimos, comisteis, comieron. vivir → viví, viviste, vivió…"
+  },
+  {
+   "id": "eg-comer-indef:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 2320,
+   "prompt": "comer\npassé simple (indefinido)",
+   "answer": "comí · comiste · comió\ncomimos · comisteis · comieron",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "manger — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-comer-indef:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2330,
+   "prompt": "Ayer _____ paella.\n(Hier j'ai mangé de la paella.)",
+   "answer": "Ayer comí paella.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : comer, passé simple (indefinido), yo",
+   "note": "comer (manger) : comí, comiste, comió, comimos, comisteis, comieron"
+  },
+  {
+   "id": "eg-comer-indef:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2340,
+   "prompt": "¿Qué _____?\n(Qu'est-ce que tu as mangé ?)",
+   "answer": "¿Qué comiste?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : comer, passé simple (indefinido), tú",
+   "note": "comer (manger) : comí, comiste, comió, comimos, comisteis, comieron"
+  },
+  {
+   "id": "eg-comer-indef:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2350,
+   "prompt": "Él _____ demasiado.\n(Il a trop mangé.)",
+   "answer": "Él comió demasiado.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : comer, passé simple (indefinido), él / ella / usted",
+   "note": "comer (manger) : comí, comiste, comió, comimos, comisteis, comieron"
+  },
+  {
+   "id": "eg-comer-indef:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2360,
+   "prompt": "El sábado _____ en casa de Ana.\n(Samedi nous avons mangé chez Ana.)",
+   "answer": "El sábado comimos en casa de Ana.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : comer, passé simple (indefinido), nosotros",
+   "note": "comer (manger) : comí, comiste, comió, comimos, comisteis, comieron"
+  },
+  {
+   "id": "eg-comer-indef:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2370,
+   "prompt": "¿_____ bien?\n(Vous avez bien mangé ?)",
+   "answer": "¿Comisteis bien?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : comer, passé simple (indefinido), vosotros",
+   "note": "comer (manger) : comí, comiste, comió, comimos, comisteis, comieron"
+  },
+  {
+   "id": "eg-comer-indef:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2380,
+   "prompt": "Ellos _____ en la playa.\n(Ils ont mangé à la plage.)",
+   "answer": "Ellos comieron en la playa.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : comer, passé simple (indefinido), ellos / ustedes",
+   "note": "comer (manger) : comí, comiste, comió, comimos, comisteis, comieron"
+  },
+  {
+   "id": "eg-ser-ir-indef:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 2390,
+   "prompt": "ser / ir\npassé simple (indefinido)",
+   "answer": "fui · fuiste · fue\nfuimos · fuisteis · fueron",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "être / aller (mêmes formes) — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-ser-ir-indef:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2400,
+   "prompt": "Ayer _____ al cine.\n(Hier je suis allé au cinéma.)",
+   "answer": "Ayer fui al cine.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ser / ir, passé simple (indefinido), yo",
+   "note": "ser / ir (être / aller (mêmes formes)) : fui, fuiste, fue, fuimos, fuisteis, fueron"
+  },
+  {
+   "id": "eg-ser-ir-indef:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2410,
+   "prompt": "¿_____ a la fiesta?\n(Tu es allé à la fête ?)",
+   "answer": "¿Fuiste a la fiesta?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ser / ir, passé simple (indefinido), tú",
+   "note": "ser / ir (être / aller (mêmes formes)) : fui, fuiste, fue, fuimos, fuisteis, fueron"
+  },
+  {
+   "id": "eg-ser-ir-indef:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2420,
+   "prompt": "La fiesta _____ muy divertida.\n(La fête a été très amusante.)",
+   "answer": "La fiesta fue muy divertida.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ser / ir, passé simple (indefinido), él / ella / usted",
+   "note": "ser / ir (être / aller (mêmes formes)) : fui, fuiste, fue, fuimos, fuisteis, fueron"
+  },
+  {
+   "id": "eg-ser-ir-indef:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2430,
+   "prompt": "El año pasado _____ a Sevilla.\n(L'année dernière nous sommes allés à Séville.)",
+   "answer": "El año pasado fuimos a Sevilla.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ser / ir, passé simple (indefinido), nosotros",
+   "note": "ser / ir (être / aller (mêmes formes)) : fui, fuiste, fue, fuimos, fuisteis, fueron"
+  },
+  {
+   "id": "eg-ser-ir-indef:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2440,
+   "prompt": "¿Adónde _____?\n(Où êtes-vous allés ?)",
+   "answer": "¿Adónde fuisteis?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ser / ir, passé simple (indefinido), vosotros",
+   "note": "ser / ir (être / aller (mêmes formes)) : fui, fuiste, fue, fuimos, fuisteis, fueron"
+  },
+  {
+   "id": "eg-ser-ir-indef:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2450,
+   "prompt": "Ellos _____ en avión.\n(Ils y sont allés en avion.)",
+   "answer": "Ellos fueron en avión.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ser / ir, passé simple (indefinido), ellos / ustedes",
+   "note": "ser / ir (être / aller (mêmes formes)) : fui, fuiste, fue, fuimos, fuisteis, fueron"
+  },
+  {
+   "id": "eg-tener-indef:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 2460,
+   "prompt": "tener\npassé simple (indefinido)",
+   "answer": "tuve · tuviste · tuvo\ntuvimos · tuvisteis · tuvieron",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "avoir — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-tener-indef:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2470,
+   "prompt": "Ayer _____ mucho trabajo.\n(Hier j'ai eu beaucoup de travail.)",
+   "answer": "Ayer tuve mucho trabajo.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : tener, passé simple (indefinido), yo",
+   "note": "tener (avoir) : tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron"
+  },
+  {
+   "id": "eg-tener-indef:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2480,
+   "prompt": "¿_____ tiempo?\n(Tu as eu le temps ?)",
+   "answer": "¿Tuviste tiempo?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : tener, passé simple (indefinido), tú",
+   "note": "tener (avoir) : tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron"
+  },
+  {
+   "id": "eg-tener-indef:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2490,
+   "prompt": "Ella _____ suerte.\n(Elle a eu de la chance.)",
+   "answer": "Ella tuvo suerte.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : tener, passé simple (indefinido), él / ella / usted",
+   "note": "tener (avoir) : tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron"
+  },
+  {
+   "id": "eg-tener-indef:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2500,
+   "prompt": "_____ un problema con el coche.\n(Nous avons eu un problème avec la voiture.)",
+   "answer": "Tuvimos un problema con el coche.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : tener, passé simple (indefinido), nosotros",
+   "note": "tener (avoir) : tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron"
+  },
+  {
+   "id": "eg-tener-indef:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2510,
+   "prompt": "¿_____ frío?\n(Vous avez eu froid ?)",
+   "answer": "¿Tuvisteis frío?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : tener, passé simple (indefinido), vosotros",
+   "note": "tener (avoir) : tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron"
+  },
+  {
+   "id": "eg-tener-indef:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2520,
+   "prompt": "Ellos _____ que esperar.\n(Ils ont dû attendre.)",
+   "answer": "Ellos tuvieron que esperar.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : tener, passé simple (indefinido), ellos / ustedes",
+   "note": "tener (avoir) : tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron"
+  },
+  {
+   "id": "eg-hacer-indef:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 2530,
+   "prompt": "hacer\npassé simple (indefinido)",
+   "answer": "hice · hiciste · hizo\nhicimos · hicisteis · hicieron",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "faire — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-hacer-indef:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2540,
+   "prompt": "Ayer no _____ nada.\n(Hier je n'ai rien fait.)",
+   "answer": "Ayer no hice nada.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hacer, passé simple (indefinido), yo",
+   "note": "hacer (faire) : hice, hiciste, hizo, hicimos, hicisteis, hicieron"
+  },
+  {
+   "id": "eg-hacer-indef:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2550,
+   "prompt": "¿Qué _____ el fin de semana?\n(Qu'est-ce que tu as fait ce week-end ?)",
+   "answer": "¿Qué hiciste el fin de semana?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hacer, passé simple (indefinido), tú",
+   "note": "hacer (faire) : hice, hiciste, hizo, hicimos, hicisteis, hicieron"
+  },
+  {
+   "id": "eg-hacer-indef:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2560,
+   "prompt": "Ayer _____ mucho calor.\n(Hier il a fait très chaud.)",
+   "answer": "Ayer hizo mucho calor.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hacer, passé simple (indefinido), él / ella / usted",
+   "note": "hacer (faire) : hice, hiciste, hizo, hicimos, hicisteis, hicieron"
+  },
+  {
+   "id": "eg-hacer-indef:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2570,
+   "prompt": "_____ una fiesta.\n(Nous avons fait une fête.)",
+   "answer": "Hicimos una fiesta.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hacer, passé simple (indefinido), nosotros",
+   "note": "hacer (faire) : hice, hiciste, hizo, hicimos, hicisteis, hicieron"
+  },
+  {
+   "id": "eg-hacer-indef:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2580,
+   "prompt": "¿Qué _____ ayer?\n(Qu'est-ce que vous avez fait hier ?)",
+   "answer": "¿Qué hicisteis ayer?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hacer, passé simple (indefinido), vosotros",
+   "note": "hacer (faire) : hice, hiciste, hizo, hicimos, hicisteis, hicieron"
+  },
+  {
+   "id": "eg-hacer-indef:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2590,
+   "prompt": "Ellos _____ la compra.\n(Ils ont fait les courses.)",
+   "answer": "Ellos hicieron la compra.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hacer, passé simple (indefinido), ellos / ustedes",
+   "note": "hacer (faire) : hice, hiciste, hizo, hicimos, hicisteis, hicieron"
+  },
+  {
+   "id": "eg-estar-indef:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 2600,
+   "prompt": "estar\npassé simple (indefinido)",
+   "answer": "estuve · estuviste · estuvo\nestuvimos · estuvisteis · estuvieron",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "être (où et comment on est) — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-estar-indef:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2610,
+   "prompt": "Ayer _____ en casa todo el día.\n(Hier je suis resté à la maison toute la journée.)",
+   "answer": "Ayer estuve en casa todo el día.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : estar, passé simple (indefinido), yo",
+   "note": "estar (être (où et comment on est)) : estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron"
+  },
+  {
+   "id": "eg-estar-indef:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2620,
+   "prompt": "¿Dónde _____?\n(Tu étais où ?)",
+   "answer": "¿Dónde estuviste?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : estar, passé simple (indefinido), tú",
+   "note": "estar (être (où et comment on est)) : estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron"
+  },
+  {
+   "id": "eg-estar-indef:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2630,
+   "prompt": "La película _____ bien.\n(Le film était bien.)",
+   "answer": "La película estuvo bien.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : estar, passé simple (indefinido), él / ella / usted",
+   "note": "estar (être (où et comment on est)) : estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron"
+  },
+  {
+   "id": "eg-estar-indef:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2640,
+   "prompt": "_____ dos semanas en México.\n(Nous avons passé deux semaines au Mexique.)",
+   "answer": "Estuvimos dos semanas en México.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : estar, passé simple (indefinido), nosotros",
+   "note": "estar (être (où et comment on est)) : estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron"
+  },
+  {
+   "id": "eg-estar-indef:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2650,
+   "prompt": "¿_____ en la boda?\n(Vous étiez au mariage ?)",
+   "answer": "¿Estuvisteis en la boda?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : estar, passé simple (indefinido), vosotros",
+   "note": "estar (être (où et comment on est)) : estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron"
+  },
+  {
+   "id": "eg-estar-indef:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2660,
+   "prompt": "Ellos _____ aquí el lunes.\n(Ils étaient ici lundi.)",
+   "answer": "Ellos estuvieron aquí el lunes.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : estar, passé simple (indefinido), ellos / ustedes",
+   "note": "estar (être (où et comment on est)) : estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron"
+  },
+  {
+   "id": "eg-imperfecto-use",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 2670,
+   "prompt": "Quand utiliser l'imparfait (hablaba, vivía) ?",
+   "answer": "Habitudes et descriptions dans le passé : Antes vivía en Lyon. Hacía sol.",
+   "instruction": "Règle",
+   "note": "Terminaisons : -aba pour les verbes en -ar, -ía pour les verbes en -er et -ir. Seulement trois irréguliers : ser (era), ir (iba), ver (veía)."
+  },
+  {
+   "id": "eg-hablar-imperf:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 2680,
+   "prompt": "hablar\nimparfait",
+   "answer": "hablaba · hablabas · hablaba\nhablábamos · hablabais · hablaban",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "parler — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-hablar-imperf:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2690,
+   "prompt": "Antes yo _____ muy poco.\n(Avant je parlais très peu.)",
+   "answer": "Antes yo hablaba muy poco.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, imparfait, yo",
+   "note": "hablar (parler) : hablaba, hablabas, hablaba, hablábamos, hablabais, hablaban"
+  },
+  {
+   "id": "eg-hablar-imperf:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2700,
+   "prompt": "De niño _____ mucho.\n(Enfant, tu parlais beaucoup.)",
+   "answer": "De niño hablabas mucho.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, imparfait, tú",
+   "note": "hablar (parler) : hablaba, hablabas, hablaba, hablábamos, hablabais, hablaban"
+  },
+  {
+   "id": "eg-hablar-imperf:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2710,
+   "prompt": "Mi abuelo _____ tres idiomas.\n(Mon grand-père parlait trois langues.)",
+   "answer": "Mi abuelo hablaba tres idiomas.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, imparfait, él / ella / usted",
+   "note": "hablar (parler) : hablaba, hablabas, hablaba, hablábamos, hablabais, hablaban"
+  },
+  {
+   "id": "eg-hablar-imperf:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2720,
+   "prompt": "Antes _____ todos los días.\n(Avant nous nous parlions tous les jours.)",
+   "answer": "Antes hablábamos todos los días.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, imparfait, nosotros",
+   "note": "hablar (parler) : hablaba, hablabas, hablaba, hablábamos, hablabais, hablaban"
+  },
+  {
+   "id": "eg-hablar-imperf:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2730,
+   "prompt": "¿De qué _____?\n(De quoi parliez-vous ?)",
+   "answer": "¿De qué hablabais?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, imparfait, vosotros",
+   "note": "hablar (parler) : hablaba, hablabas, hablaba, hablábamos, hablabais, hablaban"
+  },
+  {
+   "id": "eg-hablar-imperf:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2740,
+   "prompt": "Ellos siempre _____ de fútbol.\n(Ils parlaient toujours de foot.)",
+   "answer": "Ellos siempre hablaban de fútbol.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, imparfait, ellos / ustedes",
+   "note": "hablar (parler) : hablaba, hablabas, hablaba, hablábamos, hablabais, hablaban"
+  },
+  {
+   "id": "eg-vivir-imperf:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 2750,
+   "prompt": "vivir\nimparfait",
+   "answer": "vivía · vivías · vivía\nvivíamos · vivíais · vivían",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "vivre, habiter — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-vivir-imperf:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2760,
+   "prompt": "De niño yo _____ en Lyon.\n(Enfant, j'habitais à Lyon.)",
+   "answer": "De niño yo vivía en Lyon.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : vivir, imparfait, yo",
+   "note": "vivir (vivre, habiter) : vivía, vivías, vivía, vivíamos, vivíais, vivían"
+  },
+  {
+   "id": "eg-vivir-imperf:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2770,
+   "prompt": "¿Dónde _____ antes?\n(Tu habitais où avant ?)",
+   "answer": "¿Dónde vivías antes?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : vivir, imparfait, tú",
+   "note": "vivir (vivre, habiter) : vivía, vivías, vivía, vivíamos, vivíais, vivían"
+  },
+  {
+   "id": "eg-vivir-imperf:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2780,
+   "prompt": "Ella _____ cerca del mar.\n(Elle habitait près de la mer.)",
+   "answer": "Ella vivía cerca del mar.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : vivir, imparfait, él / ella / usted",
+   "note": "vivir (vivre, habiter) : vivía, vivías, vivía, vivíamos, vivíais, vivían"
+  },
+  {
+   "id": "eg-vivir-imperf:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2790,
+   "prompt": "Antes _____ en un piso pequeño.\n(Avant nous habitions dans un petit appartement.)",
+   "answer": "Antes vivíamos en un piso pequeño.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : vivir, imparfait, nosotros",
+   "note": "vivir (vivre, habiter) : vivía, vivías, vivía, vivíamos, vivíais, vivían"
+  },
+  {
+   "id": "eg-vivir-imperf:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2800,
+   "prompt": "¿_____ juntos?\n(Vous habitiez ensemble ?)",
+   "answer": "¿Vivíais juntos?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : vivir, imparfait, vosotros",
+   "note": "vivir (vivre, habiter) : vivía, vivías, vivía, vivíamos, vivíais, vivían"
+  },
+  {
+   "id": "eg-vivir-imperf:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2810,
+   "prompt": "Mis abuelos _____ en un pueblo.\n(Mes grands-parents habitaient dans un village.)",
+   "answer": "Mis abuelos vivían en un pueblo.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : vivir, imparfait, ellos / ustedes",
+   "note": "vivir (vivre, habiter) : vivía, vivías, vivía, vivíamos, vivíais, vivían"
+  },
+  {
+   "id": "eg-ser-imperf:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 2820,
+   "prompt": "ser\nimparfait",
+   "answer": "era · eras · era\néramos · erais · eran",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "être (ce qu'on est) — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-ser-imperf:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2830,
+   "prompt": "De niño yo _____ muy tímido.\n(Enfant, j'étais très timide.)",
+   "answer": "De niño yo era muy tímido.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ser, imparfait, yo",
+   "note": "ser (être (ce qu'on est)) : era, eras, era, éramos, erais, eran"
+  },
+  {
+   "id": "eg-ser-imperf:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2840,
+   "prompt": "Antes _____ más paciente.\n(Avant tu étais plus patient.)",
+   "answer": "Antes eras más paciente.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ser, imparfait, tú",
+   "note": "ser (être (ce qu'on est)) : era, eras, era, éramos, erais, eran"
+  },
+  {
+   "id": "eg-ser-imperf:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2850,
+   "prompt": "La casa _____ muy grande.\n(La maison était très grande.)",
+   "answer": "La casa era muy grande.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ser, imparfait, él / ella / usted",
+   "note": "ser (être (ce qu'on est)) : era, eras, era, éramos, erais, eran"
+  },
+  {
+   "id": "eg-ser-imperf:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2860,
+   "prompt": "_____ cinco en casa.\n(Nous étions cinq à la maison.)",
+   "answer": "Éramos cinco en casa.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ser, imparfait, nosotros",
+   "note": "ser (être (ce qu'on est)) : era, eras, era, éramos, erais, eran"
+  },
+  {
+   "id": "eg-ser-imperf:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2870,
+   "prompt": "¿_____ amigos en el colegio?\n(Vous étiez amis à l'école ?)",
+   "answer": "¿Erais amigos en el colegio?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ser, imparfait, vosotros",
+   "note": "ser (être (ce qu'on est)) : era, eras, era, éramos, erais, eran"
+  },
+  {
+   "id": "eg-ser-imperf:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2880,
+   "prompt": "Los veranos _____ muy largos.\n(Les étés étaient très longs.)",
+   "answer": "Los veranos eran muy largos.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : ser, imparfait, ellos / ustedes",
+   "note": "ser (être (ce qu'on est)) : era, eras, era, éramos, erais, eran"
+  },
+  {
+   "id": "eg-future",
+   "deckID": "es-grammar",
+   "tags": [
+    "rule"
+   ],
+   "order": 2890,
+   "prompt": "Comment former le futur simple ?",
+   "answer": "infinitif + -é · -ás · -á · -emos · -éis · -án",
+   "instruction": "Règle",
+   "note": "hablaré, comerás, vivirá. Radicaux irréguliers courants : tendré, haré, podré, diré, saldré, vendré, querré, sabré, pondré."
+  },
+  {
+   "id": "eg-hablar-futur:t",
+   "deckID": "es-grammar",
+   "tags": [
+    "table"
+   ],
+   "order": 2900,
+   "prompt": "hablar\nfutur simple",
+   "answer": "hablaré · hablarás · hablará\nhablaremos · hablaréis · hablarán",
+   "answerLang": "es-ES",
+   "instruction": "Récite la conjugaison",
+   "note": "parler — yo, tú, él / ella / usted, nosotros, vosotros, ellos / ustedes"
+  },
+  {
+   "id": "eg-hablar-futur:1",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2910,
+   "prompt": "Mañana _____ con mi jefe.\n(Demain je parlerai à mon chef.)",
+   "answer": "Mañana hablaré con mi jefe.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, futur simple, yo",
+   "note": "hablar (parler) : hablaré, hablarás, hablará, hablaremos, hablaréis, hablarán"
+  },
+  {
+   "id": "eg-hablar-futur:2",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2920,
+   "prompt": "¿_____ con ella?\n(Tu lui parleras ?)",
+   "answer": "¿Hablarás con ella?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, futur simple, tú",
+   "note": "hablar (parler) : hablaré, hablarás, hablará, hablaremos, hablaréis, hablarán"
+  },
+  {
+   "id": "eg-hablar-futur:3",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2930,
+   "prompt": "Él _____ en la reunión.\n(Il parlera à la réunion.)",
+   "answer": "Él hablará en la reunión.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, futur simple, él / ella / usted",
+   "note": "hablar (parler) : hablaré, hablarás, hablará, hablaremos, hablaréis, hablarán"
+  },
+  {
+   "id": "eg-hablar-futur:4",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2940,
+   "prompt": "_____ mañana.\n(Nous en parlerons demain.)",
+   "answer": "Hablaremos mañana.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, futur simple, nosotros",
+   "note": "hablar (parler) : hablaré, hablarás, hablará, hablaremos, hablaréis, hablarán"
+  },
+  {
+   "id": "eg-hablar-futur:5",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2950,
+   "prompt": "¿_____ del problema?\n(Vous parlerez du problème ?)",
+   "answer": "¿Hablaréis del problema?",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, futur simple, vosotros",
+   "note": "hablar (parler) : hablaré, hablarás, hablará, hablaremos, hablaréis, hablarán"
+  },
+  {
+   "id": "eg-hablar-futur:6",
+   "deckID": "es-grammar",
+   "tags": [
+    "form"
+   ],
+   "order": 2960,
+   "prompt": "Ellos _____ contigo.\n(Ils te parleront.)",
+   "answer": "Ellos hablarán contigo.",
+   "answerLang": "es-ES",
+   "instruction": "Complète : hablar, futur simple, ellos / ustedes",
+   "note": "hablar (parler) : hablaré, hablarás, hablará, hablaremos, hablaréis, hablarán"
+  }
+ ]
+}
